@@ -1,0 +1,166 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pegnitz-was-los//DE
+X-WR-CALNAME:Pegnitz: Lesungen
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:9f72ad3fb4a65b9a3dada693bc3f789afde0b62e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270104T160000Z
+SUMMARY:Märchenzauber am Kaminfeuer für Erwachsene
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af3b0e7296cbb9a39bdb00
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:ca087c35df68b3cde60d61dc5d89424d83632cce@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270109T183000Z
+SUMMARY:Teresa Reichl und Lena Krebs: Lesen ist schwul
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.motion-kommunikation.de/event/teresa-reichl-lena-krebs-le
+ sen-ist-schwul/
+END:VEVENT
+BEGIN:VEVENT
+UID:f23f259159ce413205f6fc24f30689ede5483f4b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270122T190000Z
+SUMMARY:Wladimir Kaminer: Müttertage
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.motion-kommunikation.de/event/kaminer2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:f3b48f394b1b6c436d63347cad15154fa0a03d02@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270124T150000Z
+SUMMARY:Sternstunde mit Schwebeklängen
+LOCATION:Am Gesteiger 8\, Gräfenberg
+URL:https://www.fraenkische-schweiz.com/detail/id=6b13ef2f3106b42c37bf360
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:c6df712cf52413afec462260e91354ea04553c74@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270124T160000Z
+SUMMARY:Märchenzauber am Kaminfeuer für Erwachsene
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af3b0ee296cbb9a39bdb1d
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:31a86130b4ebdc26b0ae834186b1467bf4ded4ad@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270126T183000Z
+SUMMARY:Bayreuther Poetry Slam
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6a85cf090d2183888d529fd
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:6772a8af614783ff260d6e5206253ee0fca2a8fd@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270204T190000Z
+SUMMARY:Emily Rudolf: Can You Keep A Secret?
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.motion-kommunikation.de/event/emily-rudolf-lesung-gesprae
+ ch/
+END:VEVENT
+BEGIN:VEVENT
+UID:fb62b6d39e18b383fdbf6cb1e6c4b1cd9e7610f0@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270207T160000Z
+SUMMARY:Märchenzauber am Kaminfeuer für Erwachsene
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af3b0f2296cbb9a39bdb2c
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:00679de9f37a061b7f76664e5a265e16324d6348@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270214T150000Z
+SUMMARY:Bücher-Meisterin Helga Vogler liest
+LOCATION:Kirchplatz 1\, Gräfenberg
+URL:https://www.fraenkische-schweiz.com/detail/id=6b13ef433106b42c37bf421
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:6e57d7c56f1401087e6e6129d58e58b76a52f47b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270214T160000Z
+SUMMARY:Lesung Werner Hildenbrand
+LOCATION:Lutherkirche\, Bayreuth
+URL:https://www.evangelische-termine.de/detail-bt?ID=8169071
+END:VEVENT
+BEGIN:VEVENT
+UID:6bd0f8015e77d15b7d6b7f3589e2c8f50f44674e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270218T190000Z
+SUMMARY:Matthias Brandt und Jens Thomas: Psycho
+LOCATION:Friedrichsforum\, Bayreuth
+URL:https://www.motion-kommunikation.de/event/matthias-brandt-psycho/
+END:VEVENT
+BEGIN:VEVENT
+UID:3d411e8aa0ccb35c13703095eff3bebbfdc86353@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270220T183000Z
+SUMMARY:Pasteten im Schnee - Wintergeschichte mit Musik
+LOCATION:Ecke Hubertusstraße/Lärchenstraße\, Gräfenberg
+URL:https://www.fraenkische-schweiz.com/detail/id=6b114e883106b42c3771053
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:35a56d11929d0aec73246a075210dfe700eaa05c@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270221T160000Z
+SUMMARY:Märchenzauber am Kaminfeuer für Erwachsene
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af3b0f4296cbb9a39bdb35
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:e35477571e3fc5dd99ddaedfed47ee98a9e11a01@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270307T160000Z
+SUMMARY:Märchenzauber am Kaminfeuer für Erwachsene
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af3b0f9296cbb9a39bdb48
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:9bb7b943343b1bff767ad088ee4177722197444b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270323T183000Z
+SUMMARY:Bayreuther Poetry Slam
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6a85cf0a0d2183888d52a05
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:5b93ef491cb48f3ab8dd844fd934204b5f80e9df@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270411T150000Z
+SUMMARY:Märchenzauber am Kaminfeuer für Erwachsene
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af3b102296cbb9a39bdb73
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:a151d33bd1f8c5ad115249723a6ca90ad67b9511@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270425
+SUMMARY:Bjarne Mädel und Freunde: Lesung
+LOCATION:Friedrichsforum\, Bayreuth
+URL:https://www.motion-kommunikation.de/event/bjarne-maedel-friends-lesun
+ g/
+END:VEVENT
+BEGIN:VEVENT
+UID:9961d3481c5e05d2227e04c14d6dc00142afc618@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270525T173000Z
+SUMMARY:Bayreuther Poetry Slam
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6a85cf0b0d2183888d52a0e
+ 9
+END:VEVENT
+END:VCALENDAR

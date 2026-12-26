@@ -1,0 +1,459 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pegnitz-was-los//DE
+X-WR-CALNAME:Pegnitz: Konzerte
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:b0ae74e1e9952c380746cd9391ade144f912751a@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261226T160000Z
+SUMMARY:Weihnachtskonzert St.-Thomas-Chor
+LOCATION:Trockau\, Pegnitz
+URL:https://www.pegnitz.de/aktuelles/veranstaltungskalender/2026/weihnach
+ tskonzert.html
+END:VEVENT
+BEGIN:VEVENT
+UID:07e92d5d10ef2f6e45c1c32b8db771ee40b4e1f2@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261226T160000Z
+SUMMARY:Weihnachtskonzert in Waischenfeld
+LOCATION:Schloßberg\, Waischenfeld
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129daf3106b42c37978f5
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:8396833dcb22a4a1d46c36691ab4bf1b1306b261@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261227T160000Z
+SUMMARY:Annäherungen an Rainer Maria Rilke
+LOCATION:Evangelisches Zentrum\, Bayreuth
+URL:https://www.evangelische-termine.de/detail-bt?ID=8373871
+END:VEVENT
+BEGIN:VEVENT
+UID:44a85c168253b5cbee0cc297b646bc3e1dd40e93@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261227T160000Z
+SUMMARY:Festliches Weihnachtskonzert
+LOCATION:Kirchenplatz\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=692dbb8fbc16dad701bf95d
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:7e16fc546d89b83124ff24d2a893f72f2694f182@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261227T150000Z
+SUMMARY:Weihnachtskonzert mit Brigitte Traeger
+LOCATION:Pfarrkirche Michelfeld\, Auerbach
+URL:https://www.heimat-info.de/veranstaltungen/d289910f-30d4-4895-885d-48
+ e61102e032
+END:VEVENT
+BEGIN:VEVENT
+UID:cf184c085ab2f66724319ccefd7f306699c5a792@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261230T173000Z
+SUMMARY:Jahresabschlusskonzert Gößweinstein
+LOCATION:Balthasar-Neumann-Straße\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a9c9f70f3c3433e760deaa
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:3e6ac1c24a8017ba331bc6857eb7f27085336ea6@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261231T210000Z
+SUMMARY:Orgelkonzert zur Silvesternacht
+LOCATION:Stadtkirche Bayreuth\, Bayreuth
+URL:https://www.evangelische-termine.de/detail-bt?ID=8309147
+END:VEVENT
+BEGIN:VEVENT
+UID:529817b56045cb6e2115387bd15aa87fcb4a37bc@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:Neujahrskonzert: Opernblech Nürnberg und Orgel
+LOCATION:Schlosskirche\, Bayreuth
+URL:https://de.perto.com/de/bayreuth-242/
+END:VEVENT
+BEGIN:VEVENT
+UID:cb22423f69e9e30710f5301ae5316cca1042e2e8@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270103T130000Z
+SUMMARY:Neujahrskonzert
+LOCATION:Volsbach\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=672e08269f25cf2b679c968
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:7d3234173c941ac06f7d8357136394b44320f983@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270103T160000Z
+SUMMARY:Konzert zum Ausklang der Weihnachtszeit\, MGV 1884
+LOCATION:Ort siehe Link\, Auerbach
+URL:https://pfarrei-auerbach.de/aktuelles/veranstaltungen/weihnachtskonze
+ rt-des-mgv-1884/cbf35359-38ec-4782-b85e-db941c0fd6eb?mode=detail
+END:VEVENT
+BEGIN:VEVENT
+UID:148d6b75c12bb039628856af1f2785b4200ac6b2@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270103T170000Z
+SUMMARY:Neujahrskonzert der Hofer Symphoniker
+LOCATION:Friedrichsforum\, Bayreuth
+URL:https://www.hofer-symphoniker.de/konzerte-tickets/neujahrskonzert-202
+ 7-bayreuth/
+END:VEVENT
+BEGIN:VEVENT
+UID:981d89fb68c3268ad7615d8ed2be7ac241d3821a@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270106T150000Z
+SUMMARY:Burg Rabenstein: Boogie Woogie & Blues
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=69208cc0181c38c241259ad
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:250974d4d18914333e4c7bd397f854c4df4d3620@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270108T190000Z
+SUMMARY:Pulse: The Best of Pink Floyd\, akustisch
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.das-zentrum.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:8b82d70b0d5531cd9c1ba3e02cef19730ab4acef@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270109T150000Z
+SUMMARY:Beethoven: Die fünf Klavierkonzerte
+LOCATION:Friedrichsforum\, Bayreuth
+URL:https://www.concerti.de/spielstaetten/friedrichsforum-bayreuth/
+END:VEVENT
+BEGIN:VEVENT
+UID:d8833f53176cd3dbda965e1b907ae27f317fb4da@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270110T160000Z
+SUMMARY:Neujahrskonzert mit Hannes Wölfel und Stefan Haußner
+LOCATION:Katharina-von-Bora-Kirche\, Bayreuth
+URL:https://www.sonntagsblatt.de/artikel/kultur/lieder-auf-kanz-neues-mus
+ ikfestival-bayreuth-startet
+END:VEVENT
+BEGIN:VEVENT
+UID:895af4acb7dcbdf9a2f2f764fa2f6668d478b946@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270110T180000Z
+SUMMARY:Die jungen Tenöre: Neujahrskonzert
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://okticket.de/tickets-bayreuth-das-zentrum-o122
+END:VEVENT
+BEGIN:VEVENT
+UID:00e91cea6a7f8dbb850e26a04a1a4fe7885975b8@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270113T160000Z
+SUMMARY:The Magical Music of Harry Potter
+LOCATION:Oberfrankenhalle\, Bayreuth
+URL:https://www.ticketonline.de/venue/oberfrankenhalle-bayreuth-8305/
+END:VEVENT
+BEGIN:VEVENT
+UID:f0f2d66467fd3d41bd2e736a400522789e01e6fc@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270113T193000Z
+SUMMARY:The Music of Hans Zimmer
+LOCATION:Oberfrankenhalle\, Bayreuth
+URL:https://www.eventfinder.de/bayreuth/konzerte/
+END:VEVENT
+BEGIN:VEVENT
+UID:399df2aed755926fbe92c7e1574b6d10a843df55@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270116T170000Z
+SUMMARY:Teachers in Concert
+LOCATION:Hochschule für evangelische Kirchenmusik\, Bayreuth
+URL:https://www.evangelische-termine.de/detail-bt?ID=8357214
+END:VEVENT
+BEGIN:VEVENT
+UID:5b3cd54ea1b31c5263cd286033a338c4195f45f4@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270117T160000Z
+SUMMARY:Gräfenberger Schokoladenkonzert
+LOCATION:Kirchplatz 3\, Gräfenberg
+URL:https://www.fraenkische-schweiz.com/detail/id=6b0a3d2f3106b42c37cc5ba
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:b088816a529ff131e827ea114a67d24ef92415ac@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270119T180000Z
+SUMMARY:SiC - Students in Concert
+LOCATION:Hochschule für evangelische Kirchenmusik\, Bayreuth
+URL:https://www.evangelische-termine.de/detail-bt?ID=8357229
+END:VEVENT
+BEGIN:VEVENT
+UID:7304100182981ab106dfcd7741c812a30e9511e5@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270122T183000Z
+SUMMARY:Oper Plus – Neujahrskonzert: Timeless Melodies
+LOCATION:Altenstädter Schloß\, Pegnitz
+URL:https://ticketerlebnis.de/shop/konzerte/oper-plus-2027-01-22/
+END:VEVENT
+BEGIN:VEVENT
+UID:ae02e709785bbee51aff174934525e17196cfdbb@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270122T190000Z
+SUMMARY:Der Schlagerclub
+LOCATION:Bechersaal\, Bayreuth
+URL:https://www.okticket.de/tickets-bayreuth-p95447?plz=95447
+END:VEVENT
+BEGIN:VEVENT
+UID:5e15e4bc434acbedeb317b790b7cc55b0853b28b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270123T160000Z
+SUMMARY:Neujahrskonzert mit Terzo Brass
+LOCATION:Kirchahorn\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6b0ea9413106b42c37148f6
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:a6b088ce575962a6f7d01be1b3a61cf38e3547e9@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270124T160000Z
+SUMMARY:Neujahrskonzert der Musikschule Ebermannstadt
+LOCATION:Schulstraße 10\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6b0a3d3e3106b42c37cc61a
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:302c95c346a899321a31c9d5b4c4369ff346c409@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270125T180000Z
+SUMMARY:Bridgerton-Musik bei Kerzenschein
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.das-zentrum.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:15266c833d660effc455a23009b110e06941a323@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270129T180000Z
+SUMMARY:Schott & Dorn: „Ha Ha Halleluja“
+LOCATION:Lutherkirche\, Bayreuth
+URL:https://www.evangelische-termine.de/detail-bt?ID=7229404
+END:VEVENT
+BEGIN:VEVENT
+UID:22eb1d5e378d9eee1bc8e2e779a97f618b24cd46@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270130T140000Z
+SUMMARY:Die fünf Schrecken der sieben Weltmeere
+LOCATION:Mittelschulweg 11\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6b0ea9503106b42c37149ac
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:fb7195a69e1298b924f89625544fab42f0d9661d@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270131T160000Z
+SUMMARY:Konzert Gospelchor Rainbow
+LOCATION:Epiphaniaskirche\, Bayreuth
+URL:https://www.evangelische-termine.de/detail-bt?ID=8300070
+END:VEVENT
+BEGIN:VEVENT
+UID:26697456c699147583f052b306cd6c0137a9ea51@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270204T183000Z
+SUMMARY:She sings- ein Abend voller weiblicher Musik
+LOCATION:Burg Feuerstein\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6a76687d59c45ce3261e14f
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:34239c9ec66cea010d09d217f3d640e2507063b7@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270213T190000Z
+SUMMARY:Heinz Rudolf Kunze\, solo
+LOCATION:Friedrichsforum\, Bayreuth
+URL:https://concerts50.com/de/germany/bayreuth
+END:VEVENT
+BEGIN:VEVENT
+UID:1c01ffdd486efa9ad4d7dbf2183c78f8e2ae4258@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270219T180000Z
+SUMMARY:Masterkonzert Johanna Heunisch
+LOCATION:Hochschule für evangelische Kirchenmusik\, Bayreuth
+URL:https://www.evangelische-termine.de/detail-bt?ID=8378244
+END:VEVENT
+BEGIN:VEVENT
+UID:e5fe0f97f547a85b17578efd2fb3d5f45311f680@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270219T183000Z
+SUMMARY:Wirtshaussingen mit David und Florian Saam
+LOCATION:Hauptstraße 45\, Kirchehrenbach
+URL:https://www.fraenkische-schweiz.com/detail/id=6b290738261848d7b351dca
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:537c739c8a6c1753015aa66f77c1fbbdd8c785a9@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270220
+SUMMARY:Foo Fightclub\, Tribut an die Foo Fighters
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.das-zentrum.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:fc692cc439e0b92b52d9ce2a73cfba2851abbb8b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270221T160000Z
+SUMMARY:Karisma
+LOCATION:Katharina-von-Bora-Kirche\, Bayreuth
+URL:https://www.evangelische-termine.de/detail-bt?ID=8345601
+END:VEVENT
+BEGIN:VEVENT
+UID:e6cc062b380f1e8d1f41200fe1bf1e9a082b36b9@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270224T190000Z
+SUMMARY:dicht & ergreifend: Zweiländerdreieck
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.das-zentrum.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:7a21b38fb71ba9a1e94130429b10327ff15f73f4@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270226
+SUMMARY:2STEIN\, die Band
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.das-zentrum.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:e85632f13cb1a555b2a1e3075c5490a685d97c1d@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270227
+SUMMARY:Kulturamt Pegnitz: Konzertfahrt Friedrichsforum Bayreuth – Staa
+ tskapelle Weimar & Claire Huangci
+LOCATION:Friedrichsforum Bayreuth\, Bayreuth
+URL:https://ticketerlebnis.de/shop/konzerte/konzertfahrt-friedrichsforum-
+ 2027-02-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:a0502e38156e6231aa69873762b27bf250a6afd9@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270228T180000Z
+SUMMARY:Dreiviertelblut: Prost Ewigkeit
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://okticket.de/tickets-bayreuth-das-zentrum-o122
+END:VEVENT
+BEGIN:VEVENT
+UID:b1894484db6f13c3b9bd23d52f70137c22dea3eb@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270307T160000Z
+SUMMARY:JERICHO: Musik\, die bewegt. Benefizkonzert
+LOCATION:Pfarrstr. 1\, Kirchehrenbach
+URL:https://www.fraenkische-schweiz.com/detail/id=6b29075e261848d7b351e86
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:fd713990132ce22cedb9a7daf0808b48d61ebf99@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270313T190000Z
+SUMMARY:Burg Rabenstein: St. Patricks Day Festival
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af7a58696e79c15452cf38
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:636ba4fbf2805a592ca9afb02cd1ccfb193a0cc6@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270319T183000Z
+SUMMARY:Irish Spring mit den OMalleys
+LOCATION:Hauptstraße 45\, Kirchehrenbach
+URL:https://www.fraenkische-schweiz.com/detail/id=6b29076f261848d7b351f2c
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:29f2bb7e48aa4881ba6afdf73833275aa47dc720@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270320T180000Z
+SUMMARY:Frühlingskonzert Musikverein Kirchehrenbach
+LOCATION:Georg-Wagner-Straße\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6b0a3d8d3106b42c37cc996
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:15ac35a2c101296bbe08c816209797da53639073@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270327T130000Z
+SUMMARY:Osterbrunnenfest mit Standkonzert in der Vorstadt
+LOCATION:Vorstadt\, Waischenfeld
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129f213106b42c3798d35
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:80f5ecf4bc60baf189090f23efdd7c84ee077805@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270416T173000Z
+SUMMARY:Salvo La Ferrera – GRENZENLOS
+LOCATION:Altenstädter Schloß\, Pegnitz
+URL:https://ticketerlebnis.de/shop/konzerte/salvo-la-ferrera-2027-04-16/
+END:VEVENT
+BEGIN:VEVENT
+UID:3a92c520cfd2c7e4f142bb8ea0dbcc5e11698fd0@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270416T173000Z
+SUMMARY:Nürnberger Symphoniker mit Olga Bezsmertna
+LOCATION:Friedrichsforum\, Bayreuth
+URL:https://www.concerti.de/spielstaetten/friedrichsforum-bayreuth/
+END:VEVENT
+BEGIN:VEVENT
+UID:9f93093d32cc69c8b9b1694b813713eead6e7c5f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270418T150000Z
+SUMMARY:Gräfenberger Sonntagskonzert
+LOCATION:Kirchplatz 3\, Gräfenberg
+URL:https://www.fraenkische-schweiz.com/detail/id=6b0a3d9d3106b42c37ccaa2
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:2d514daae7a877beb3a7e317325d975028762b37@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270424T180000Z
+SUMMARY:Bochum – Grönemeyer Tribute
+LOCATION:Wiesweiherhalle\, Pegnitz
+URL:https://ticketerlebnis.de/shop/pegnitz/bochum-groenemeyer-tribute/
+END:VEVENT
+BEGIN:VEVENT
+UID:9b9cf99480a6e7e00ecbac92b0d69bd3ff0cc861@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270430T180000Z
+SUMMARY:Schlossberg Open Air: Dorfrocker
+LOCATION:Schloßberg\, Pegnitz
+URL:https://www.pegnitz.de/aktuelles/veranstaltungskalender/2027/schlossb
+ erg-open-air-2027-dorfrocker.html
+END:VEVENT
+BEGIN:VEVENT
+UID:23508fdd629e6e82cedf3dd7a3b626d630f281f8@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270507T183000Z
+SUMMARY:Dorfrocker & Band
+LOCATION:Kreuzung B 470\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6a9b4d9ed52444d74c8b4a4
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:e810cf0f4e93116980e1f33e3715ebadc617c34c@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270507T180000Z
+SUMMARY:Django 3000\, unplugged
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://concerts50.com/venues/germany/bayreuth/das-zentrum-bayreuth
+END:VEVENT
+BEGIN:VEVENT
+UID:e59fd7aaf7dc44aca926e80c39cf5eb0069aca9b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270528T140000Z
+SUMMARY:Das Mainwelle Open Air 2027 – wir feiern Almauftrieb
+LOCATION:Bindlach (Bayreuth)\, Festgelände zum Steig\, Bayreuth
+URL:https://ticketerlebnis.de/shop/bayreuth/almauftrieb-radio-mainwelle-o
+ pen-air-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:bbba4c04c00a62136a12ad0e8cf59b6b1f6d0870@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270618T173000Z
+SUMMARY:Helmut Eisel & Nino Deda – Klezmer goes Balkan
+LOCATION:Höschn Keller Pegnitz\, Pegnitz
+URL:https://ticketerlebnis.de/shop/konzerte/helmut-eisel-nino-deda-2027-0
+ 6-18/
+END:VEVENT
+END:VCALENDAR

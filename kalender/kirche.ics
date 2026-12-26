@@ -1,0 +1,1347 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pegnitz-was-los//DE
+X-WR-CALNAME:Pegnitz: Kirche
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:df4fdc489137e224640eaa03538482f6042301c2@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261224T140000Z
+SUMMARY:Familiengottesdienst mit Krippenspiel
+LOCATION:St. Bartholomäus-Kirche\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8359642
+END:VEVENT
+BEGIN:VEVENT
+UID:6f86c3a59857da6c30e6604deb459f5509a0a98a@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261224T140000Z
+SUMMARY:Gottesdienst Königstein
+LOCATION:St. Georgskirche\, Königstein
+URL:https://www.evangelische-termine.de/detail-bt?ID=7905093
+END:VEVENT
+BEGIN:VEVENT
+UID:33abe20025974e935f803579475607d2e29cbf2c@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261224T143000Z
+SUMMARY:Heilig-Abend-Gottesdienst
+LOCATION:Lindenbergstr. 10\, Betzenstein
+URL:https://www.betzenstein.de/veranstaltungen/heilig-abend-gottesdienst-
+ fc41d803/
+END:VEVENT
+BEGIN:VEVENT
+UID:3ccd4667ca6a66462eb3e7488cbc56744174e831@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261224T150000Z
+SUMMARY:Christvesper
+LOCATION:Johanneskirche\, Pottenstein
+URL:https://www.evangelische-termine.de/detail-bt?ID=8320927
+END:VEVENT
+BEGIN:VEVENT
+UID:817e9ab489ce743c07c4275465e8bc3044de1783@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261224T153000Z
+SUMMARY:Christvesper
+LOCATION:Christuskirche Neuhaus\, Neuhaus an der Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8374645
+END:VEVENT
+BEGIN:VEVENT
+UID:9841502a8444e5b7a032a5c58516da7aa7e4deb4@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261224T153000Z
+SUMMARY:Christvesper mit Posaunenchor und Gesangverein Haag
+LOCATION:Evangelische Kirche Haag\, St. Katharina\, Creußen
+URL:https://www.evangelische-termine.de/detail-bt?ID=8311869
+END:VEVENT
+BEGIN:VEVENT
+UID:2b85f7d3d62285cfb2cc39879bd2ed4529a0171f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261224T153000Z
+SUMMARY:Familiengottesdienst mit Krippenspiel
+LOCATION:Buchau\, St. Matthias und Anna\, Pegnitz-Buchau\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8359646
+END:VEVENT
+BEGIN:VEVENT
+UID:506a15085243c3ca02ef03494b8dd9654fe1eae9@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261224T153000Z
+SUMMARY:Familiengottesdienst mit Krippenspiel
+LOCATION:Stadtpfarrkirche Betzenstein\, Betzenstein
+URL:https://www.evangelische-termine.de/detail-bt?ID=8301565
+END:VEVENT
+BEGIN:VEVENT
+UID:c95f4e453b82fa7d507be04ec7e4395520e6b139@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261224T160000Z
+SUMMARY:Christvesper
+LOCATION:Kreuzkirche Eschenbach\, Eschenbach
+URL:https://www.evangelische-termine.de/detail-bt?ID=8325480
+END:VEVENT
+BEGIN:VEVENT
+UID:c5799eb063a1c3a0fb9944f1e1de753a73b2d9ae@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261224T160000Z
+SUMMARY:Christvesper
+LOCATION:St. Bartholomäus-Kirche\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8359647
+END:VEVENT
+BEGIN:VEVENT
+UID:6a314afb9e5a44432d15c9c8292ae91f3894dd28@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261224T160000Z
+SUMMARY:Heilig Abend - Christvesper
+LOCATION:Christuskirche\, Auerbach i.d.OPf.\, Auerbach
+URL:https://www.evangelische-termine.de/detail-bt?ID=8318547
+END:VEVENT
+BEGIN:VEVENT
+UID:a006e19ffe07628fa59a84f796c133a29eb62f3e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261224T163000Z
+SUMMARY:Christvesper mit Krippenspiel
+LOCATION:Jakobuskirche Bronn\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8320734
+END:VEVENT
+BEGIN:VEVENT
+UID:9ba03e68eaf5479f9e0feda02ef329db48d32356@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261224T193000Z
+SUMMARY:Christvesper
+LOCATION:St. Georgskirche in Riegelstein\, Betzenstein
+URL:https://www.evangelische-termine.de/detail-bt?ID=8358304
+END:VEVENT
+BEGIN:VEVENT
+UID:15f1903b3c404c1820a142048f7c88aafde2dddd@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261224T200000Z
+SUMMARY:Christmette
+LOCATION:St. Michaels- und Jakobuskirche\, Ahorntal
+URL:https://www.evangelische-termine.de/detail-bt?ID=8322479
+END:VEVENT
+BEGIN:VEVENT
+UID:e87e2c62f17fa955e126addc0969910ce09e5017@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261224T203000Z
+SUMMARY:Christmette mit Posaunenchor
+LOCATION:Jakobuskirche Bronn\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8320797
+END:VEVENT
+BEGIN:VEVENT
+UID:4b8d5c899fb4d2413df025b164402766244d55d0@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261224T210000Z
+SUMMARY:Christmette
+LOCATION:Marienkirche Velden\, Velden
+URL:https://www.evangelische-termine.de/detail-bt?ID=8374644
+END:VEVENT
+BEGIN:VEVENT
+UID:0cff15e8bc135feecc76d796738d38bc4f4f40e0@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261224T210000Z
+SUMMARY:Christmette
+LOCATION:St. Bartholomäus-Kirche\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8359648
+END:VEVENT
+BEGIN:VEVENT
+UID:cdcfb9eecbdd5ddfd91367eb2e3b6d4f0a4fd42d@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261224T210000Z
+SUMMARY:Christmette
+LOCATION:St. Susannae Kirche\, Plech
+URL:https://www.evangelische-termine.de/detail-bt?ID=8358306
+END:VEVENT
+BEGIN:VEVENT
+UID:7aeae01b03a0d3d03c94813e89c24ee937a99baa@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261225T073000Z
+SUMMARY:Gottesdienst Königstein
+LOCATION:St. Georgskirche\, Königstein
+URL:https://www.evangelische-termine.de/detail-bt?ID=7905154
+END:VEVENT
+BEGIN:VEVENT
+UID:959baeceb8aac245779ce460bd89445175bbfb02@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261225T074500Z
+SUMMARY:Festgottesdienst am 1. Weihnachtsfeiertag mit dem Kirchenchor
+LOCATION:Evangelische Kirche Haag\, St. Katharina\, Creußen
+URL:https://www.evangelische-termine.de/detail-bt?ID=8311870
+END:VEVENT
+BEGIN:VEVENT
+UID:b14fa980c2e8fc32be593361e38cb61b7bcd3f6a@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261225T080000Z
+SUMMARY:Gottesdienst mit Heiligem Abendmahl
+LOCATION:St. Michaels- und Jakobuskirche\, Ahorntal
+URL:https://www.evangelische-termine.de/detail-bt?ID=8322482
+END:VEVENT
+BEGIN:VEVENT
+UID:2c46d47ef0f806bc1103085fda26269ee755cf49@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261225T081500Z
+SUMMARY:Gottesdienst
+LOCATION:Christuskirche\, Auerbach i.d.OPf.\, Auerbach
+URL:https://www.evangelische-termine.de/detail-bt?ID=8318548
+END:VEVENT
+BEGIN:VEVENT
+UID:221f73380265c374f2815ddecf10473991651a6e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261225T081500Z
+SUMMARY:Gottesdienst
+LOCATION:Johanneskirche\, Pottenstein
+URL:https://www.evangelische-termine.de/detail-bt?ID=8320932
+END:VEVENT
+BEGIN:VEVENT
+UID:709aa37bb8f5fd31d2da60196fddc1f8b9c875c3@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261225T081500Z
+SUMMARY:Gottesdienst
+LOCATION:St. Susannae Kirche\, Plech
+URL:https://www.evangelische-termine.de/detail-bt?ID=8358307
+END:VEVENT
+BEGIN:VEVENT
+UID:7560fec6b576f27e9761d1507db7df48399fa9e5@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261225T081500Z
+SUMMARY:Gottesdienst
+LOCATION:Stadtpfarrkirche Betzenstein\, Betzenstein
+URL:https://www.evangelische-termine.de/detail-bt?ID=8301581
+END:VEVENT
+BEGIN:VEVENT
+UID:d5e581b7ace9e714ea13cd212dc2cf3a5ea5685d@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261225T093000Z
+SUMMARY:Festgottesdienst mit Abendmahl und Posaunenchor
+LOCATION:St. Bartholomäus-Kirche\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8359702
+END:VEVENT
+BEGIN:VEVENT
+UID:fce5ab8ddcf1abfbd6abede33e6116bf1dc31d36@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261225T093000Z
+SUMMARY:Gottesdienst mit Flötenmusik
+LOCATION:Jakobuskirche Bronn\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8320800
+END:VEVENT
+BEGIN:VEVENT
+UID:ca6c7fe6d9348a51ca404d911bc1f2075d0befb7@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261226T081500Z
+SUMMARY:Gottesdienst
+LOCATION:Christuskirche\, Auerbach i.d.OPf.\, Auerbach
+URL:https://www.evangelische-termine.de/detail-bt?ID=8318549
+END:VEVENT
+BEGIN:VEVENT
+UID:7389e168be58c4b651636ba951dd911fea3268ef@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261226T081500Z
+SUMMARY:Gottesdienst
+LOCATION:St. Georgskirche in Riegelstein\, Betzenstein
+URL:https://www.evangelische-termine.de/detail-bt?ID=8358309
+END:VEVENT
+BEGIN:VEVENT
+UID:a86ca1660274a6e41b3eb9b273a500c589c4ea09@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261226T083000Z
+SUMMARY:Festgottesdienst am 2. Weihnachtsfeiertag mit Krippenspiel und de
+ m Posaunenchor
+LOCATION:Evangelische Kirche Haag\, St. Katharina\, Creußen
+URL:https://www.evangelische-termine.de/detail-bt?ID=8311917
+END:VEVENT
+BEGIN:VEVENT
+UID:469aa72b30eb284360c66f6901a604822f05d753@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261226T083000Z
+SUMMARY:Gottesdienst
+LOCATION:Brigittenkapelle\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8359714
+END:VEVENT
+BEGIN:VEVENT
+UID:7bebe44f6639d5eb8c5c4ef7c5f70a0ca809e67f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261226T083000Z
+SUMMARY:Gottesdienst Velden
+LOCATION:Marienkirche Velden\, Velden
+URL:https://www.evangelische-termine.de/detail-bt?ID=8374650
+END:VEVENT
+BEGIN:VEVENT
+UID:ce37d50dcb5af9b9d1e32929a162a57854ad385e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261226T083000Z
+SUMMARY:Gottesdienst in der evangelischen Kirche in Gößweinstein
+LOCATION:Evang.-Luth. Kirche Gößweinstein\, Gößweinstein
+URL:https://www.evangelische-termine.de/detail-bt?ID=7729103
+END:VEVENT
+BEGIN:VEVENT
+UID:7c1a89375d6756f3bd39f97537a59fd54cd7f2ab@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261226T090000Z
+SUMMARY:Gottesdienst
+LOCATION:Kreuzkirche Eschenbach\, Eschenbach
+URL:https://www.evangelische-termine.de/detail-bt?ID=8325481
+END:VEVENT
+BEGIN:VEVENT
+UID:182e15d94681df983ea1199c61878f1f7c00ad40@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261226T093000Z
+SUMMARY:Festgottesdienst mit Kantorei
+LOCATION:St. Bartholomäus-Kirche\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8359718
+END:VEVENT
+BEGIN:VEVENT
+UID:524f9fc015d2dd22a69c862e64ed071688a33f0a@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261226T093000Z
+SUMMARY:Gottesdienst Neuhaus
+LOCATION:Christuskirche Neuhaus\, Neuhaus an der Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8374652
+END:VEVENT
+BEGIN:VEVENT
+UID:e6e2f587c2350e745770a6fe5e0bb13a26e4d403@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261226T093000Z
+SUMMARY:Gottesdienst mit Abendmahl und Posaunenchor
+LOCATION:Jakobuskirche Bronn\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8320856
+END:VEVENT
+BEGIN:VEVENT
+UID:b0ae74e1e9952c380746cd9391ade144f912751a@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261226T160000Z
+SUMMARY:Weihnachtskonzert St.-Thomas-Chor
+LOCATION:Trockau\, Pegnitz
+URL:https://www.pegnitz.de/aktuelles/veranstaltungskalender/2026/weihnach
+ tskonzert.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e6c054611a69c99aada4f9646c26c23569f949ad@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261226T170000Z
+SUMMARY:Gottesdienst
+LOCATION:Schlosshof Adlitz\, Ahorntal
+URL:https://www.evangelische-termine.de/detail-bt?ID=8322508
+END:VEVENT
+BEGIN:VEVENT
+UID:44a85c168253b5cbee0cc297b646bc3e1dd40e93@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261227T160000Z
+SUMMARY:Festliches Weihnachtskonzert
+LOCATION:Kirchenplatz\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=692dbb8fbc16dad701bf95d
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:7e16fc546d89b83124ff24d2a893f72f2694f182@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261227T150000Z
+SUMMARY:Weihnachtskonzert mit Brigitte Traeger
+LOCATION:Pfarrkirche Michelfeld\, Auerbach
+URL:https://www.heimat-info.de/veranstaltungen/d289910f-30d4-4895-885d-48
+ e61102e032
+END:VEVENT
+BEGIN:VEVENT
+UID:e3fa441486be0445cfe43f5de47887f64568d1cd@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261231T143000Z
+SUMMARY:Gottesdienst mit Abendmahl
+LOCATION:St. Susannae Kirche\, Plech
+URL:https://www.evangelische-termine.de/detail-bt?ID=8358310
+END:VEVENT
+BEGIN:VEVENT
+UID:bab64adc91f6469cce316e64ba59baff4dd621bd@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261231T150000Z
+SUMMARY:Altjahresabend
+LOCATION:Johanneskirche\, Pottenstein
+URL:https://www.evangelische-termine.de/detail-bt?ID=8320934
+END:VEVENT
+BEGIN:VEVENT
+UID:0756595c38b363830c5ec502abd6759bef99b0d1@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261231T150000Z
+SUMMARY:Altjahresgottesdienst mit Abendmahl und Beichte - im Anschluss Se
+ ktempfang
+LOCATION:Kreuzkirche Eschenbach\, Eschenbach
+URL:https://www.evangelische-termine.de/detail-bt?ID=8325483
+END:VEVENT
+BEGIN:VEVENT
+UID:7116d533e0d60c16442484758893c4d53631d9ea@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261231T150000Z
+SUMMARY:Gottesdienst Neuhaus
+LOCATION:Christuskirche Neuhaus\, Neuhaus an der Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8374656
+END:VEVENT
+BEGIN:VEVENT
+UID:f2ace9dae280956672afe38790b58e4ea915ce4d@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261231T153000Z
+SUMMARY:Jahresschlussgottesdienst mit Beichte und Abendmahl und Posaunenc
+ hor
+LOCATION:Evangelische Kirche Haag\, St. Katharina\, Creußen
+URL:https://www.evangelische-termine.de/detail-bt?ID=8311922
+END:VEVENT
+BEGIN:VEVENT
+UID:619edd2f0a114167d81b9f808e728e90db7f6ae5@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261231T160000Z
+SUMMARY:Gottesdienst
+LOCATION:Christuskirche\, Auerbach i.d.OPf.\, Auerbach
+URL:https://www.evangelische-termine.de/detail-bt?ID=8318550
+END:VEVENT
+BEGIN:VEVENT
+UID:339f20df201c93d831460b319440a89d3a53757e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261231T160000Z
+SUMMARY:Gottesdienst Königstein
+LOCATION:St. Georgskirche\, Königstein
+URL:https://www.evangelische-termine.de/detail-bt?ID=7905168
+END:VEVENT
+BEGIN:VEVENT
+UID:5772b6e0ed3a96c8160c7b8d02b46cd55916a31a@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261231T160000Z
+SUMMARY:Gottesdienst Velden
+LOCATION:Marienkirche Velden\, Velden
+URL:https://www.evangelische-termine.de/detail-bt?ID=8374655
+END:VEVENT
+BEGIN:VEVENT
+UID:af02b712c76b7fff4e4f0a4a114850917cb9f40b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261231T160000Z
+SUMMARY:Gottesdienst zum Jahresschluss
+LOCATION:St. Bartholomäus-Kirche\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8359720
+END:VEVENT
+BEGIN:VEVENT
+UID:73eb25ee589c63670a1efa646d29322600e18dd8@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261231T163000Z
+SUMMARY:Altjahresabend mit Posaunenchor
+LOCATION:Jakobuskirche Bronn\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8320860
+END:VEVENT
+BEGIN:VEVENT
+UID:3e6ac1c24a8017ba331bc6857eb7f27085336ea6@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261231T210000Z
+SUMMARY:Orgelkonzert zur Silvesternacht
+LOCATION:Stadtkirche Bayreuth\, Bayreuth
+URL:https://www.evangelische-termine.de/detail-bt?ID=8309147
+END:VEVENT
+BEGIN:VEVENT
+UID:5f73c269404cc056bf8671830bfc87edb4de6d56@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270101T100000Z
+SUMMARY:Gottesdienst in der evangelischen Kirche in Gößweinstein
+LOCATION:Evang.-Luth. Kirche Gößweinstein\, Gößweinstein
+URL:https://www.evangelische-termine.de/detail-bt?ID=8133086
+END:VEVENT
+BEGIN:VEVENT
+UID:9ba776f5f96148f6016a990b6cbb4c6e5603a1b2@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270101T130000Z
+SUMMARY:Segnungsgottesdienst
+LOCATION:St. Susannae Kirche\, Plech
+URL:https://www.evangelische-termine.de/detail-bt?ID=8358313
+END:VEVENT
+BEGIN:VEVENT
+UID:acdbe6e2c8b7e53cf9d162d975656c5855fe110f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270101T140000Z
+SUMMARY:Gottesdienst
+LOCATION:Pfarrkirche Kirchenthumbach\, Kirchenthumbach
+URL:https://www.evangelische-termine.de/detail-bt?ID=8325484
+END:VEVENT
+BEGIN:VEVENT
+UID:abf2efb4e609747e9912264a975ae8385e68ffa0@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270101T143000Z
+SUMMARY:Segnungsgottesdienst
+LOCATION:Stadtpfarrkirche Betzenstein\, Betzenstein
+URL:https://www.evangelische-termine.de/detail-bt?ID=8301592
+END:VEVENT
+BEGIN:VEVENT
+UID:8eb4dc3bda9da6b7b11f09fba82344e29b7f6093@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270101T150000Z
+SUMMARY:Ökumensicher Gottesdient zur Jahreslosung
+LOCATION:Evangelische Kirche Haag\, St. Katharina\, Creußen
+URL:https://www.evangelische-termine.de/detail-bt?ID=8311925
+END:VEVENT
+BEGIN:VEVENT
+UID:b4e2daf50e21d9c50e0374d4914be5b16159bf86@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270101T160000Z
+SUMMARY:Gottesdienst
+LOCATION:Christuskirche\, Auerbach i.d.OPf.\, Auerbach
+URL:https://www.evangelische-termine.de/detail-bt?ID=8318553
+END:VEVENT
+BEGIN:VEVENT
+UID:c811807ef93d1ad8031e696c246caa13641222b5@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270101T160000Z
+SUMMARY:Gottesdienst mit Abendmahl und Kirchenchor
+LOCATION:Jakobuskirche Bronn\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8320916
+END:VEVENT
+BEGIN:VEVENT
+UID:e2868e659339f427cddc7f296ef83cb48d061997@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270101T160000Z
+SUMMARY:Segnungsgottesdienst
+LOCATION:St. Bartholomäus-Kirche\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8359722
+END:VEVENT
+BEGIN:VEVENT
+UID:2abe93dc830d99c61f3c5fd476b10a616356dfb1@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270101T180000Z
+SUMMARY:Gottesdienst
+LOCATION:St. Michaels- und Jakobuskirche\, Ahorntal
+URL:https://www.evangelische-termine.de/detail-bt?ID=8322513
+END:VEVENT
+BEGIN:VEVENT
+UID:529817b56045cb6e2115387bd15aa87fcb4a37bc@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:Neujahrskonzert: Opernblech Nürnberg und Orgel
+LOCATION:Schlosskirche\, Bayreuth
+URL:https://de.perto.com/de/bayreuth-242/
+END:VEVENT
+BEGIN:VEVENT
+UID:a0968a2488592894f5bbdb5b73cc9dde85cad365@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270103T081500Z
+SUMMARY:Gottesdienst
+LOCATION:Johanneskirche\, Pottenstein
+URL:https://www.evangelische-termine.de/detail-bt?ID=8320935
+END:VEVENT
+BEGIN:VEVENT
+UID:31e16817e12aa0faec877d1e97b6d847ff4d843d@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270103T081500Z
+SUMMARY:Gottesdienst
+LOCATION:St. Susannae Kirche\, Plech
+URL:https://www.evangelische-termine.de/detail-bt?ID=8358314
+END:VEVENT
+BEGIN:VEVENT
+UID:e2611d29b22d15470f702c0c473d67060e3ccce5@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270103T093000Z
+SUMMARY:Gottesdienst
+LOCATION:Jakobuskirche Bronn\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8320682
+END:VEVENT
+BEGIN:VEVENT
+UID:22afc5bb0684f16c2031e63465d734afa656bd00@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270103T093000Z
+SUMMARY:Gottesdienst
+LOCATION:St. Bartholomäus-Kirche\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8359725
+END:VEVENT
+BEGIN:VEVENT
+UID:1abbf420caf86f3d2941ce568c6d8ebd7c982199@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270103T095000Z
+SUMMARY:10 vor 11 Gottesdienst
+LOCATION:Brigittenheim\, Sonnensaal\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8359729
+END:VEVENT
+BEGIN:VEVENT
+UID:326db3c5e819804adf2ec454a9dd39ea36a42320@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270106T080000Z
+SUMMARY:Gottesdienst mit Heiligem Abendmahl
+LOCATION:St. Michaels- und Jakobuskirche\, Ahorntal
+URL:https://www.evangelische-termine.de/detail-bt?ID=8322516
+END:VEVENT
+BEGIN:VEVENT
+UID:d159d41d0a6910a81ee54b0ffd1b2e9a18fb7684@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270106T081500Z
+SUMMARY:Gottesdienst
+LOCATION:Christuskirche\, Auerbach i.d.OPf.\, Auerbach
+URL:https://www.evangelische-termine.de/detail-bt?ID=8318556
+END:VEVENT
+BEGIN:VEVENT
+UID:cef6794f90b4e9891ffb0dfef2fb13d9a6f544b8@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270106T081500Z
+SUMMARY:Gottesdienst
+LOCATION:St. Georgskirche in Riegelstein\, Betzenstein
+URL:https://www.evangelische-termine.de/detail-bt?ID=8358315
+END:VEVENT
+BEGIN:VEVENT
+UID:1e7b0768e180bc3edad957a539417e59e5b10a39@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270106T081500Z
+SUMMARY:Gottesdienst
+LOCATION:Stadtpfarrkirche Betzenstein\, Betzenstein
+URL:https://www.evangelische-termine.de/detail-bt?ID=8301594
+END:VEVENT
+BEGIN:VEVENT
+UID:3992e2c87991082d27fce55332b177c15bacd185@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270106T083000Z
+SUMMARY:Gottesdienst Velden
+LOCATION:Marienkirche Velden\, Velden
+URL:https://www.evangelische-termine.de/detail-bt?ID=8374664
+END:VEVENT
+BEGIN:VEVENT
+UID:3115819089911731cc476ee960502e8e20b1c7fe@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270106T093000Z
+SUMMARY:Gottesdienst
+LOCATION:St. Bartholomäus-Kirche\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8359734
+END:VEVENT
+BEGIN:VEVENT
+UID:3f031cc53df004a1fa33707ad9329f5c9f40ec69@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270108T083000Z
+SUMMARY:Gottesdienst
+LOCATION:Brigittenkapelle\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8359750
+END:VEVENT
+BEGIN:VEVENT
+UID:dea4fc84bbee7e50a386045c818a978a01bb21ff@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270108T093000Z
+SUMMARY:Gottesdienst
+LOCATION:Aragon Seniorenheim\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8359753
+END:VEVENT
+BEGIN:VEVENT
+UID:d01a5271c67fbd66e7999d05ddbe107c23f99507@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270109T173000Z
+SUMMARY:Gottesdienst mit Abendmahl
+LOCATION:Gottesackerkirche\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8359764
+END:VEVENT
+BEGIN:VEVENT
+UID:eda2604b7b184f888e0fc8524986fabf40c2a469@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270110T074500Z
+SUMMARY:Gottesdienst
+LOCATION:Evangelische Kirche Haag\, St. Katharina\, Creußen
+URL:https://www.evangelische-termine.de/detail-bt?ID=8311799
+END:VEVENT
+BEGIN:VEVENT
+UID:26301bc5793fd3c30e24f0ba3631791e4f4a06e1@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270110T080000Z
+SUMMARY:Gottesdienst
+LOCATION:St. Michaels- und Jakobuskirche\, Ahorntal
+URL:https://www.evangelische-termine.de/detail-bt?ID=8322521
+END:VEVENT
+BEGIN:VEVENT
+UID:2de3b46af7c29bccdcdeeb4e74b9be46256401c6@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270110T081500Z
+SUMMARY:Gottesdienst
+LOCATION:Christuskirche\, Auerbach i.d.OPf.\, Auerbach
+URL:https://www.evangelische-termine.de/detail-bt?ID=8318558
+END:VEVENT
+BEGIN:VEVENT
+UID:60d5ef8ba4942ca842d20433f094910f254cf5bd@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270110T081500Z
+SUMMARY:Gottesdienst
+LOCATION:St. Susannae Kirche\, Plech
+URL:https://www.evangelische-termine.de/detail-bt?ID=8358316
+END:VEVENT
+BEGIN:VEVENT
+UID:616e1457be845df11270f0fdabd82b9c5f274fc7@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270110T081500Z
+SUMMARY:Gottesdienst
+LOCATION:Stadtpfarrkirche Betzenstein\, Betzenstein
+URL:https://www.evangelische-termine.de/detail-bt?ID=8301600
+END:VEVENT
+BEGIN:VEVENT
+UID:81f1766cdcf2578a2b51737147c43a6b2b6499d9@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270110T083000Z
+SUMMARY:Gottesdienst
+LOCATION:Marienkirche Velden\, Velden
+URL:https://www.evangelische-termine.de/detail-bt?ID=8374666
+END:VEVENT
+BEGIN:VEVENT
+UID:0903b7b2ffb476cc8a4b32e7ab83c3fa235b70df@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270110T090000Z
+SUMMARY:Gottesdienst Königstein
+LOCATION:St. Georgskirche\, Königstein
+URL:https://www.evangelische-termine.de/detail-bt?ID=8114223
+END:VEVENT
+BEGIN:VEVENT
+UID:3a1c76ae16a64f8d742e35b0e1b6045ba48e9194@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270110T093000Z
+SUMMARY:Gottesdienst
+LOCATION:Gemeindehaus Pegnitz oben\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8359768
+END:VEVENT
+BEGIN:VEVENT
+UID:a55bed2445767b1e738dff33377b291cc320b0ec@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270110T093000Z
+SUMMARY:Gottesdienst
+LOCATION:Jakobuskirche Bronn\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8320683
+END:VEVENT
+BEGIN:VEVENT
+UID:ff058df34ed1538d3fd1a367ae1a6cc7ef4f4959@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270110T093000Z
+SUMMARY:Gottesdienst Neuhaus
+LOCATION:Christuskirche Neuhaus\, Neuhaus an der Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8374667
+END:VEVENT
+BEGIN:VEVENT
+UID:842a1f16abf122ef5086707afb98931891a2255a@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270110T180000Z
+SUMMARY:Gottesdienst in der evangelischen Kirche in Gößweinstein - Aben
+ dläuten -
+LOCATION:Evang.-Luth. Kirche Gößweinstein\, Gößweinstein
+URL:https://www.evangelische-termine.de/detail-bt?ID=8244225
+END:VEVENT
+BEGIN:VEVENT
+UID:d8833f53176cd3dbda965e1b907ae27f317fb4da@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270110T160000Z
+SUMMARY:Neujahrskonzert mit Hannes Wölfel und Stefan Haußner
+LOCATION:Katharina-von-Bora-Kirche\, Bayreuth
+URL:https://www.sonntagsblatt.de/artikel/kultur/lieder-auf-kanz-neues-mus
+ ikfestival-bayreuth-startet
+END:VEVENT
+BEGIN:VEVENT
+UID:9664f27b70417894eb55b80eebd555388ffc9f72@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270114T140000Z
+SUMMARY:Gottesdienst
+LOCATION:BRK Seniorenheim Eschenbach\, Eschenbach
+URL:https://www.evangelische-termine.de/detail-bt?ID=8325491
+END:VEVENT
+BEGIN:VEVENT
+UID:2734bfb97a0b8708928016076a8b7f17754a1dc8@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270115T083000Z
+SUMMARY:Gottesdienst mit Abendmahl
+LOCATION:Brigittenkapelle\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8359774
+END:VEVENT
+BEGIN:VEVENT
+UID:43fdf1d6c399901a5f5bcf2beaa8601f92fd3a51@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270116T160000Z
+SUMMARY:Back-to-church  mit anschl. Beisammensein
+LOCATION:Evangelische Kirche Haag\, St. Katharina\, Creußen
+URL:https://www.evangelische-termine.de/detail-bt?ID=8311800
+END:VEVENT
+BEGIN:VEVENT
+UID:399df2aed755926fbe92c7e1574b6d10a843df55@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270116T170000Z
+SUMMARY:Teachers in Concert
+LOCATION:Hochschule für evangelische Kirchenmusik\, Bayreuth
+URL:https://www.evangelische-termine.de/detail-bt?ID=8357214
+END:VEVENT
+BEGIN:VEVENT
+UID:8dceaa248b4219ae62e1048362896808bd9cfa73@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270116T173000Z
+SUMMARY:Gottesdienst
+LOCATION:Gottesackerkirche\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8359780
+END:VEVENT
+BEGIN:VEVENT
+UID:291086ef007f5f9d7874b279a3f673bd15eea524@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270117
+SUMMARY:Gottesdienst mit Abendmahl
+LOCATION:Gemeindehaus Pegnitz oben\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8359783
+END:VEVENT
+BEGIN:VEVENT
+UID:ff730776ce49f39d877961b708e2d3a4fa67f87a@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270117T081500Z
+SUMMARY:Gottesdienst
+LOCATION:Christuskirche\, Auerbach i.d.OPf.\, Auerbach
+URL:https://www.evangelische-termine.de/detail-bt?ID=8318560
+END:VEVENT
+BEGIN:VEVENT
+UID:988839a0820918fb3b005b15aed9bcb9c3a85d2b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270117T081500Z
+SUMMARY:Gottesdienst
+LOCATION:St. Susannae Kirche\, Plech
+URL:https://www.evangelische-termine.de/detail-bt?ID=8358318
+END:VEVENT
+BEGIN:VEVENT
+UID:fa407797655376e4d015ae45a6832080c28d4791@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270117T083000Z
+SUMMARY:Gottesdienst Velden
+LOCATION:Marienkirche Velden\, Velden
+URL:https://www.evangelische-termine.de/detail-bt?ID=8374670
+END:VEVENT
+BEGIN:VEVENT
+UID:c45e06d08767c7e7a14b6049c79d0664cb7b9cc9@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270117T090000Z
+SUMMARY:Gottesdienst in der Kreuzkirche in Eschenbach
+LOCATION:Kreuzkirche Eschenbach\, Eschenbach
+URL:https://www.evangelische-termine.de/detail-bt?ID=8325497
+END:VEVENT
+BEGIN:VEVENT
+UID:af0538d11f33160755e7bbf7cc1333273d7206fc@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270117T093000Z
+SUMMARY:Gottesdienst
+LOCATION:Jakobuskirche Bronn\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8320684
+END:VEVENT
+BEGIN:VEVENT
+UID:35c1063480f57b7e3b830df6d286f674b0015c0f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270117T173000Z
+SUMMARY:Gottesdienst
+LOCATION:St. Georgskirche in Riegelstein\, Betzenstein
+URL:https://www.evangelische-termine.de/detail-bt?ID=8358319
+END:VEVENT
+BEGIN:VEVENT
+UID:b088816a529ff131e827ea114a67d24ef92415ac@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270119T180000Z
+SUMMARY:SiC - Students in Concert
+LOCATION:Hochschule für evangelische Kirchenmusik\, Bayreuth
+URL:https://www.evangelische-termine.de/detail-bt?ID=8357229
+END:VEVENT
+BEGIN:VEVENT
+UID:b328f44484670befc8186eb29f330f1055a584c6@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270122T083000Z
+SUMMARY:Gottesdienst
+LOCATION:Brigittenkapelle\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8359785
+END:VEVENT
+BEGIN:VEVENT
+UID:4ae32358ef312020200c4ebaf574bc462782d4c0@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270122T093000Z
+SUMMARY:Gottesdienst
+LOCATION:Tagespflege Arche\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8359788
+END:VEVENT
+BEGIN:VEVENT
+UID:336002121e5e6af6619c1bae0706a69f813657fa@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270123T173000Z
+SUMMARY:Familiengottesdienst
+LOCATION:Buchau\, St. Matthias und Anna\, Pegnitz-Buchau\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8359791
+END:VEVENT
+BEGIN:VEVENT
+UID:9e58ba2d7e3cb6462e61454b6d6a740d61fa58ef@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270124T073000Z
+SUMMARY:Gottesdienst Königstein
+LOCATION:St. Georgskirche\, Königstein
+URL:https://www.evangelische-termine.de/detail-bt?ID=8114224
+END:VEVENT
+BEGIN:VEVENT
+UID:55c10e2ee7ca06808e1f1af55e8d302459fb1f86@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270124T074500Z
+SUMMARY:Gottesdienst
+LOCATION:Evangelische Kirche Haag\, St. Katharina\, Creußen
+URL:https://www.evangelische-termine.de/detail-bt?ID=8311801
+END:VEVENT
+BEGIN:VEVENT
+UID:bb64e293d6d0ccf7b1669fd8ceffde680880d7f1@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270124T080000Z
+SUMMARY:Gottesdienst
+LOCATION:St. Michaels- und Jakobuskirche\, Ahorntal
+URL:https://www.evangelische-termine.de/detail-bt?ID=8322525
+END:VEVENT
+BEGIN:VEVENT
+UID:0be5364c246bd98c8f46c81e5644d36db4310317@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270124T081500Z
+SUMMARY:Gottesdienst
+LOCATION:Christuskirche\, Auerbach i.d.OPf.\, Auerbach
+URL:https://www.evangelische-termine.de/detail-bt?ID=8318562
+END:VEVENT
+BEGIN:VEVENT
+UID:3109d678ec6ccc3433a1b45bcb000f7a083b8ea3@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270124T081500Z
+SUMMARY:Gottesdienst
+LOCATION:Stadtpfarrkirche Betzenstein\, Betzenstein
+URL:https://www.evangelische-termine.de/detail-bt?ID=8301612
+END:VEVENT
+BEGIN:VEVENT
+UID:3affea95b7647ebc615d323b800a75abb516c199@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270124T081500Z
+SUMMARY:Gottesdienst mit Abendmahl
+LOCATION:Johanneskirche\, Pottenstein
+URL:https://www.evangelische-termine.de/detail-bt?ID=8320936
+END:VEVENT
+BEGIN:VEVENT
+UID:99993b1a01c07a9715603523cb342ccaf443255a@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270124T093000Z
+SUMMARY:Gottesdienst
+LOCATION:Gemeindehaus Pegnitz oben\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8359813
+END:VEVENT
+BEGIN:VEVENT
+UID:1b65250dae5a5524cefb02af2a4af814e1c459e7@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270124T093000Z
+SUMMARY:Gottesdienst
+LOCATION:Jakobuskirche Bronn\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8320685
+END:VEVENT
+BEGIN:VEVENT
+UID:a916505986f12a36f6d9a3a03f7408e71b2d0819@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270124T150000Z
+SUMMARY:Gottesdienst zur Einheit der Christen
+LOCATION:Basilika Gößweinstein\, Gößweinstein
+URL:https://www.evangelische-termine.de/detail-bt?ID=8244264
+END:VEVENT
+BEGIN:VEVENT
+UID:32a7fd8e1874a99d8eb7d36150224fd992fc1a97@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270124T173000Z
+SUMMARY:Gottesdienst mit Abendmahl
+LOCATION:St. Susannae Kirche\, Plech
+URL:https://www.evangelische-termine.de/detail-bt?ID=8358320
+END:VEVENT
+BEGIN:VEVENT
+UID:a1736a0d9d0aa577d2efa3670de44e7ccc97f260@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270129T083000Z
+SUMMARY:Gottesdienst
+LOCATION:Brigittenkapelle\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8359815
+END:VEVENT
+BEGIN:VEVENT
+UID:15266c833d660effc455a23009b110e06941a323@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270129T180000Z
+SUMMARY:Schott & Dorn: „Ha Ha Halleluja“
+LOCATION:Lutherkirche\, Bayreuth
+URL:https://www.evangelische-termine.de/detail-bt?ID=7229404
+END:VEVENT
+BEGIN:VEVENT
+UID:890af55fd823d9f9095d93420d1fadef5159f830@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270130T173000Z
+SUMMARY:Gottesdienst
+LOCATION:Gottesackerkirche\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8359818
+END:VEVENT
+BEGIN:VEVENT
+UID:7dc47d28c674fcac175eff447f5635d15e7306c9@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270131T074500Z
+SUMMARY:Gottesdienst
+LOCATION:Evangelische Kirche Haag\, St. Katharina\, Creußen
+URL:https://www.evangelische-termine.de/detail-bt?ID=8311802
+END:VEVENT
+BEGIN:VEVENT
+UID:2cd4947af0839d63cb5fb70234b4ada538170404@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270131T081500Z
+SUMMARY:Gottesdienst
+LOCATION:Christuskirche\, Auerbach i.d.OPf.\, Auerbach
+URL:https://www.evangelische-termine.de/detail-bt?ID=8318565
+END:VEVENT
+BEGIN:VEVENT
+UID:4a51321dab202b2480b40701c8d9e791acf0849b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270131T081500Z
+SUMMARY:Gottesdienst
+LOCATION:St. Susannae Kirche\, Plech
+URL:https://www.evangelische-termine.de/detail-bt?ID=8358321
+END:VEVENT
+BEGIN:VEVENT
+UID:b1adefe9a81232951801373aa45c1f0fc8772405@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270131T083000Z
+SUMMARY:Gottesdienst Velden
+LOCATION:Marienkirche Velden\, Velden
+URL:https://www.evangelische-termine.de/detail-bt?ID=8374673
+END:VEVENT
+BEGIN:VEVENT
+UID:54737710b2381691ebc64aae81d74740534746e1@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270131T090000Z
+SUMMARY:Gottesdienst in der Kreuzkirche in Eschenbach
+LOCATION:Kreuzkirche Eschenbach\, Eschenbach
+URL:https://www.evangelische-termine.de/detail-bt?ID=8335878
+END:VEVENT
+BEGIN:VEVENT
+UID:e9f1af5b87767a9d3bb34826f0237a10822fa5e1@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270131T093000Z
+SUMMARY:Gottesdienst
+LOCATION:Gemeindehaus Pegnitz oben\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8359819
+END:VEVENT
+BEGIN:VEVENT
+UID:51fb761e4c9aff59a3b0e116d6b0a47071fb6ff2@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270131T093000Z
+SUMMARY:Gottesdienst
+LOCATION:Jakobuskirche Bronn\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8320686
+END:VEVENT
+BEGIN:VEVENT
+UID:4ae9ea0a9bc00c981588af301d90350afc4c0b8d@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270131T100000Z
+SUMMARY:Gottesdienst in der evangelischen Kirche in Gößweinstein
+LOCATION:Evang.-Luth. Kirche Gößweinstein\, Gößweinstein
+URL:https://www.evangelische-termine.de/detail-bt?ID=8244324
+END:VEVENT
+BEGIN:VEVENT
+UID:fb7195a69e1298b924f89625544fab42f0d9661d@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270131T160000Z
+SUMMARY:Konzert Gospelchor Rainbow
+LOCATION:Epiphaniaskirche\, Bayreuth
+URL:https://www.evangelische-termine.de/detail-bt?ID=8300070
+END:VEVENT
+BEGIN:VEVENT
+UID:4e8ddb286d5f240fb42d8a238e9bb185817d6057@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270131T180000Z
+SUMMARY:Gemeinsamer-GD: Ökum. Nacht der Lichter\, Chor Kirchahorn
+LOCATION:St. Michaels- und Jakobuskirche\, Ahorntal
+URL:https://www.evangelische-termine.de/detail-bt?ID=8322529
+END:VEVENT
+BEGIN:VEVENT
+UID:e8fd6d31d1e54b8f9f375debe00ace70a2213555@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270204T140000Z
+SUMMARY:Gottesdienst
+LOCATION:BRK Seniorenheim Eschenbach\, Eschenbach
+URL:https://www.evangelische-termine.de/detail-bt?ID=8325502
+END:VEVENT
+BEGIN:VEVENT
+UID:c3fe6ab7084f7eb4b96300593a982c378cfd9a08@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270205T083000Z
+SUMMARY:Gottesdienst
+LOCATION:Brigittenkapelle\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8359832
+END:VEVENT
+BEGIN:VEVENT
+UID:3730e205b24b280165c0f0e863a7cbd915ede76c@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270205T093000Z
+SUMMARY:Gottesdienst
+LOCATION:Aragon Seniorenheim\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8359833
+END:VEVENT
+BEGIN:VEVENT
+UID:85a375df8c9e3c060133ec28d4479db23a28222e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270206T173000Z
+SUMMARY:Gottesdienst
+LOCATION:Christuskirche\, Auerbach i.d.OPf.\, Auerbach
+URL:https://www.evangelische-termine.de/detail-bt?ID=8341122
+END:VEVENT
+BEGIN:VEVENT
+UID:0aec936636c490344239726f4c960beaff289d76@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270206T173000Z
+SUMMARY:Gottesdienst
+LOCATION:Gottesackerkirche\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8359836
+END:VEVENT
+BEGIN:VEVENT
+UID:658080038cd7b4aaa69c642e196ec403ddf15ec7@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270207T081500Z
+SUMMARY:Gottesdienst
+LOCATION:St. Susannae Kirche\, Plech
+URL:https://www.evangelische-termine.de/detail-bt?ID=8358331
+END:VEVENT
+BEGIN:VEVENT
+UID:5de04e8292caec62fea6200f29536223778ba695@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270207T083000Z
+SUMMARY:Gottesdienst Königstein
+LOCATION:St. Georgskirche\, Königstein
+URL:https://www.evangelische-termine.de/detail-bt?ID=8114225
+END:VEVENT
+BEGIN:VEVENT
+UID:91f43c6954a995a1ab3cbeab35e1bbc49a4977ab@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270207T093000Z
+SUMMARY:Gottesdienst
+LOCATION:Gemeindehaus Pegnitz oben\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8359839
+END:VEVENT
+BEGIN:VEVENT
+UID:d5e535d548f9ae4116d6711c4bbb118aee8f47bb@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270207T093000Z
+SUMMARY:Gottesdienst
+LOCATION:Jakobuskirche Bronn\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8320687
+END:VEVENT
+BEGIN:VEVENT
+UID:be51f5ad32d48df7aa4cc43b6a4a2ecd30cb2c25@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270207T093000Z
+SUMMARY:Gottesdienst
+LOCATION:St. Georgskirche in Riegelstein\, Betzenstein
+URL:https://www.evangelische-termine.de/detail-bt?ID=8358332
+END:VEVENT
+BEGIN:VEVENT
+UID:43f6dc1541ee491d74e738dde394761be64fc37a@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270212
+SUMMARY:Gottesdienst mit Abendmahl
+LOCATION:Brigittenkapelle\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8359843
+END:VEVENT
+BEGIN:VEVENT
+UID:50c3724a57d4516267d21bdce9ba49a87301b989@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270213T173000Z
+SUMMARY:Gottesdienst mit Abendmahl
+LOCATION:Gottesackerkirche\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8359844
+END:VEVENT
+BEGIN:VEVENT
+UID:a2be2c291d193392bb44b066ed0ba2187597b87f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270214T081500Z
+SUMMARY:Gottesdienst
+LOCATION:Christuskirche\, Auerbach i.d.OPf.\, Auerbach
+URL:https://www.evangelische-termine.de/detail-bt?ID=8346452
+END:VEVENT
+BEGIN:VEVENT
+UID:a34dff70d8a9f70594482d2a43510c751602bad9@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270214T081500Z
+SUMMARY:Gottesdienst
+LOCATION:St. Susannae Kirche\, Plech
+URL:https://www.evangelische-termine.de/detail-bt?ID=8358333
+END:VEVENT
+BEGIN:VEVENT
+UID:17f1311f1b60f1a0357dbc1a55455bec3b45dfb6@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270214T081500Z
+SUMMARY:Gottesdienst
+LOCATION:Stadtpfarrkirche Betzenstein\, Betzenstein
+URL:https://www.evangelische-termine.de/detail-bt?ID=8301672
+END:VEVENT
+BEGIN:VEVENT
+UID:8d099b7e251c8feb515523afdf8383ddb3676437@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270214T090000Z
+SUMMARY:Gottesdienst in der Kreuzkirche in Eschenbach
+LOCATION:Kreuzkirche Eschenbach\, Eschenbach
+URL:https://www.evangelische-termine.de/detail-bt?ID=8325513
+END:VEVENT
+BEGIN:VEVENT
+UID:9244a0e05942e16cb028e668935d1c4c584b1fdf@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270214T093000Z
+SUMMARY:Gottesdienst
+LOCATION:Gemeindehaus Pegnitz oben\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8359847
+END:VEVENT
+BEGIN:VEVENT
+UID:71085a940381baff98787a42cbc4d4a2002b37e4@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270214T093000Z
+SUMMARY:Gottesdienst
+LOCATION:Jakobuskirche Bronn\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8320688
+END:VEVENT
+BEGIN:VEVENT
+UID:cb57a911ca5e5050cd6584fcc002cc2174bb2e00@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270214T100000Z
+SUMMARY:Familiengottesdienst
+LOCATION:Hainbronn\, Gemeindehaus\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8359850
+END:VEVENT
+BEGIN:VEVENT
+UID:b9cfb76aeb8e39d1cf3ded592c499cd341b4c606@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270214T170000Z
+SUMMARY:Ökumenischer Gottesdienst zum Valentinstag
+LOCATION:Katholische Pfarrkirche St. Laurentius Eschenbach\, Eschenbach
+URL:https://www.evangelische-termine.de/detail-bt?ID=8354337
+END:VEVENT
+BEGIN:VEVENT
+UID:1c01ffdd486efa9ad4d7dbf2183c78f8e2ae4258@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270219T180000Z
+SUMMARY:Masterkonzert Johanna Heunisch
+LOCATION:Hochschule für evangelische Kirchenmusik\, Bayreuth
+URL:https://www.evangelische-termine.de/detail-bt?ID=8378244
+END:VEVENT
+BEGIN:VEVENT
+UID:245298a861e0a93fce8c8532af4df9f0d9ff0edb@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270221T081500Z
+SUMMARY:Gottesdienst
+LOCATION:Christuskirche\, Auerbach i.d.OPf.\, Auerbach
+URL:https://www.evangelische-termine.de/detail-bt?ID=8346504
+END:VEVENT
+BEGIN:VEVENT
+UID:a50344bc109560023bf99f63c77e8bceb626f4c2@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270221T081500Z
+SUMMARY:Gottesdienst
+LOCATION:St. Susannae Kirche\, Plech
+URL:https://www.evangelische-termine.de/detail-bt?ID=8358340
+END:VEVENT
+BEGIN:VEVENT
+UID:6811f340482b0ebb9307e177bc1a04b0f9dd73c7@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270221T083000Z
+SUMMARY:Gottesdienst Königstein
+LOCATION:St. Georgskirche\, Königstein
+URL:https://www.evangelische-termine.de/detail-bt?ID=8114226
+END:VEVENT
+BEGIN:VEVENT
+UID:89411c27fd1769e4de8e8aa7ce214590fe937940@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270221T093000Z
+SUMMARY:Gottesdienst
+LOCATION:Jakobuskirche Bronn\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8320689
+END:VEVENT
+BEGIN:VEVENT
+UID:0c1750d5082d87f7fbb046b6ac8c9252850e5e1b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270221T100000Z
+SUMMARY:Gottesdienst in der evangelischen Kirche in Gößweinstein
+LOCATION:Evang.-Luth. Kirche Gößweinstein\, Gößweinstein
+URL:https://www.evangelische-termine.de/detail-bt?ID=8133096
+END:VEVENT
+BEGIN:VEVENT
+UID:fc692cc439e0b92b52d9ce2a73cfba2851abbb8b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270221T160000Z
+SUMMARY:Karisma
+LOCATION:Katharina-von-Bora-Kirche\, Bayreuth
+URL:https://www.evangelische-termine.de/detail-bt?ID=8345601
+END:VEVENT
+BEGIN:VEVENT
+UID:1f893009f4fba0ed267a9c1218ba79bedab4e129@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270221T173000Z
+SUMMARY:Gottesdienst
+LOCATION:St. Georgskirche in Riegelstein\, Betzenstein
+URL:https://www.evangelische-termine.de/detail-bt?ID=8358341
+END:VEVENT
+BEGIN:VEVENT
+UID:b822f7b6a6b603ea5e8c60115655f8868a744c6b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270228T081500Z
+SUMMARY:Gottesdienst
+LOCATION:Christuskirche\, Auerbach i.d.OPf.\, Auerbach
+URL:https://www.evangelische-termine.de/detail-bt?ID=8346505
+END:VEVENT
+BEGIN:VEVENT
+UID:de34eb266dc8a11ec238952654c7d7e8c76db3d4@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270228T081500Z
+SUMMARY:Gottesdienst
+LOCATION:Stadtpfarrkirche Betzenstein\, Betzenstein
+URL:https://www.evangelische-termine.de/detail-bt?ID=8301679
+END:VEVENT
+BEGIN:VEVENT
+UID:56d2abb79e4aebfb3aa8cd66f0c8b97435b111ee@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270228T090000Z
+SUMMARY:Gottesdienst in der Kreuzkirche in Eschenbach
+LOCATION:Kreuzkirche Eschenbach\, Eschenbach
+URL:https://www.evangelische-termine.de/detail-bt?ID=8325514
+END:VEVENT
+BEGIN:VEVENT
+UID:81f430d2be3c0f8efda98df35d3bd161e91521bb@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270228T093000Z
+SUMMARY:Gottesdienst
+LOCATION:Jakobuskirche Bronn\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8320690
+END:VEVENT
+BEGIN:VEVENT
+UID:b1112c4c2ab58fb8d26e97a6c5e98cec1a377f5f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270228T173000Z
+SUMMARY:Gottesdienst
+LOCATION:St. Susannae Kirche\, Plech
+URL:https://www.evangelische-termine.de/detail-bt?ID=8358344
+END:VEVENT
+BEGIN:VEVENT
+UID:6a36c8ddf19b7c527a00c2788e3e3bcd19b25c78@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270304T140000Z
+SUMMARY:Gottesdienst
+LOCATION:BRK Seniorenheim Eschenbach\, Eschenbach
+URL:https://www.evangelische-termine.de/detail-bt?ID=8325518
+END:VEVENT
+BEGIN:VEVENT
+UID:fc1c3856f2f5ec6fa689498cb6240772ee30ee4d@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270305T180000Z
+SUMMARY:Weltgebetstag der Frauen
+LOCATION:Bichof-Nausea-Platz 1\, Waischenfeld
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129ea13106b42c3798680
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:5e890ca4961bc3a6cb7510d7f2edfe67b2af2239@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270305T180000Z
+SUMMARY:Ökumenischer Weltgebetstag 2027 - Pfarrkirche Kirchenthumbach
+LOCATION:Kath. Pfarrheim Kirchenthumbach\, Kirchenthumbach
+URL:https://www.evangelische-termine.de/detail-bt?ID=8325543
+END:VEVENT
+BEGIN:VEVENT
+UID:cfc4881b95f9d03f17c18d99dc9bfedd2864c2b7@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270305T170000Z
+SUMMARY:100 Jahre Weltgebetstag der Frauen
+LOCATION:Ort siehe Link\, Auerbach
+URL:https://www.heimat-info.de/veranstaltungen/c6842c25-3fbb-4e50-aa1f-3c
+ ccb9e7c41d
+END:VEVENT
+BEGIN:VEVENT
+UID:e9811f547eabba6c6312955e7bcadce1000e3c5c@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270306T173000Z
+SUMMARY:Gottesdienst
+LOCATION:Christuskirche\, Auerbach i.d.OPf.\, Auerbach
+URL:https://www.evangelische-termine.de/detail-bt?ID=8346506
+END:VEVENT
+BEGIN:VEVENT
+UID:29f2bb7e48aa4881ba6afdf73833275aa47dc720@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270320T180000Z
+SUMMARY:Frühlingskonzert Musikverein Kirchehrenbach
+LOCATION:Georg-Wagner-Straße\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6b0a3d8d3106b42c37cc996
+ 5
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,511 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pegnitz-was-los//DE
+X-WR-CALNAME:Pegnitz: Märkte
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:d2190dc57283a2f9256f4e0a82137b1e9842f507@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270108T083000Z
+SUMMARY:Bauernmarkt Forchheim
+LOCATION:Paradeplatz\, Forchheim
+URL:https://www.fraenkische-schweiz.com/detail/id=6b0ffab73106b42c374b8fb
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:36c219d96c74aa569f718b447d714bef278b6470@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270110T120000Z
+SUMMARY:Second-Hand-Basar Troschenreuth
+LOCATION:Troschenreuth\, Pegnitz
+URL:https://www.pegnitz.de/aktuelles/veranstaltungskalender/2027/second-h
+ and-basar-troschenreuth.html
+END:VEVENT
+BEGIN:VEVENT
+UID:08984d11e7bfb36c13d915b2aca67ed2c18c66ae@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270122T083000Z
+SUMMARY:Bauernmarkt Forchheim
+LOCATION:Paradeplatz\, Forchheim
+URL:https://www.fraenkische-schweiz.com/detail/id=6b0ffad43106b42c374baff
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:9cc8856ddf1c445f54bc2ced47155c9a28ff8796@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270131T120000Z
+SUMMARY:Love Dates Hochzeitsmesse
+LOCATION:Ort siehe Link\, Betzenstein
+URL:https://www.eventfinder.de/veranstaltungen-pottenstein.php
+END:VEVENT
+BEGIN:VEVENT
+UID:a3e99f39814de158066db2b8db10622ca4486b0f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270207T120000Z
+SUMMARY:Wintermarkt mit offenem Sonntag
+LOCATION:Innenstadt\, Auerbach
+URL:https://www.attraktives-auerbach.de/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:bfeb68ad79e13ff4ec60a5a48db07ab281010370@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270207
+SUMMARY:Trödelmarkt
+LOCATION:Fichtelgebirgshof\, Himmelkron
+URL:https://meine-flohmarkt-termine.de/de/plz-gebiet/95
+END:VEVENT
+BEGIN:VEVENT
+UID:ff2f9533d997a9ab429d92dd457a032d0c97a5f3@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270212T083000Z
+SUMMARY:Bauernmarkt Forchheim
+LOCATION:Paradeplatz\, Forchheim
+URL:https://www.fraenkische-schweiz.com/detail/id=6b0ffaeb3106b42c374bcd5
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:9caf1ec9fb82d5cba65751938221080dd42a815f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270226T083000Z
+SUMMARY:Bauernmarkt Forchheim
+LOCATION:Paradeplatz\, Forchheim
+URL:https://www.fraenkische-schweiz.com/detail/id=6b0ffb053106b42c374be2c
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:d783383aded602b21e0f21976a282e1002cf79d5@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270227T090000Z
+SUMMARY:Ostermarkt der Volkshochschule Creußen
+LOCATION:Bahnhofstraße 11\, Creußen
+URL:https://www.fraenkische-schweiz.com/detail/id=6b0a3d663106b42c37cc774
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:5371b840c40c95f2c97cde0b1b7d9b45ad84efc8@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270228T090000Z
+SUMMARY:Ostermarkt der Volkshochschule Creußen
+LOCATION:Bahnhofstraße 11\, Creußen
+URL:https://www.fraenkische-schweiz.com/detail/id=6b0a3d663106b42c37cc77c
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:f51ae544352aee580091401ce919bacb720cec6d@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270228T133000Z
+SUMMARY:Verschenkebasar
+LOCATION:Paul-Keller-Str. 17\, Forchheim
+URL:https://www.fraenkische-schweiz.com/detail/id=6af3b0f6296cbb9a39bdb3d
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:a949ec5fc5c56bdd6ccb1c3b2ad7649ccc0ec8bf@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270307T090000Z
+SUMMARY:Jahrmarkt
+LOCATION:Paradeplatz\, Forchheim
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129eaa3106b42c37986bc
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:7d1ce629be0477d5f5832834aeb9c859a944cb67@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270307T123000Z
+SUMMARY:Frühjahrs-Secondhand-Basar
+LOCATION:Bischof-Nausea-Platz\, Waischenfeld
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129eaf3106b42c37986e2
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:35db286635096eb109f1c2649c749c3e0f50906e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270310T150000Z
+SUMMARY:Ausbildungsmesse
+LOCATION:Oberes Tor 18\, Hollfeld
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19357b758d190639b5b93
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:f526cd749e75c36635473c32107ab57c63a1c858@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270312T083000Z
+SUMMARY:Bauernmarkt Forchheim
+LOCATION:Paradeplatz\, Forchheim
+URL:https://www.fraenkische-schweiz.com/detail/id=6b0ffb273106b42c374c03d
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:c5af0f741ae4324e85e126fd947d614a0dca4d8b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270313T100000Z
+SUMMARY:Frühjahrsmarkt Schloss Wiesenthau
+LOCATION:Schlossplatz 1\, Wiesenthau
+URL:https://www.fraenkische-schweiz.com/detail/id=6b17e3a41dd67e00d7d4428
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:23ddb29155d2fc847c012d501bd9310137618076@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270314T090000Z
+SUMMARY:Frühjahrsmarkt Schloss Wiesenthau
+LOCATION:Schlossplatz 1\, Wiesenthau
+URL:https://www.fraenkische-schweiz.com/detail/id=6b17e3ac1dd67e00d7d4495
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:a6f19b8c22875824bf333e1b52b15728ece48c46@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270314T093000Z
+SUMMARY:EBSer Frühjahrsmarkt mit verkaufsoffenem Sonntag
+LOCATION:Hauptstraße\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6b0a3d793106b42c37cc858
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:bcdca80041acaa2c06c05f982104c3ae9ec2214a@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270314T120000Z
+SUMMARY:Ostereiermarkt
+LOCATION:Kirchenplatz 9\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6b0a3d7c3106b42c37cc87b
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:48499b32d85c3ac5d7450eefd97719e2a42bd92c@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270320T090000Z
+SUMMARY:Allerlei aus Ei
+LOCATION:Kapellenstr. 16\, Forchheim
+URL:https://www.fraenkische-schweiz.com/detail/id=6a85d0e90d2183888d53a50
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:7a51099cfac4c4d8f0865fd5619db64a7ec739d2@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270320T090000Z
+SUMMARY:Lenzrosen- und Ostermarkt
+LOCATION:Marktplatz 1\, Thurnau
+URL:https://www.fraenkische-schweiz.com/detail/id=6ae13ba731ab7167a2d94ab
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:d5e530e7b577b6cc13d2e29f9ff925f15ed24443@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270321T090000Z
+SUMMARY:Allerlei aus Ei
+LOCATION:Kapellenstr. 16\, Forchheim
+URL:https://www.fraenkische-schweiz.com/detail/id=6a85d0eb0d2183888d53a64
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:ce31d8f2761093ff7e068778d6b75e2f68c9b6ec@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270321T090000Z
+SUMMARY:Jahrmarkt und verkaufsoffener Sonntag
+LOCATION:Paradeplatz\, Forchheim
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129ee63106b42c3798ac7
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:4adacaaec5791528a472fc9ec97b8cae804c57f8@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270321T090000Z
+SUMMARY:Lenzrosen- und Ostermarkt
+LOCATION:Marktplatz 1\, Thurnau
+URL:https://www.fraenkische-schweiz.com/detail/id=6ae13ba831ab7167a2d94ac
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:cc9c16ba83f69794504895be44047a689d05d6b3@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270321T090000Z
+SUMMARY:Palmmarkt mit verkaufsoffenen Sonntag
+LOCATION:Marienplatz\, Hollfeld
+URL:https://www.fraenkische-schweiz.com/detail/id=6b00e01f6ec6b7909981c01
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:0d1833b1ac31e92ba701c2bd542934f06c28df41@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270327T090000Z
+SUMMARY:Allerlei aus Ei
+LOCATION:Kapellenstr. 16\, Forchheim
+URL:https://www.fraenkische-schweiz.com/detail/id=6a85d0ed0d2183888d53a6d
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:74d9de2a8b68a2c9eed4f9d75c9202ebbf34c945@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270328T080000Z
+SUMMARY:Allerlei aus Ei
+LOCATION:Kapellenstr. 16\, Forchheim
+URL:https://www.fraenkische-schweiz.com/detail/id=6a85d0ef0d2183888d53a81
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:7fcccf3df2c5ec73e74714d3f46021ef9baa722c@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270329T080000Z
+SUMMARY:Allerlei aus Ei
+LOCATION:Kapellenstr. 16\, Forchheim
+URL:https://www.fraenkische-schweiz.com/detail/id=6a85d0f10d2183888d53a94
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:0204f58aeff11f29935be0c0ff98148c76d46b73@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270404
+SUMMARY:Trödelmarkt
+LOCATION:Fichtelgebirgshof\, Himmelkron
+URL:https://meine-flohmarkt-termine.de/de/plz-gebiet/95
+END:VEVENT
+BEGIN:VEVENT
+UID:3f738ad3ad1011847186cf0e3f9b2d16c1be333c@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270417
+SUMMARY:Gewerbeschau
+LOCATION:Ort siehe Link\, Auerbach
+URL:https://www.neuhaus-pegnitz.de/downloads/08-2025-aufrufmesse.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:31605006a4796cd7176352319d036249c6e51107@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270418T080000Z
+SUMMARY:Jahrmarkt und verkaufsoffener Sonntag
+LOCATION:Paradeplatz\, Forchheim
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1a8934758d190639e6109
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:107da4d66a5e67153b262ee199b6c836ab8bd017@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270418
+SUMMARY:Gewerbeschau
+LOCATION:Ort siehe Link\, Auerbach
+URL:https://www.neuhaus-pegnitz.de/downloads/08-2025-aufrufmesse.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:0fb82fed89d31366ca17e9272ffcc65b41e5b1a0@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270424T070000Z
+SUMMARY:Großer Bayreuther Flohmarkt
+LOCATION:Volksfestplatz\, Bayreuth
+URL:https://www.bayreuth-tourismus.de/innenstadt/einkaufen/maerkte/grosse
+ r-bayreuther-flohmarkt/
+END:VEVENT
+BEGIN:VEVENT
+UID:a08aced71d7a1a7afbc39fb1adbe0ec510d78e98@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270425T110000Z
+SUMMARY:Frühlingsmarkt mit offenem Sonntag
+LOCATION:Innenstadt\, Auerbach
+URL:https://www.attraktives-auerbach.de/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:d51c6dba4ff59e2bb589a2b6512c03567ff71c94@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270425T070000Z
+SUMMARY:Großer Bayreuther Flohmarkt
+LOCATION:Volksfestplatz\, Bayreuth
+URL:https://www.bayreuth-tourismus.de/innenstadt/einkaufen/maerkte/grosse
+ r-bayreuther-flohmarkt/
+END:VEVENT
+BEGIN:VEVENT
+UID:5ababb5f46d854cf8c8143b407f383e8def7e952@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270508T080000Z
+SUMMARY:Kirchweih in Wohlmuthshüll
+LOCATION:Wohlmuthshüller Straße\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6b0ea9933106b42c3714c84
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:dcd5efda9bc4eb8c560701b7699fa7be299ccf21@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270508T080000Z
+SUMMARY:Kunsthandwerkermarkt
+LOCATION:Kapellenstr. 16\, Forchheim
+URL:https://www.fraenkische-schweiz.com/detail/id=6a85d0f60d2183888d53ab4
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:f64b11d4206a1e6d79b757c0844e8625b6d7b611@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270509T080000Z
+SUMMARY:Kirchweih in Wohlmuthshüll
+LOCATION:Wohlmuthshüller Straße\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6b0ea9963106b42c3714ca2
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:7d4fe3d81d51594addfae4594f6ac3fad278e73c@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270509T080000Z
+SUMMARY:Kunsthandwerkermarkt
+LOCATION:Kapellenstr. 16\, Forchheim
+URL:https://www.fraenkische-schweiz.com/detail/id=6a85d0f80d2183888d53abe
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:73a20be9e654c4437eba6a252bef3a5d1e55b0bd@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270510T080000Z
+SUMMARY:Kirchweih in Wohlmuthshüll
+LOCATION:Wohlmuthshüller Straße\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6b0ea9993106b42c3714cd4
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:d3ddc1f0876319b1db5d9cba7995e9ab0fb685ea@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270725T080000Z
+SUMMARY:Sommerkirchweih
+LOCATION:Marktplatz\, Thurnau
+URL:https://www.fraenkische-schweiz.com/detail/id=6b2271fd758d19063930a79
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:4cb8bdb017f3a0da3299929ff357336dc2c94b98@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270912T110000Z
+SUMMARY:Spätsommermarkt mit offenem Sonntag
+LOCATION:Innenstadt\, Auerbach
+URL:https://www.attraktives-auerbach.de/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:57bb7500b7eb8a6915f2acb2100c0c8b578d8176@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270926T080000Z
+SUMMARY:Großer Herbstmarkt im Wildpark Hundshaupten
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b12a00c3106b42c3799630
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:5f41283493ab4b02d7663d815ff44e87d5ebde4c@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271003T080000Z
+SUMMARY:Jahrmarkt und verkaufsoffener Sonntag
+LOCATION:Paradeplatz\, Forchheim
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1a8b81758d190639e96c8
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:a7fc4675a407000cd5f374733d3961c13e6fdfd6@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271031T120000Z
+SUMMARY:Herbstmarkt mit offenem Sonntag
+LOCATION:Innenstadt\, Auerbach
+URL:https://www.attraktives-auerbach.de/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:cb3c23f55f7b6d6e6cbf7998093281a689291db7@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271101T090000Z
+SUMMARY:Allerheiligen-Markt in Gößweinstein
+LOCATION:Viktor-von-Scheffel Straße\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed196edbeff1f3fd900c6
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:43d750f567d61528dd2f0439436eb0c265ca41ea@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271107T090000Z
+SUMMARY:Jahrmarkt und verkaufsoffener Sonntag
+LOCATION:Paradeplatz\, Forchheim
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1a8bc0758d190639e990f
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:4f0d7149d60bab7c88412927bd891072aa09dc91@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271120T160000Z
+SUMMARY:Vorweihnachtlicher Adventsmarkt in Kleingesee
+LOCATION:Kleingesee\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed196fdbeff1f3fd900c7
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:24141540b996099f072678dcd92093125f448049@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271121T130000Z
+SUMMARY:Vorweihnachtlicher Adventsmarkt in Kleingesee
+LOCATION:Kleingesee\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed196fdbeff1f3fd900c9
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:6d7b4b83960817a02e01b222e9e3ac654048a29a@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271127T153000Z
+SUMMARY:Weihnachtsmarkt in Wichsenstein
+LOCATION:Wichsenstein\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed196fdbeff1f3fd900cb
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:b35675bf81aa350365dd6d5a81498ff8edfb653c@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271128T130000Z
+SUMMARY:Weihnachtsmarkt in Wichsenstein
+LOCATION:Wichsenstein\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed1970dbeff1f3fd900cc
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:6969ebd9d929970f75e4448de2d11f51ef645a5f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271203T100000Z
+SUMMARY:38. Weihnachtstöpfermarkt Thurnau
+LOCATION:Marktplatz 1\, Thurnau
+URL:https://www.fraenkische-schweiz.com/detail/id=6add393ca84abafbd214ca1
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:719c213d4f0de194b4b7915773a41ee4fed3a74e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271204T100000Z
+SUMMARY:38. Weihnachtstöpfermarkt Thurnau
+LOCATION:Marktplatz 1\, Thurnau
+URL:https://www.fraenkische-schweiz.com/detail/id=6add393ca84abafbd214ca2
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:a1a1d7bce756a0e74c907b45c3987cce5df5296c@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271205T100000Z
+SUMMARY:38. Weihnachtstöpfermarkt Thurnau
+LOCATION:Marktplatz 1\, Thurnau
+URL:https://www.fraenkische-schweiz.com/detail/id=6add393ca84abafbd214ca4
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:80dbf36023eaa7c62993dfd05b7306e841ca3845@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271210T160000Z
+SUMMARY:Gößweinsteiner Weihnachtsmarkt
+LOCATION:Burgstraße 6\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed1972dbeff1f3fd900d5
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:f726d762012705eaab21789bbe52fc38e5489c65@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271211T140000Z
+SUMMARY:Gößweinsteiner Weihnachtsmarkt
+LOCATION:Burgstraße 6\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed1972dbeff1f3fd900d7
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:a8ff4ad34be7b56ca242815a678371f5776722d7@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271212T100000Z
+SUMMARY:Gößweinsteiner Weihnachtsmarkt
+LOCATION:Burgstraße 6\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed1972dbeff1f3fd900d8
+ e
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,4948 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pegnitz-was-los//DE
+X-WR-CALNAME:Pegnitz: Feste, Treffs und mehr
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:cc54f5f7cdc116307e9128ecef218a20ffe824e6@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261224T170000Z
+SUMMARY:Geführte Tour "Braukunstwelt"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=693b7e174ab3bd5a5ff7e5c
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:0ddcae7d558721c2dbf012f9438bb1608fb9c760@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261225T150000Z
+SUMMARY:Bayreuther Katakomben Führung
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=65fb2eac170d7bb42d51c94
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:4f485c5c1c0efa9c42f8495dd3dd149919fd1435@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261226T100000Z
+SUMMARY:Burgführung Egloffstein
+LOCATION:Burg Egloffstein\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b226fa5758d1906392f041
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:674e1ff2fc92e9c6fdf8a4d18479106ce14941a8@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261226T130000Z
+SUMMARY:Luchsfütterung Wildpark Hundshaupten
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b211f9b758d190639fd3aa
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:51a0de8f1cb7294540058357538ea35074c41dbe@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261226T160000Z
+SUMMARY:Höhlenzauber Sophie at night 3-Gang-Burgmenü
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=69b0b7b7f4694449b9c38d5
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:6a3fefc44b66314026b313a8ac71240d66c7244b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261226T170000Z
+SUMMARY:Geführte Tour "Braukunstwelt"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=693b7e174ab3bd5a5ff7e5c
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:8a13227ec10584b8dd8c6b63c50b2fdba366ccde@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261226T160000Z
+SUMMARY:Lichterprozession zur Ewigen Anbetung
+LOCATION:Ortsmitte\, Gößweinstein
+URL:https://reise-geheimtipp.de/2026/11/05/die-ewige-anbetung-in-der-frae
+ nkischen-schweiz/
+END:VEVENT
+BEGIN:VEVENT
+UID:dd6b871921d3140c8afe72e04b52dc166b7c2ecc@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261226T150000Z
+SUMMARY:Bayreuther Katakomben Führung
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=65fb2eac170d7bb42d51c94
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:625d794c9c62f5b24db90f742c8ae1bc353a79af@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261227T143000Z
+SUMMARY:Waldweihnacht im Püttlachtal
+LOCATION:Erlebnisführung\, Pottenstein
+URL:https://mivent.app/de/bayern/events/pottenstein/silvester-fackelwande
+ rung/2026-12-31
+END:VEVENT
+BEGIN:VEVENT
+UID:f4aef0415d89d693367aa9b4d6869112e0824029@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20261227
+SUMMARY:Geführte Tour "Maisel´s Bier-Erlebniswelt"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=65fb2eab170d7bb42d51c93
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:88f2db3ff34278eeb9dd2a22a90ad8efcd088ae4@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261229T070000Z
+SUMMARY:Ewige Anbetung in der Pfarrei Waischenfeld
+LOCATION:Schloßberg\, Waischenfeld
+URL:https://www.fraenkische-schweiz.com/detail/id=69910188f07efd8a1a74fac
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:3962a26c0b28413d66242b621d8555fd48c44b3c@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261229T180000Z
+SUMMARY:Raunachtfeier am Feuerwehrhaus
+LOCATION:Kirchahorn\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6929c719181c38c24191e95
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:e83d11fee8210b689b0e73a02ef40c037a8cba17@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20261231
+SUMMARY:Frisco Silvesterparty 2026
+LOCATION:Fisco Bayreuth - Disco\, Club\, Bar\, Bayreuth
+URL:https://ticketerlebnis.de/shop/bayreuth/frisco-silvesterparty-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:95e7fb882cdb46ece67c88c456601644419ba3fc@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20261231
+SUMMARY:Le Petit Chef & Friends
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ad936daa80e6aaf60cf949
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:b6c386e128bf5e7b3e761a7b0711f2408a4c00bb@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261231T090000Z
+SUMMARY:Silvester-Frühschoppen
+LOCATION:Wirtshaus am Gnock in Elbersberg\, Pottenstein
+URL:https://www.pottenstein.de/detail?silvester-fruehschoppen-634201&lang
+ =de
+END:VEVENT
+BEGIN:VEVENT
+UID:afcd62434e17645375ffc4b23886845235877421@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261231T160000Z
+SUMMARY:Ewige Anbetung mit Lichterprozession in Nankendorf
+LOCATION:Nankendorf\, Waischenfeld
+URL:https://www.fraenkische-schweiz.com/detail/id=69910189f07efd8a1a74fba
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:aee270066b53349e3517bd16afa1d0cb9ae08de4@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261231T173000Z
+SUMMARY:Silvester im Liebesbier
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=68ebc8fea6b0d68b7d38365
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:5bac8da7cdf739193b716f8a5ada66da00d79295@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261231T180000Z
+SUMMARY:Burg Rabenstein: Glänzender Jahreswechsel
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=69208cc8181c38c241259be
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:cabdb6b0136ee7abac0422e5060df1561638cdfd@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261231T143000Z
+SUMMARY:Fackelwanderung zur Teufelshöhle\, mit Glühwein
+LOCATION:Treffpunkt Rathaus\, Pottenstein
+URL:https://mivent.app/de/bayern/events/pottenstein/silvester-fackelwande
+ rung/2026-12-31
+END:VEVENT
+BEGIN:VEVENT
+UID:0dd61ca52acb5f7d4aeedd848ec306dae2b0b25e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261231T133000Z
+SUMMARY:Silvester-Fackelwanderung
+LOCATION:Tourismusbüro\, Pottenstein
+URL:https://www.pottenstein.de/tourismus-freizeit/veranstaltungen
+END:VEVENT
+BEGIN:VEVENT
+UID:7051a9cac304b3b50745a11bee803cba60eb6c0b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20261231T133000Z
+SUMMARY:Fackel-Silvesterwanderung
+LOCATION:Ort siehe Link\, Pottenstein
+URL:https://www.pottenstein.de/detail?fackel-silvesterwanderung-ausgebuch
+ t--618272&lang=de
+END:VEVENT
+BEGIN:VEVENT
+UID:bd889b25451c71085feb0edb8096ec8bb1be88be@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270101T150000Z
+SUMMARY:Neujahrsböllern in Kirchenbirkig
+LOCATION:Ort siehe Link\, Pottenstein
+URL:https://www.pottenstein.de/detail?neujahrsboellern-in-kirchenbirkig-6
+ 62901&lang=de
+END:VEVENT
+BEGIN:VEVENT
+UID:6e6d6c14e9cc466cc63ec16b961217a137e32ea3@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270101T160000Z
+SUMMARY:Christbaumversteigerung im Feuerwehrhaus
+LOCATION:Oberailsfeld\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=69208cbf181c38c241259ac
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:3b05460c8d0a0c6932e04b26f6b15fb56afffcfe@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270101T160000Z
+SUMMARY:Höhlenzauber Sophie at night 3-Gang-Burgmenü
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=69b0b7b8f4694449b9c38e1
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:b73de5a00516736d78b04162dd92fdb7afabccc4@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270102T073000Z
+SUMMARY:Mehrtages-Skifahrt nach Spital am Pyhrn
+LOCATION:Hinterstoder/Wurzeralm\, Auerbach
+URL:https://www.heimat-info.de/veranstaltungen/2efa9ad9-4133-4cb3-b735-86
+ b164f9f4fe
+END:VEVENT
+BEGIN:VEVENT
+UID:6231eb137d4d673fa7ddcdfccd83fb5408fe325a@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270102T090000Z
+SUMMARY:Sternsingeraktion 2027
+LOCATION:Ort siehe Link\, Auerbach
+URL:https://www.heimat-info.de/veranstaltungen/66a2f605-4330-40b3-9521-3c
+ 06df1d43dd
+END:VEVENT
+BEGIN:VEVENT
+UID:96f897ce4d37dd6586a12b6cea6a0b7b9ce2dc7a@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270102T130000Z
+SUMMARY:Futterbaum für Tiere
+LOCATION:Vereinsheim Plecher Heimatverein\, Plech
+URL:https://www.betzenstein.de/veranstaltungen/futterbaum-fr-tiere-2c7bd2
+ 48/
+END:VEVENT
+BEGIN:VEVENT
+UID:6c65a7b5936f2437db5848bdef5f88360cb3e1b5@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270102T180000Z
+SUMMARY:Nachtwächterführung
+LOCATION:Altstadt\, Pottenstein
+URL:https://mivent.app/de/bayern/events/pottenstein/silvester-fackelwande
+ rung/2026-12-31
+END:VEVENT
+BEGIN:VEVENT
+UID:e762f717960ce134a56c77a420b9a5fc3f756344@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270103T160000Z
+SUMMARY:Lichterfest zur Ewigen Anbetung
+LOCATION:Ortsmitte\, Obertrubach
+URL:https://reise-geheimtipp.de/2026/11/05/die-ewige-anbetung-in-der-frae
+ nkischen-schweiz/
+END:VEVENT
+BEGIN:VEVENT
+UID:e30a17c55ca097761dae474b518cb81969d38941@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270105T080000Z
+SUMMARY:Ewige Anbetung am 5. Januar in Pottenstein mit Abbrennen der Berg
+ feuer am 6. Januar
+LOCATION:Ort siehe Link\, Pottenstein
+URL:https://www.pottenstein.de/detail?ewige-anbetung-am-5-januar-in-potte
+ nstein-mit-abbrennen-der-bergfeuer-am-6-januar-618271&lang=de
+END:VEVENT
+BEGIN:VEVENT
+UID:9c0ba7609312b2ea02797b00ab52174f7d2538b1@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270105T170000Z
+SUMMARY:Gruselführung
+LOCATION:Altstadt\, Pottenstein
+URL:https://mivent.app/de/bayern/events/pottenstein/silvester-fackelwande
+ rung/2026-12-31
+END:VEVENT
+BEGIN:VEVENT
+UID:1bd726653f6a3db16100304e92c25b97b789d0f5@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270106T090000Z
+SUMMARY:Stärke Antrinken
+LOCATION:ASV-Sportheim\, Pegnitz
+URL:https://www.pegnitz.de/aktuelles/veranstaltungskalender/2027/staerke-
+ antrinken.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f4c38ab2d208e0e62c8fb6ebc96688ec37467dd7@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270106T160000Z
+SUMMARY:Lichterfest: Prozession und 1000 Bergfeuer
+LOCATION:Altstadt\, Pottenstein
+URL:https://www.pottenstein.de/stadtinfo-verwaltung/ewige-anbetung-06-jan
+ uar-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:4979ba798b61af32a22ae065bdbf77e3ea02515f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270107T080000Z
+SUMMARY:Ewige Anbetung in Kirchenbirkig
+LOCATION:Ort siehe Link\, Pottenstein
+URL:https://www.pottenstein.de/detail?ewige-anbetung-in-kirchenbirkig-660
+ 301&lang=de
+END:VEVENT
+BEGIN:VEVENT
+UID:cbec058f388754735289dbfafc66e4ef0966defc@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270107T170000Z
+SUMMARY:Feuriger Abend auf Burg Rabenstein
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af3b0e7296cbb9a39bdb03
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:90775fe6d7a154e416f0ea75e2c2a87c22af9e82@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270108T130000Z
+SUMMARY:Komm und spiel mit!
+LOCATION:Maasenhaus Betzenstein\, Hauptstrasse 44\, Betzenstein
+URL:https://www.betzenstein.de/veranstaltungen/komm-und-spiel-mit/
+END:VEVENT
+BEGIN:VEVENT
+UID:62c6f177b278e9c3b31e938339f741f724bfd407@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270108T190000Z
+SUMMARY:Biertasting "Winterbiere"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c6b757563c2c0b61dff
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:002a5a1712e371a9d2ebed644aa60e6a61c23247@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270109
+SUMMARY:Le Petit Chef & Friends
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6adbdd63c32a1b57d56a589
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:88f4b0376b42aa08d14c46ce92281a038ce0d38d@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270109T090000Z
+SUMMARY:Wohin mit dem Christbaum?
+LOCATION:Mönchsgrund\, Waischenfeld
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129dc33106b42c3797b32
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:2c876b946db948944782d8bcf7b4cac53342d510@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270109T170000Z
+SUMMARY:Knutfest am Dorfplatz in Körzendorf
+LOCATION:Körzendorf\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6929c718181c38c24191e93
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:1ee5b57e6d634d092ba663ad845f81f74b975002@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270109T140000Z
+SUMMARY:Begegnungsnachmittag des VdK
+LOCATION:Café Bär\, Pegnitz
+URL:https://bayern.vdk.de/vor-ort/veranstaltungen-kv-ov/begegnungsnachmit
+ tag-im-cafe-baer-8/
+END:VEVENT
+BEGIN:VEVENT
+UID:06b2f65fd8aa30bc6469e829fc1a4d2c54a274e4@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270110T121500Z
+SUMMARY:Winterwanderung Von Burg zu Burg
+LOCATION:Leienfels\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193564758d190639b5a33
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:4172f6080b06001cee29847fa635d4ff2da604c7@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270110T153000Z
+SUMMARY:Höhlenzauber Sophie at night 3-Gang-Burgmenü
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af3b0e8296cbb9a39bdb06
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:312b4ee6e6d43d59385265c0f302645aee84a5fb@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270110
+SUMMARY:Seniorentanz
+LOCATION:ASV-Sportheim\, Pegnitz
+URL:https://www.pegnitz.de/rathaus-und-politik/politik-gremien/seniorenbe
+ irat.html
+END:VEVENT
+BEGIN:VEVENT
+UID:20d55c2c40406058e954cdebc6d935f102228401@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270112T130000Z
+SUMMARY:Seniorennachmittag im Pfarrheim Waischenfeld
+LOCATION:Bichof-Nausea-Platz 1\, Waischenfeld
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129dd03106b42c3797bfc
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:402a73bb3e3c4e77c24a0cb8aa3466093a91ec74@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270112T180000Z
+SUMMARY:Liebesbier meets Kneipenquiz
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6a9c93c5e2287953f2358c6
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:fcfe7bbd82bb351a2e030e9603be03e90c2fc1e7@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270112T200000Z
+SUMMARY:Liebesbier meets Kneipenquiz
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6a9c93c5e2287953f2358c6
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:1e2f361b6332319124ebcabd20eefe11e5b8bec6@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270112T183000Z
+SUMMARY:E-Mobilität - Tankst Du noch oder lädst Du schon?
+LOCATION:Maasenhaus Betzenstein\, Hauptstrasse 44\, Betzenstein
+URL:https://www.betzenstein.de/veranstaltungen/e-mobilitaet-tankst-du-noc
+ h-oder-laedst-du-schon/
+END:VEVENT
+BEGIN:VEVENT
+UID:31e9589ae083a2c29e053943e95df0ab8c5b3925@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270113T173000Z
+SUMMARY:Informationsabend: Ehrenamt ohne Angst
+LOCATION:Ort siehe Link\, Pottenstein
+URL:https://www.pottenstein.de/detail?informationsabend-ehrenamt-ohne-ang
+ st-662301&lang=de
+END:VEVENT
+BEGIN:VEVENT
+UID:4ef179bcb4438488f1d44f11fee1b2825fbc5450@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270113T180000Z
+SUMMARY:Liebesbier meets Kneipenquiz
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6aea6bedd5c02bf21c41c99
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:69e73dab9243afbc2af976035d55c4521889c51d@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270114T080000Z
+SUMMARY:Frauenfrühstück
+LOCATION:Gemeindehaus Pegnitz oben\, Pegnitz
+URL:https://www.evangelische-termine.de/detail-bt?ID=8359855
+END:VEVENT
+BEGIN:VEVENT
+UID:925cd7572fc68e01b2c5d28c324afd784739c380@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270115T160000Z
+SUMMARY:Fackelwanderung durchs romantische Egloffstein
+LOCATION:Talstr. 10\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=69272457181c38c2410b872
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:4834e6d81a910a7b4c8dbb073f1a4349e8f92ddc@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270115T160000Z
+SUMMARY:Genuss Labor | Veganuary
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6a73cb8719c3fa1c802d7b0
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:e8224f34e284915c76b6cf49e1c4a94bcb585b85@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270116
+SUMMARY:Le Petit Chef & Friends
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6adbdd64c32a1b57d56a593
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:fb41f66b87754a58494b06d69238f6ce86361542@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270116T160000Z
+SUMMARY:Königsschießen und Bürgerschießen
+LOCATION:Schlossberg\, Waischenfeld
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129deb3106b42c3797d50
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:84bdcb243dfedc8c0534634744f411777d685d33@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270117
+SUMMARY:Le Petit Chef & Friends
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6adbdd64c32a1b57d56a59a
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:ae7a3886afca8412906f8bdc5cb59a9db01ffac8@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270117T140000Z
+SUMMARY:Königsschießen und Bürgerschießen
+LOCATION:Schlossberg\, Waischenfeld
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129df73106b42c3797dec
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:32c23c53bc03f16b7e6cc62e5cf1306909d38994@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270117T153000Z
+SUMMARY:Höhlenzauber Sophie at night 3-Gang-Burgmenü
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af3b0eb296cbb9a39bdb0f
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:53c6611e9a346aca524b2058d7719c415f8428fb@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270119T130000Z
+SUMMARY:Seniorennachmittag
+LOCATION:Evang. Gemeindehaus\, Plech
+URL:https://www.evangelische-termine.de/detail-bt?ID=8358473
+END:VEVENT
+BEGIN:VEVENT
+UID:7fe15b31e2f85683b0e1e3002d3ea95d31da5f2b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270121T140000Z
+SUMMARY:Erzählcafé Ü60
+LOCATION:ASV-Sportheim\, Pegnitz
+URL:https://www.pegnitz.de/aktuelles/veranstaltungskalender/2027/erzaehlc
+ afe-ue60-asv-pegnitz.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e8f93066456ef343d5a2f61f1b6b83df30c4759b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270122
+SUMMARY:Le Petit Chef & Friends
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6adbdd65c32a1b57d56a59f
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:c9d5ac842b58c8997f8a5fb49ab6557709daf641@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270122T181100Z
+SUMMARY:Prunksitzung in Gößweinstein
+LOCATION:Viktor-von-Scheffel-Str. 45\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aebc7b728fa704fde71270
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:ab7d10e79afc3886cd144bf867b0e3fa584adf8b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270122T190000Z
+SUMMARY:Apres Ski Party
+LOCATION:Schlehenmühle\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b227006758d1906392f7a8
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:f194cba33090b873a12b1c943d796912de12e671@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270122T190000Z
+SUMMARY:Biertasting "Bier & Schokolade"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c66857563c2c0b61a9b
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:2cf6a1803a311fcc63cf48be41f40695d458d451@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270122T140000Z
+SUMMARY:Blutspende
+LOCATION:Grund- und Mittelschule\, Auerbach
+URL:https://www.heimat-info.de/veranstaltungen/59cf03d5-b246-4e6a-99f8-16
+ ada1b4fe6b
+END:VEVENT
+BEGIN:VEVENT
+UID:651a2a740c76d3f295bb80cc275fa700c106cd36@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270122
+SUMMARY:Jahreseröffnung der VHS Creußen
+LOCATION:Ort siehe Link\, Creußen
+URL:https://www.vhs-creussen.de/kurse
+END:VEVENT
+BEGIN:VEVENT
+UID:396f74d976e63e123650ec8c08f8ba6803e750ba@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270123
+SUMMARY:Le Petit Chef & Friends
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6adbdd65c32a1b57d56a5a5
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:cc7b95c7088e5c3b75ec8576e362b906e379abbf@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270123T080000Z
+SUMMARY:Brautag - Wir brauen einen hellen Bock
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ae52277cf36a14ff37207e
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:15c528c74b4a9c8a2ef582d7917137041a5775ad@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270123T170000Z
+SUMMARY:Feuriger Abend auf Burg Rabenstein
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af3b0ed296cbb9a39bdb19
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:321ba14c2137c6687787ba455311a7c3f06960dd@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270123T181100Z
+SUMMARY:Prunksitzung in Gößweinstein
+LOCATION:Viktor-von-Scheffel-Str. 45\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aebc7b828fa704fde71272
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:7a6158ed6eede8a5a6a5b981c85be3aa0ed17410@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270123T180000Z
+SUMMARY:Nachtwächterführung
+LOCATION:Altstadt\, Pottenstein
+URL:https://www.eventim.de/cityd/pottenstein-4114/
+END:VEVENT
+BEGIN:VEVENT
+UID:15b464cf53f1c6d11978743acacb6dcbe15dabfb@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270124
+SUMMARY:Le Petit Chef & Friends
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6adbdd66c32a1b57d56a5ac
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:fdc4ef70b2fe98ffd212f9413b60d9e2253368e8@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270124T130000Z
+SUMMARY:Sonntagsführung In den Tiefen des Jurameeres
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129e0f3106b42c3797e91
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:a0ad08ed42d15f275f8d0b70805e493128d74c4a@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270124T140000Z
+SUMMARY:Die Entwicklung von Staat und Demokratie
+LOCATION:Fränkisches Schweiz-Museum Tüchersfeld\, Pottenstein
+URL:https://www.evangelische-termine.de/detail-bt?ID=8362552
+END:VEVENT
+BEGIN:VEVENT
+UID:bcb4b3624733afb69cc5ada3d1124b5e3dacdb3e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270125T180000Z
+SUMMARY:Musikbingo by Andreas Türk
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6b10a6a7f2d0181dcc3e0a5
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:38209c22b57a644a0a67199f903a8aa386c3f128@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270127T183000Z
+SUMMARY:Frauenbundfasching in Gößweinstein
+LOCATION:Pezoldstr.\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aebc7b928fa704fde71277
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:ed7dee072a932f680640fafef9a68d7ad6fa7ea9@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270128T140000Z
+SUMMARY:Blutspendetermin
+LOCATION:Wiesweiherhalle\, Pegnitz
+URL:https://www.pegnitz.de/aktuelles/veranstaltungskalender/2027/blutspen
+ de.html
+END:VEVENT
+BEGIN:VEVENT
+UID:96fc0e4fe10001fc81d32a67c66477e55d1b7126@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270129T160000Z
+SUMMARY:Genuss Labor | Veganuary
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6a73cb8819c3fa1c802d7ba
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:0ed64316dda5e655f64e56cfc7650fcf5fe9234c@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270129T190000Z
+SUMMARY:Biertasting "Die Bierreise - Vom Ale bis zum Zwick‘l"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c6ad57563c2c0b61d95
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:dd3f85b203eb79b1bc28755b5682ac1435cdfa2a@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270130T133000Z
+SUMMARY:Bierseminar mit professioneller Sensorikverkostung
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c65257563c2c0b619a3
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:3ca1f4f5c85229df356115d7c7f0dd12fc2aecb6@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270131
+SUMMARY:Le Petit Chef & Friends
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6adbdd66c32a1b57d56a5b1
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:0733421076e64fd8f840a63c54a763f205bf70f4@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270131T153000Z
+SUMMARY:Höhlenzauber Sophie at night 3-Gang-Burgmenü
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af3b0f0296cbb9a39bdb27
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:5451ac90fbda5f825903d642a2e5bd5e2798a0d6@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270201T170000Z
+SUMMARY:Ladies Beauty Time
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1bd858758d1906391876f
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:70a16a999a09ce4c618df3d3bdfa6f716390e044@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270202T180000Z
+SUMMARY:Liebesbier meets Kneipenquiz
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6aa0a086bc55917362c2cd6
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:f133edd6a6880449a18ed960519820ae5be904b0@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270202T200000Z
+SUMMARY:Liebesbier meets Kneipenquiz
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6aa0a086bc55917362c2cd6
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:713d4c2a3576287346dddb72e607a896fdcfc884@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270203T180000Z
+SUMMARY:Liebesbier meets Kneipenquiz
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6aea6bf1d5c02bf21c41cc6
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:b597f5f9102d542ae9af5c74615d83c3a3c36f55@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270205T170000Z
+SUMMARY:Whisky: Winterzauber aus Schottland
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af502786c17c7394bf6adf
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:6955e5f62ebbb7074964eb69099154648218dacb@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270205T190000Z
+SUMMARY:Biertasting "Bier & Käse"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c6a657563c2c0b61d42
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:395acbfa3f5df84de6ea65519825ffaefcf3f6c8@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270206T170000Z
+SUMMARY:Feuriger Abend auf Burg Rabenstein
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af3b0f1296cbb9a39bdb29
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:6b8044f7fc5ea55304ae2e821ac0fe0cae477bfd@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270206T170000Z
+SUMMARY:Whisky: Rare and Old
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af502796c17c7394bf6ae2
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:ea4e5536f89b520e1ae4f8b4284f979a408ea358@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270206T140000Z
+SUMMARY:Begegnungsnachmittag des VdK
+LOCATION:Café Bär\, Pegnitz
+URL:https://bayern.vdk.de/vor-ort/veranstaltungen-kv-ov/begegnungsnachmit
+ tag-im-cafe-baer-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:3947a076908706ab0974abfe9c8e8d3370c45607@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270207T130000Z
+SUMMARY:Großer Faschingsumzug in Gößweinstein
+LOCATION:gesamter Ort\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aebc7ba28fa704fde7127e
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:64fd2361b685cfc4ec5dd2a2bfe0f163a915234e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270207
+SUMMARY:Seniorentanz
+LOCATION:ASV-Sportheim\, Pegnitz
+URL:https://www.pegnitz.de/rathaus-und-politik/politik-gremien/seniorenbe
+ irat.html
+END:VEVENT
+BEGIN:VEVENT
+UID:b8c78b6c21108778c23897911cadbd4100166e9d@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270208T130000Z
+SUMMARY:Faschingsumzug in Waischenfeld am Rosenmontag
+LOCATION:Bischof-Nausea-Platz\, Waischenfeld
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129e413106b42c3798066
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:3ff7104a8c3f0d5f2f7a7fcafa6260f0cc94a808@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270208T140000Z
+SUMMARY:Faschingsnachmittag am Rosenmontag
+LOCATION:Bischof-Nausea-Platz\, Waischenfeld
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129e4d3106b42c37980a1
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:e603bcd0aa880b22e8e984f82f62a715bc4f5a5e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270208T183000Z
+SUMMARY:Rosenmontagsball in Waischenfeld
+LOCATION:Bischof-Nausea-Platz\, Waischenfeld
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129e523106b42c3798121
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:d7acb1cc6df207756dc228b8d433a0689157bd0f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270209T090000Z
+SUMMARY:Fasching im Wildpark
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129e583106b42c37981e5
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:136e9bf73c64dc16f82a92b0218dfa832d30a58e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270209T153000Z
+SUMMARY:Höhlenzauber Sophie at night 3-Gang-Burgmenü
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af3b0f2296cbb9a39bdb2e
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:8a492f0d62ea9d661c1aff4feaf0b3271e39bc8e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270211T160000Z
+SUMMARY:Höhlenzauber Sophie at night 3-Gang-Burgmenü
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af3b0f3296cbb9a39bdb31
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:6bb666efd27b7597d4a6252bb30eea71670ef391@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270212T090000Z
+SUMMARY:Quartier gesucht
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129e6f3106b42c3798376
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:90ae35e8b881a64f8f4de5b208bb0051ea7ad6b5@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270212T160000Z
+SUMMARY:Fackelwanderung durchs romantische Egloffstein
+LOCATION:Talstr. 10\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7bebbc8a5946a358168
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:498cb37e1f293f77b3f441f5c3782fbbeada976e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270213T080000Z
+SUMMARY:Brautag - Wir brauen ein Festbier
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ae52279cf36a14ff372094
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:3bd97f88ccabf453a98ae004870ff59435b3735a@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270215T180000Z
+SUMMARY:Musikbingo by Andreas Türk
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6b10a6a5f2d0181dcc3e096
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:82d4a3ceeeb1f566c31247d4280e8c3820916f66@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270215
+SUMMARY:Vorträge und Austausch beim Seniorenbeirat
+LOCATION:Bürgerzentrum\, Pegnitz
+URL:https://www.pegnitz.de/rathaus-und-politik/politik-gremien/seniorenbe
+ irat.html
+END:VEVENT
+BEGIN:VEVENT
+UID:9d569e7593af7faaf46dafdccbdfebb79868ab71@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270216T130000Z
+SUMMARY:Seniorennachmittag
+LOCATION:Evang. Gemeindehaus\, Plech
+URL:https://www.evangelische-termine.de/detail-bt?ID=8358474
+END:VEVENT
+BEGIN:VEVENT
+UID:46f013ec6721837285cf4dcb2e89563187669e52@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270216T130000Z
+SUMMARY:Seniorennachmittag im Pfarrheim Waischenfeld
+LOCATION:Bichof-Nausea-Platz 1\, Waischenfeld
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129e7b3106b42c379848b
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:5b37ded3fdf5804bd8c0d8a9bb5150b0d37ccccb@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270218T140000Z
+SUMMARY:Erzählcafé Ü60
+LOCATION:ASV-Sportheim\, Pegnitz
+URL:https://www.pegnitz.de/aktuelles/veranstaltungskalender/2027/erzaehlc
+ afe-ue60-asv-pegnitz-1.html
+END:VEVENT
+BEGIN:VEVENT
+UID:76aff14b96fd1869b2c371f613d398b1018250ef@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270219T190000Z
+SUMMARY:Biertasting "IPAs: Volle Hopfenpower"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c6bf57563c2c0b61e54
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:a62d815e13d918681b6ee0df80f8fa2027f58a50@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270220T133000Z
+SUMMARY:Bierseminar mit professioneller Sensorikverkostung
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c65457563c2c0b619b0
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:049bdc07537b67f227f9e6024c3c53d2cdbc5feb@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270220T160000Z
+SUMMARY:ProBier-Tour
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1dd2d585147addcf3c539
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:fda044089651f1e52d4e32e61482657d0a0eaa3a@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270221T140000Z
+SUMMARY:Sonntagsführung Zeitsprung in die Steinzeit
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129e8d3106b42c37985a2
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:1ae1d8ba4bc2ff2ae1dc331664d7ec499e4424e1@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270226T183000Z
+SUMMARY:Kurzfilmabend: Eine Rundreise durch die Türkei
+LOCATION:Maasenhaus Betzenstein\, Hauptstrasse 44\, Betzenstein
+URL:https://www.betzenstein.de/veranstaltungen/kurzfilmabend-eine-rundrei
+ se-durch-die-tuerkei/
+END:VEVENT
+BEGIN:VEVENT
+UID:5d126ebbf327db1f7315e59bacd41741074c3a93@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270226T190000Z
+SUMMARY:Biertasting "Bier & Schokolade"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c66a57563c2c0b61aac
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:f4ea379ed6f83611e4919b1fb4f559fab21bd51e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270227T180000Z
+SUMMARY:Bockbierfest in Gößweinstein
+LOCATION:Etzdorfer Str. 12\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed1947dbeff1f3fd90015
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:3aad2446ab744ab4da8ea73f20ecba5364feeb6a@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270228T160000Z
+SUMMARY:Höhlenzauber Sophie at night 3-Gang-Burgmenü
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af3b0f6296cbb9a39bdb3f
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:14e529e2ce0e79993d1f4fee8a62e264aa2bb088@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270302T180000Z
+SUMMARY:Liebesbier meets Kneipenquiz
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6aea6bf2d5c02bf21c41cd0
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:182fcba84580a622bede36fb179196e6dd8075c1@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270302T200000Z
+SUMMARY:Liebesbier meets Kneipenquiz
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6aea6bf2d5c02bf21c41cd0
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:0581df0638a8a9a892d233f3fa03971963f0b847@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270303T180000Z
+SUMMARY:Liebesbier meets Kneipenquiz
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6aea6bf4d5c02bf21c41ce7
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:9fffb0bb6962c9f5d0b2ba645d1ef63f57a3d651@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270305
+SUMMARY:Le Petit Chef & Friends
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6940abfaa412f7ddf414166
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:01f5d3bbbb84c50c2b72331f03e3d9b6d1e0b9e1@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270306
+SUMMARY:Le Petit Chef & Friends
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6940abfaa412f7ddf414167
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:aafc1dcae9bd9a886955c1f8fc460b809e777c8e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270306T150000Z
+SUMMARY:Biertasting "Craftbier kennenlernen"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c65f57563c2c0b61a30
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:62cf5f445f8593f3253fc7a68ca25315e4a80220@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270307T140000Z
+SUMMARY:Besuch beim Ritter-Dichter
+LOCATION:Bahnhofstr. 16\, Gräfenberg
+URL:https://www.fraenkische-schweiz.com/detail/id=6b13ef523106b42c37bf498
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:0e9bcb8f55dcc5bb63976c5df037995079e6eef9@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270307
+SUMMARY:Seniorentanz
+LOCATION:ASV-Sportheim\, Pegnitz
+URL:https://www.pegnitz.de/rathaus-und-politik/politik-gremien/seniorenbe
+ irat.html
+END:VEVENT
+BEGIN:VEVENT
+UID:dbc52ad6d2ec769cd81db0bf3cc3a6f9f3145ae1@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270312
+SUMMARY:Le Petit Chef & Friends
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=69686764cdd7da3c2189edf
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:b08aece946ea0873b442d443955370a3bf9846ab@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270312
+SUMMARY:Tanzevent der Zauberer von Oz
+LOCATION:Badstr. 166\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b05b90e3106b42c37a2524
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:65140cc4ee5c36d5f9581e15cbe1a7dcd0eafb36@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270312T090000Z
+SUMMARY:Freitagsstrawanzen
+LOCATION:Felsenkellerstr. 20\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aefbc6711fcb7261b57f5f
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:4ce6d016d65f5285d29f789279ce5b9ea3a6e8be@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270312T170000Z
+SUMMARY:Feuriger Abend auf Burg Rabenstein
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af3b0fa296cbb9a39bdb4f
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:b6f0a8a9edf353e9b02caa367e31c7f4237f7d56@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270313
+SUMMARY:Tanzevent der Zauberer von Oz
+LOCATION:Badstr. 166\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b05b9143106b42c37a2573
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:b465af5ec8d2bf6ef5fc2b503afd69275e93a428@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270313T080000Z
+SUMMARY:Brautag - Wir brauen einen hellen Bock
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ae52276cf36a14ff37206e
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:cda355351b9caa6dac8f5566e4e7b20392462b80@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270313T100000Z
+SUMMARY:Große Saisoneröffnung auf Burg Rabenstein
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af7a58596e79c15452cf34
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:b2b49e53f021c87e284282019a370e183bd70443@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270313T120000Z
+SUMMARY:Osterkrone binden
+LOCATION:Hammermühle\, Waischenfeld
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129ec03106b42c37987a8
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:56e8f9af406cc73aeab97ff2df9a692295840966@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270313T150000Z
+SUMMARY:Biertasting "Bier & Käse"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c6a757563c2c0b61d50
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:0901901ddd8713127fe5a27641a468afc66925e5@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270313T170000Z
+SUMMARY:Irish Pub Night
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6a501b1fa051360e7b63fce
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:ee63c79b22f9f35d48f97a0b35a28c936e2c5113@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270314
+SUMMARY:Tanzevent der Zauberer von Oz
+LOCATION:Badstr. 166\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b05b9223106b42c37a2617
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:170217b923c5555479bf3860baaac517b56377fa@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270314T100000Z
+SUMMARY:Große Saisoneröffnung auf Burg Rabenstein
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af7a58796e79c15452cf3b
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:906ecac1317a0df405cff0e8302413e9e7cdbc65@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270314T130000Z
+SUMMARY:Sonntagsführung Leben und Kampf im Mittelalter
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129ec63106b42c3798867
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:7e2bb0526030a04c0d0fa1d881ff844a0ea9f7be@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270315T180000Z
+SUMMARY:Musikbingo by Andreas Türk
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6b10a6a6f2d0181dcc3e09c
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:028725be652cd728b4c60a1dc70a99e42ca8164d@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270316T130000Z
+SUMMARY:Seniorennachmittag im Pfarrheim Waischenfeld
+LOCATION:Bichof-Nausea-Platz 1\, Waischenfeld
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129eca3106b42c3798886
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:6aca526acb855615d1ccec332634910c96698119@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270318T140000Z
+SUMMARY:Erzählcafé Ü60
+LOCATION:ASV-Sportheim\, Pegnitz
+URL:https://www.pegnitz.de/aktuelles/veranstaltungskalender/2027/erzaehlc
+ afe-ue60-asv-pegnitz-2.html
+END:VEVENT
+BEGIN:VEVENT
+UID:306eace57b43e74c8183eecbd086102d2cc6937f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270319
+SUMMARY:Le Petit Chef & Friends
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=69686764cdd7da3c2189ed9
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:c5363d84d4ca5dedffd3d46f864ad6b50eb93dfb@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270320
+SUMMARY:Le Petit Chef & Friends
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=69686760cdd7da3c2189e7c
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:cdc8791ee44d275dca4bc0d3eba8e38de601862f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270320T080000Z
+SUMMARY:Osterbrunnenschmücken in der Vorstadt
+LOCATION:Vorstadt\, Waischenfeld
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129eda3106b42c37989b6
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:2bf6051ac63f83344f3c9ef908d5e22c9a1dc1f8@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270320T133000Z
+SUMMARY:Bierseminar mit professioneller Sensorikverkostung
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c65557563c2c0b619be
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:4502af72264e49ee51399b2df6062409c1b6aa02@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270320T160000Z
+SUMMARY:ProBier-Tour
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1dd2d685147addcf3c547
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:502a75e5fcce05d6784cd5461a96a5e953536307@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270321T160000Z
+SUMMARY:Höhlenzauber Sophie at night 3-Gang-Burgmenü
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af3b0ff296cbb9a39bdb62
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:c54cbc95731c6f570a575278bc1592c909e792a2@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270322T110000Z
+SUMMARY:Osterrallye - Auf den Spuren der Eier
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129ef33106b42c3798b69
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:219103d43f4e89f762262b652a186a3e6c030834@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270323T080000Z
+SUMMARY:Osterrallye - Auf den Spuren der Eier
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129ef93106b42c3798bf1
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:f5837a644ce2bb04b9aef9c2bda69ad9c3890d0b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270324T080000Z
+SUMMARY:Osterrallye - Auf den Spuren der Eier
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129f033106b42c3798c2d
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:26b133b77ceda34e58de9880a54a854588cfcfe5@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270324T160000Z
+SUMMARY:Höhlenzauber Sophie at night 3-Gang-Burgmenü
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af3b100296cbb9a39bdb67
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:1a58a76e3ad755164f30545e30466d343b7e5e8b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270325T080000Z
+SUMMARY:Osterrallye - Auf den Spuren der Eier
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129f0d3106b42c3798cae
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:14a33ff0ef7e1f79fb52885d793f624acc4e58f6@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270326
+SUMMARY:Le Petit Chef & Friends
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=69686761cdd7da3c2189eab
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:f98eaaee1a08b69cd17cda1781ca96da13b7a80e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270326T080000Z
+SUMMARY:Osterrallye - Auf den Spuren der Eier
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129f113106b42c3798cd4
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:5950b3aa70ed476af50d9d0e7180738398d891d3@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270327
+SUMMARY:Le Petit Chef & Friends
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=69686765cdd7da3c2189ee6
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:2e9dd761a946849bd3dcd3e0b8cf11cb82160f93@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270327T080000Z
+SUMMARY:Osterrallye - Auf den Spuren der Eier
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129f173106b42c3798cf9
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:519662114d4317d71b5971da201aefe3b2477695@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270327T100000Z
+SUMMARY:Große Ostereiersuche im Wildpark
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129f1c3106b42c3798d17
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:174eed3dd9c68a60dca3937637d76bff9ec4fd42@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270327T140000Z
+SUMMARY:Osterbrunnenschmücken am Hinteren Tor
+LOCATION:Hauptstrasse\, Waischenfeld
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129f273106b42c3798d53
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:2e99a8a885daed5fbd307eac9b2f0d92754f15a7@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270328
+SUMMARY:Le Petit Chef & Friends
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=69686762cdd7da3c2189ebb
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:076897a09f71d88ab8310c1648373745de0eeca2@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270328T070000Z
+SUMMARY:Osterrallye - Auf den Spuren der Eier
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129f303106b42c3798d96
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:fe130ab32c9cb47b7a73ffb900e49c28a3e27215@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270328T160000Z
+SUMMARY:Osterfeuer in Wichsenstein
+LOCATION:Wichsenstein 51\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed194ddbeff1f3fd9002f
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:9444036846f396185cb599bc03aa67aa046f9e9a@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270328T160000Z
+SUMMARY:Sportheim-Abend in Gößweinstein
+LOCATION:Viktor-von-Scheffel-Str.\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed194ddbeff1f3fd90031
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:90a1109fc3dde3ff7e626e1bf76cae3f1abf95f7@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270329T070000Z
+SUMMARY:Osterrallye - Auf den Spuren der Eier
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129f3f3106b42c3798df0
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:9cd215aec8cd1df7575312b55469b2d7fe9d58be@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270329T113000Z
+SUMMARY:Emmausgang
+LOCATION:Bischof-Nausea-Platz\, Waischenfeld
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129f443106b42c3798e0e
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:354862265cca6467ec8ddd4c015493085ca1645c@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270329T150000Z
+SUMMARY:Höhlenzauber Sophie at night 3-Gang-Burgmenü
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af3b100296cbb9a39bdb69
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:a8e7f90c71c19251dc451bf4679acaee6be2f65e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270330T080000Z
+SUMMARY:Mühlenmuseumsführung
+LOCATION:Talstr. 10\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7becbc8a5946a358169
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:1f8e4d6c854a46bdc7d95115eadba924928393b2@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270403T120000Z
+SUMMARY:Luchsfütterung Wildpark Hundshaupten
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193583758d190639b5be6
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:b4e8e4ece886449ab16ac863bc821476b3321c2f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270404T150000Z
+SUMMARY:Höhlenzauber Sophie at night 3-Gang-Burgmenü
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af3b101296cbb9a39bdb6e
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:57ba082ee4f44d5c4aa1338701884a294ea3504c@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270409T160000Z
+SUMMARY:Feuriger Abend auf Burg Rabenstein
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af3b102296cbb9a39bdb6f
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:107724de13c66bbf0d2cb5562d4b2e6ad595c70b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270410T070000Z
+SUMMARY:Brautag - Wir brauen ein Festbier
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ae52279cf36a14ff372098
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:662c8009ad0af2f949e4298f5bb9d0daa8d0172c@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270410T120000Z
+SUMMARY:Luchsfütterung Wildpark Hundshaupten
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193587758d190639b5c0c
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:d7ed3f0ca0fd1f452fe446baf4124f112946a14a@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270410T140000Z
+SUMMARY:Biertasting "Craftbier kennenlernen"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c66057563c2c0b61a41
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:13502ae47f3069bbd91696b9fb8b3526736300a5@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270413
+SUMMARY:Vorträge und Austausch beim Seniorenbeirat
+LOCATION:Bürgerzentrum\, Pegnitz
+URL:https://www.pegnitz.de/rathaus-und-politik/politik-gremien/seniorenbe
+ irat.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f8a296243ead4ffb57ab1b7968c2f41b3c2bae76@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270415T130000Z
+SUMMARY:Erzählcafé Ü60
+LOCATION:ASV-Sportheim\, Pegnitz
+URL:https://www.pegnitz.de/aktuelles/veranstaltungskalender/2027/erzaehlc
+ afe-ue60-asv-pegnitz-3.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ba734b4fe3a459950e3a4d05c21cf319843fd6aa@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270416T080000Z
+SUMMARY:Freitagsstrawanzen
+LOCATION:Felsenkellerstr. 20\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aefbc6e11fcb7261b57f7b
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:d7d55a526a8c4014f725e03819c50a93338496b8@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270416T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193588758d190639b5c14
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:936a6f6f270e708de4a7c71d4972d49dfae73886@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270417T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193589758d190639b5c1c
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:deb6546d44a10c3db0621913c5c22a731939b420@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270417T120000Z
+SUMMARY:Luchsfütterung Wildpark Hundshaupten
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19358a758d190639b5c24
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:7ee54b8473fd882d73a3e79947cf6a563c4061ee@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270417T123000Z
+SUMMARY:Genuss Labor | Pasta
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6a85cf0d0d2183888d52a21
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:c60c56b2bc1ffc6d31896703bc25420a69b274dd@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270417T140000Z
+SUMMARY:Biertasting "Die Bierreise - Vom Ale bis zum Zwick‘l"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c6ae57563c2c0b61da3
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:cecab616e5b43b1a501ba7f7e65c855028856dbc@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270417T150000Z
+SUMMARY:ProBier-Tour
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1dd2d785147addcf3c551
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:f17d2af52d1d60de471de70a78337b347ec36838@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270417T160000Z
+SUMMARY:Bayreuther Stadtrundgang mit dem Bierkutscher
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6aac649c5469cfab6c73232
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:01c9210fc4b9b661afb4a8ce0b10785e8b027706@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270418T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19358b758d190639b5c2c
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:ee52628e2c5415ec2f09153e1efb1b7aace2127b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270419T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19358c758d190639b5c34
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:90535db421a208a9bba149e8eb82a46a63f22201@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270420T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19358d758d190639b5c3d
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:e302cb5af6d0b401a11ea35e8d0343803318f8aa@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270421T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19358e758d190639b5c45
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:cf465aa949f8935a0431f2e3b018cbd91feb3498@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270422T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19358f758d190639b5c4d
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:499aebbeb6c91acef9c761495808c6b31acc4d54@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270423T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193590758d190639b5c55
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:e7a7bde0746576bec9a6c401134cf736bc87af7d@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270423T180000Z
+SUMMARY:Biertasting "Belgische Biere"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c64f57563c2c0b6197c
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:0205274ae3fda79ba2bf2c13c3fae437a0448cdf@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270424T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193591758d190639b5c5d
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:560eca8f5f05e2df08374191713d424e800a2c74@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270424T120000Z
+SUMMARY:Luchsfütterung Wildpark Hundshaupten
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193592758d190639b5c65
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:aaf017dca0317a2b4d87370d770339b91ce32283@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270424T123000Z
+SUMMARY:Bierseminar mit professioneller Sensorikverkostung
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c65657563c2c0b619d0
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:724678d10687a7fa05074abde91d9f354f63847f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270424T180000Z
+SUMMARY:Christoph Maul in Pegnitz
+LOCATION:Sportheim ASV Pegnitz\, Pegnitz
+URL:https://ticketerlebnis.de/shop/pegnitz/christoph-maul-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:93cea5990e5d52bf5cf9a850e1504a7e7b93bb90@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270425T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193593758d190639b5c6d
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:33df465aa27a0c25aac7ea0b3fd8cf0ff5884719@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270425T123000Z
+SUMMARY:Sonntagsführung Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b2512df261848d7b30dae6
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:a6e4e692b086ae8d91ebb98267e0d85647cf608f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270425T150000Z
+SUMMARY:Höhlenzauber Sophie at night 3-Gang-Burgmenü
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af3b105296cbb9a39bdb7c
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:0743b46ee098470993e968a4776fc62147a39e4c@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270425T110000Z
+SUMMARY:Museumstag
+LOCATION:Bergbaumuseum Maffeischächte\, Auerbach
+URL:https://museumsatlas.com/de/deutschland/museum/bergbaumuseum-maffeisc
+ haechte/
+END:VEVENT
+BEGIN:VEVENT
+UID:a6462e59bce4fcdd86a8b340f552629a03872dd0@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270426T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193596758d190639b5c8c
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:f29a620a140458dbd9c6d30c39461d83024a42da@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270427T080000Z
+SUMMARY:Mühlenmuseumsführung
+LOCATION:Talstr. 10\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7becbc8a5946a35816b
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:5287c472eaf3891b0b7aca24be45364b8be921ae@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270427T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193597758d190639b5c94
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:ad71f69344788b6d989917d93ad2c35c5e5f86a9@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270428T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193598758d190639b5c9c
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:c1b5147605da10e815afbc677223e3286885b4d9@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270429T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193599758d190639b5ca4
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:490203732254bddff7aa5f69491d881058933c19@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270430T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19359a758d190639b5cac
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:81d7e5b4a200a4472678ca2bf5fe38ff7906229c@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270430T160000Z
+SUMMARY:Kerwa in Hungenberg: Krenfleischkerwa
+LOCATION:Hungenberg\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed194fdbeff1f3fd9003c
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:c561164080b04af92aab7690ab75fee853265c93@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270430T130000Z
+SUMMARY:Blutspende
+LOCATION:Grund- und Mittelschule\, Auerbach
+URL:https://www.heimat-info.de/veranstaltungen/da6b3a2d-f564-4d66-9f6d-3a
+ 5539d88162
+END:VEVENT
+BEGIN:VEVENT
+UID:5ffd95aa9ff0660ef256b6498f0dc74c263ab989@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270501T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19359c758d190639b5cbb
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:5c3c32d4a2cfb533cb648eb2831e7dac34fe5ea0@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270501T120000Z
+SUMMARY:Luchsfütterung Wildpark Hundshaupten
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19359d758d190639b5cc3
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:46d20068291729229b25eb8a1e37c9209221226b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270501T160000Z
+SUMMARY:Kerwa in Hungenberg mit Musikunterhaltung
+LOCATION:Hungenberg\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed1950dbeff1f3fd9003d
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:e476113639368f591fb5ccbcb7c3d3e1340e9d6c@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270502T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19359e758d190639b5ccb
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:26136d1881186853291c3e8888297d2bbd3871f9@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270502T090000Z
+SUMMARY:Kerwa in Hungenberg mit Musikunterhaltung
+LOCATION:Hungenberg\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed1950dbeff1f3fd9003f
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:6a582ca3d11bd3e8dccc56a82492796bace236ed@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270502T150000Z
+SUMMARY:Höhlenzauber Sophie at night 3-Gang-Burgmenü
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af3b107296cbb9a39bdb84
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:2cbad62c47d75cbd29bc52706e09e9fa80fb3ca7@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270503T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19359f758d190639b5cd4
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:ac405fbca62dd3e40c8aef7ad56ed6b18f01df94@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270503T160000Z
+SUMMARY:Kerwa in Hungenberg mit Musikunterhaltung
+LOCATION:Hungenberg\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed1951dbeff1f3fd90042
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:7060248f5f0e087f475e7ce237c0bc28f2584bf5@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270504T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935a0758d190639b5cdc
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:2c6593c7f6dcb935506f8fb75295e7af2d6a64c9@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270505T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935a2758d190639b5d1b
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:db1080b8698b1943a52c888e09eafc7b02cf219e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270505T160000Z
+SUMMARY:Höhlenzauber Sophie at night 3-Gang-Burgmenü
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af3b108296cbb9a39bdb88
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:e818315e36b6497a46b4e96d8936f49975dd66cc@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270506T080000Z
+SUMMARY:Kerwa in Kleingesee
+LOCATION:Kleingesee\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed1951dbeff1f3fd90044
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:150468ea56f59d09e753f83d4ee68e001d485d2d@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270506T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935a3758d190639b5d23
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:1eb71e8573bb27673057a2d981f67e22570adb3e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270507T080000Z
+SUMMARY:Auf Felsen und Wasser gebaut
+LOCATION:Felsenkellerstr. 20\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b08ebba3106b42c376f2f4
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:06ec9fdd79579d76dee1356437d117db178b5c3c@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270507T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935a4758d190639b5d2b
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:8e174126798e7ac80f2f30d097765a8309a852cd@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270507T180000Z
+SUMMARY:Biertasting "Craftbier kennenlernen"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c66257563c2c0b61a52
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:852669577d65d639327bc2b43e68d30c951f12bf@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270508T080000Z
+SUMMARY:Märchenwanderung
+LOCATION:Hollenberg\, Pegnitz
+URL:https://www.fraenkische-schweiz.com/detail/id=6aac71715469cfab6c79fbd
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:f30ba5930790c4acce8c93b134dc61129d5cc769@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270508T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935a5758d190639b5d33
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:ff274ef586d4a1aeed9c28c384007878d46556e7@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270508T100000Z
+SUMMARY:Kerwa in Kleingesee
+LOCATION:Kleingesee\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed1952dbeff1f3fd90046
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:f3d3b991cacd4c2c1fef60015e0d5c3211c51218@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270508T120000Z
+SUMMARY:Luchsfütterung Wildpark Hundshaupten
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935a6758d190639b5d3b
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:40e068608e568ce9ae0e955e063032fe0c94deb3@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270508T150000Z
+SUMMARY:ProBier-Tour
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1dd2d885147addcf3c55b
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:ab318bc3b0e8de01cadcb0df9eb8c22360f1327b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270508T160000Z
+SUMMARY:Bayreuther Stadtrundgang mit dem Bierkutscher
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6aac649e5469cfab6c73242
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:289d1affbadcdba2d150bc1bc9d1e47fb13d4507@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270509T080000Z
+SUMMARY:Kerwa in Kleingesee
+LOCATION:Kleingesee\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed1952dbeff1f3fd90047
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:322b62f89225714b82421cd91a7ae6464b596cb9@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270509T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935a7758d190639b5d44
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:9b195385b98da464caea8272f4ed676f39422e97@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270509T120000Z
+SUMMARY:Genuss Labor | BBQ mit Grillweltmeister
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6a7a59993b932b1709900b0
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:a6b2202700187ad9ac16ea32d69ffccc5295ca57@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270510T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935a8758d190639b5d4c
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:f1b57632b100f1312918b97921ab90b75f7d2ebe@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270511T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935a9758d190639b5d54
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:fdaefcead14268e8aabbb7a5c7fcf29f0eddae22@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270511T120000Z
+SUMMARY:Seniorennachmittag im Pfarrheim Waischenfeld
+LOCATION:Bichof-Nausea-Platz 1\, Waischenfeld
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129f7b3106b42c3799043
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:dbf0d4111116c6b9eda3a02f090d7186876abfbe@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270512T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935aa758d190639b5d5c
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:a4e5986a6ef72a63b0320c257a969223695afc36@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270513T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935ab758d190639b5d64
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:df7d5e0524afcf0fcd58f1256e70b879ab424984@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270514T080000Z
+SUMMARY:Freitagsstrawanzen am Tag des Wanderns
+LOCATION:Felsenkellerstr. 20\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aefbc7411fcb7261b57f93
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:972f92609bafa04ae99c6f611d0585d763b3ebe8@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270514T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935ac758d190639b5d6c
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:942d45aac2c6f29383c22cd274938e8e37dd9c76@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270514T150000Z
+SUMMARY:Höhlenzauber Sophie at night 3-Gang-Burgmenü
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af3b10a296cbb9a39bdb90
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:ee6857bb5c7657b332ab2f957e36be1f64e6d477@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270514T180000Z
+SUMMARY:Biertasting "Bier & Käse"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c6a857563c2c0b61d5c
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:a81106c9082f24af66cf454b2470c0027adcd2ce@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270515T070000Z
+SUMMARY:Brautag - Wir brauen ein IPA
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ae52272cf36a14ff37204b
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:dbf329f329ef7d9cedb16a840153f4ffd2b9ad90@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270515T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935ad758d190639b5d74
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:fdff1d709742a20ed976a302391ed4c134f9c8f0@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270515T080000Z
+SUMMARY:Schatzsuche in der Unterwelt
+LOCATION:Felsenkellerstrasse 20\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7bedbc8a5946a35816e
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:cd75a57f5ea643b890becb32763b1ed552f529b7@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270515T120000Z
+SUMMARY:Luchsfütterung Wildpark Hundshaupten
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935ae758d190639b5d7c
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:da6edce0abdd9aab2ff6845465982b761fb94996@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270515T163000Z
+SUMMARY:Tag der offenen Tore in Gößweinstein
+LOCATION:Etzdorfer Str. 12\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed1953dbeff1f3fd9004b
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:8d469da219bd665609c2d6f7817513a5a666dfc5@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270516T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935af758d190639b5d8b
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:5cb751ed1ec57f82d92b7a22873a408d683ea518@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270516T090000Z
+SUMMARY:Tag der offenen Tore in Gößweinstein
+LOCATION:Etzdorfer Str. 12\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed1953dbeff1f3fd9004d
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:674c41a6880e6002db24c9056e858bd7314a2db4@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270517T080000Z
+SUMMARY:Mühlenmuseumsführung am internationalen Mühlentag
+LOCATION:Talstr. 10\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7beebc8a5946a358172
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:f46bd83be7b280061ce1524f82bdf7460637e75b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270517T120000Z
+SUMMARY:Mühlenmuseumsführung am internationalen Mühlentag
+LOCATION:Talstr. 10\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7beebc8a5946a358172
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:b9c085060f6b47322a441aa8e14200a06acac866@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270517T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935b0758d190639b5dae
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:8829cbb910772cc9a85253688210b4945fa46caf@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270518T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935b1758d190639b5db6
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:acf269b251e3987cb764a82bf4837b06e2b95de7@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270519T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935b2758d190639b5dc5
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:0ce5e19c548354fb956f893e6a195f48031c8f43@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270520T080000Z
+SUMMARY:Auf Felsen und Wasser gebaut
+LOCATION:Felsenkellerstr. 20\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b08ebc73106b42c376f35a
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:5817e71b997a6e9e20821867f8e7f85afd8898f6@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270520T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935b3758d190639b5ddb
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:e8bd80a7ee2377054273dea857824b6918057cbe@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270520T130000Z
+SUMMARY:Erzählcafé Ü60
+LOCATION:ASV-Sportheim\, Pegnitz
+URL:https://www.pegnitz.de/aktuelles/veranstaltungskalender/2027/erzaehlc
+ afe-ue60-asv-pegnitz-4.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ba241cf28f6b61dcf4913ffa39d7f83c5247d8ad@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270521T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935b4758d190639b5de3
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:8cb6bb8ebeb5b08d241461ee965b36993303415e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270522T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935b5758d190639b5deb
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:1ac028396d2fa4370d91afd4282fbcfb5a911ec0@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270522T080000Z
+SUMMARY:Sagenwanderung
+LOCATION:Hollenberg\, Pegnitz
+URL:https://www.fraenkische-schweiz.com/detail/id=6aac71725469cfab6c79fc3
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:a76f94b175f96b0cac2dad0b048fa3a98dc31952@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270522T120000Z
+SUMMARY:Luchsfütterung Wildpark Hundshaupten
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935b6758d190639b5df3
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:c96fad4887896278c81c00d15a81050fabe62881@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270523T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935b7758d190639b5dfb
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:10bc004883bc36cf3e4bace2e86e41ac5f61e71f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270523T150000Z
+SUMMARY:Höhlenzauber Sophie at night 3-Gang-Burgmenü
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af3b10b296cbb9a39bdb97
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:882af3cf0039d9f3cb57fbb3a2cd81e050cc25f7@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270524T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935b8758d190639b5e10
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:f7a5627376ce25395f783b53492c901670bbe859@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270525T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935b9758d190639b5e18
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:f710d63f62f65a30e3bd266e2dc347289b80b1f3@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270525T150000Z
+SUMMARY:Stockbrotbacken am Lagerfeuer
+LOCATION:Talstr. 10\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7befbc8a5946a358178
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:d6a724fea0440a92449931a983b4ba4b6b315a88@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270526T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935bb758d190639b5e29
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:aa9eeaee126af66823cdc8b312d98aad7c824861@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270526T080000Z
+SUMMARY:Schatzsuche in der Unterwelt
+LOCATION:Felsenkellerstrasse 20\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7bf0bc8a5946a35817a
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:323bc5998b76a15a572bdec715583eab2461e8d2@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270527T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935bc758d190639b5e31
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:504a7a99ae82e7a270d88613c368746c6b7edd0d@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270527T090000Z
+SUMMARY:Grillfest in Wichsenstein
+LOCATION:Wichsenstein\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed1954dbeff1f3fd90050
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:42d8d63ce5c024993c26e8c9d5fd4cb0f552244c@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270527T090000Z
+SUMMARY:Pfarrfest in Gößweinstein
+LOCATION:Balthasar-Neumann-Straße\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed1954dbeff1f3fd90052
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:d77b076159effd287c45703dc1809e8f26e212cb@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270528T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935bd758d190639b5e39
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:524882dd21dd8b3e12dee09085fe3eab457152d7@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270529T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935be758d190639b5e41
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:79eac18678f130495c91c9408da575a7ce0a1a97@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270529T120000Z
+SUMMARY:Luchsfütterung Wildpark Hundshaupten
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935bf758d190639b5e49
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:aca10499c6b964c4c8baee8550188b0db4f058cd@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270529T123000Z
+SUMMARY:Bierseminar mit professioneller Sensorikverkostung
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c65857563c2c0b619df
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:7d2b3183210ca2987f6ab501655a73ba7c25c066@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270530T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935c0758d190639b5e51
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:b76cc8bb41f53af8b66bbf7bb8572aa0a06639ba@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270530T120000Z
+SUMMARY:Genuss Labor | BBQ mit Grillweltmeister
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6a7a599a3b932b1709900c0
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:ac88dc0f4dc2415460143006e269c7bab4dd7850@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270531T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935c1758d190639b5e59
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:deeb09da5031fa0d6bc081bc1fbc311536f0da7a@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270601T080000Z
+SUMMARY:Mühlenmuseumsführung
+LOCATION:Talstr. 10\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7bf0bc8a5946a35817d
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:ede2cdfab792aba6b3433dc59ba319b9e0c3df97@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270601T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935c2758d190639b5e68
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:9f91a9cff3897e5e4055c35851069ce7cc5b7211@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270602T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935c3758d190639b5e70
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:10ebff2594eea245fd7ceb5c945ed5b6df362e82@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270603T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935c4758d190639b5e78
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:2b6cf7cdf5676f8ccbfb26ba8bbba94b978a6459@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270604T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935c5758d190639b5e88
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:191f11c4e6864edfc788a737624222f5bb2fbbb9@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270604T180000Z
+SUMMARY:Biertasting "Die Bierreise - Vom Ale bis zum Zwick‘l"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c6af57563c2c0b61daf
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:ce383e5c672d03a56d2867d1cf5cd0a7d31dd0f6@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270605T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935c6758d190639b5e90
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:9b5c98b0ef2a619796251b2cff69d6295f8a8b77@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270605T120000Z
+SUMMARY:Luchsfütterung Wildpark Hundshaupten
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935c7758d190639b5e98
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:58af5e9490d846ca396efb557a7630f927d4af47@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270606T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935c8758d190639b5eae
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:6e2988d1b65a3718f5269b0446f208a5dc2a4983@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270607T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935c9758d190639b5ebc
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:37c48d1770239240630bc92db66914bb9f38b8ee@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270608T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935ca758d190639b5ec4
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:4c2dad198e478a53dd2c215850b698d4a942648e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270609T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935cb758d190639b5eda
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:a1770cd4e4a2ace0b9255331d646d27f662d4e05@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270610T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935cc758d190639b5ee2
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:ef1b1df798ec02b87a8e2215a2a8badf6ea69286@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270611T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935cd758d190639b5ef1
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:ed5788650bb7e875b67ae6e5c1c0ec2ecda9d9f7@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270612T070000Z
+SUMMARY:Brautag - Wir brauen ein Pale Ale
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ae52274cf36a14ff37205f
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:e00814baf02c3efab663e0d0f31a93cceca11086@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270612T080000Z
+SUMMARY:Märchenwanderung
+LOCATION:Hollenberg\, Pegnitz
+URL:https://www.fraenkische-schweiz.com/detail/id=6aac71745469cfab6c79fca
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:92cf499dba344c5a810e9dcdaa304d473d8950fe@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270612T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935ce758d190639b5f15
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:3e961de9e2b75a243bc7ba95ca518c7e97ba34e2@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270612T120000Z
+SUMMARY:Luchsfütterung Wildpark Hundshaupten
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935cf758d190639b5f38
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:805c146f4aa56aa4e506d8377b0e7a3c8f01425f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270612T150000Z
+SUMMARY:ProBier-Tour
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1dd2d985147addcf3c564
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:ef293a0d78637f21ae8dbf87adcdf39065b496f4@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270612T160000Z
+SUMMARY:Bayreuther Stadtrundgang mit dem Bierkutscher
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6aac649f5469cfab6c7324e
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:511c6f688f52e662bbc3d375c8dae42befe8c15c@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270613T080000Z
+SUMMARY:Dorflindenfest in Morschreuth
+LOCATION:Morschreuth\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed1956dbeff1f3fd90059
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:69165b442fd713248a63224b7c32199d2d6c4478@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270613T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935d0758d190639b5f7e
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:3ca89a9104d5b99a4292d44189fb8095a6279c6b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270614T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935d1758d190639b5f86
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:a415d284e501dc77ef1caa0c20ca01c10caa8b30@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270615T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935d2758d190639b5f8e
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:5821c919565a4eb0cefe14eef747ceeaeaacd2b2@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270615T120000Z
+SUMMARY:Seniorennachmittag im Pfarrheim Waischenfeld
+LOCATION:Bichof-Nausea-Platz 1\, Waischenfeld
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129fa93106b42c3799228
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:6384ab164aeaeeed47cdafd6596c78e629b9bc0c@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270616T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935d3758d190639b5f96
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:b48b593153aded64f4e1914ee8d16e70de3b9d42@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270616
+SUMMARY:Vorträge und Austausch beim Seniorenbeirat
+LOCATION:Bürgerzentrum\, Pegnitz
+URL:https://www.pegnitz.de/rathaus-und-politik/politik-gremien/seniorenbe
+ irat.html
+END:VEVENT
+BEGIN:VEVENT
+UID:4f408a1624e5aae660c35e81756b2657865b95ef@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270617T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935d4758d190639b5f9f
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:4f152448716fc9bd8294f60dd4750a95afc048ce@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270618T080000Z
+SUMMARY:Freitagsstrawanzen
+LOCATION:Felsenkellerstr. 20\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aefbc7911fcb7261b57fa7
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:413b76f3ac357951d28541eb8749d09c4fa6172a@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270618T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935d5758d190639b5faf
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:bdcab9e07c8f8f26b873fe934d643ff427d2a2df@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270618T180000Z
+SUMMARY:Biertasting "Bier & Käse"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c6a957563c2c0b61d6c
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:3bb18a0d0ac8ee957e30f1ad2324b3090fa14946@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270619T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935d6758d190639b5fb7
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:e36dcbcb633b234639ed7f9dc703938b108731ca@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270619T120000Z
+SUMMARY:Luchsfütterung Wildpark Hundshaupten
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935d7758d190639b5fbf
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:104615e5feef45781eb952b009d3289adf689b4b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270619T123000Z
+SUMMARY:Bierseminar mit professioneller Sensorikverkostung
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c65957563c2c0b619ee
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:1f55cbe2dba156988c7d2462e723c13f59bc9073@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270620T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935d8758d190639b5fc7
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:e2a4e8298d80f029fded9533a2ccf38bf9643014@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270621T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935d9758d190639b5fcf
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:f545781e14bb19108b2d82194059caf92f325da7@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270622T080000Z
+SUMMARY:Mühlenmuseumsführung
+LOCATION:Talstr. 10\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7bf1bc8a5946a358183
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:f21ac545516e4d3f5f9a4ab9d5607fd13cdc77ac@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270622T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935da758d190639b5fde
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:d5319d61315bb5a7ef29076880b4d623b058d932@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270623T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935dc758d190639b5ff6
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:90b8a2dd1732d163a01c9ab054fd5bd7cc3e3a99@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270624T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935de758d190639b600d
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:a2a516d0ba96ef37b4bed244507717f763c4287e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270625T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935df758d190639b6015
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:0c673f562ead97d32716fc7685becb95519fad13@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270625T180000Z
+SUMMARY:Biertasting "Craftbier kennenlernen"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c66357563c2c0b61a63
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:bad506e20e006c9e48793f846f86b4a14f38994d@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270626T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935e0758d190639b601d
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:8bcdda6d0dee25f38f410f64fdd1d444ae4ee7e4@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270626T080000Z
+SUMMARY:Sagenwanderung
+LOCATION:Hollenberg\, Pegnitz
+URL:https://www.fraenkische-schweiz.com/detail/id=6aac71755469cfab6c79fd0
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:30af9e257751811e935cddb031b6630ecfb4d1d0@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270626T120000Z
+SUMMARY:Luchsfütterung Wildpark Hundshaupten
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935e1758d190639b6025
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:df43774e84e1995c316229596dd77dec6ab40bb4@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270626T160000Z
+SUMMARY:Bayreuther Stadtrundgang mit dem Bierkutscher
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6aac64a05469cfab6c7325b
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:d81782d4218b867c20e5e2bed20f25a8d547d246@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270626T163000Z
+SUMMARY:Johannisfeuer in Morschreuth
+LOCATION:Morschreuth\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed1957dbeff1f3fd9005c
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:fd563ddb8928b7434e148d4c74adfe3f6d49fec1@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270626T163000Z
+SUMMARY:Johannisfeuer in Wichsenstein
+LOCATION:Wichsenstein 51\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed1957dbeff1f3fd9005e
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:af2f9b474695997afdcf5d0217ee8277c5da34a8@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270627T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935e2758d190639b602d
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:70ba059cc3e0202d7d0bf391b19cb8c226426e0a@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270628T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935e3758d190639b6035
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:073a873686b8694cea706f17024cae8cbc43285d@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270629T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935e4758d190639b603d
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:3dc2bee61ec641f30528bca950a01c116e424871@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270630T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935e5758d190639b604c
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:83dcfa7706fe102f6979fc5ed07c0edba940ea8d@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270701T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935e6758d190639b605c
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:288ea8122c47e0ca8994e8f0a6f5410fb2fbb96e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270702T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935e7758d190639b6064
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:87c26a57e2b5f605310c4b67f56b1eec396d4487@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270702T180000Z
+SUMMARY:Straßenweinfest in Kirchahorn am Dorfplatz
+LOCATION:Kirchahorn\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6560c8941743c974a0dd2d2
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:ded1437b2b6a9817350ee06565fc28409f201541@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270703T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935e8758d190639b606c
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:67b824c59a112575f5488aa5bad664137523f39d@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270703T120000Z
+SUMMARY:Luchsfütterung Wildpark Hundshaupten
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935e9758d190639b6074
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:29b58a19264a3c9ce40dab6265615e6ef1f74eae@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270703T180000Z
+SUMMARY:Straßenweinfest in Kirchahorn am Dorfplatz
+LOCATION:Kirchahorn\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6560c8941743c974a0dd2d2
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:366c670d7b1f6a3b66846baa94502ee29bca0d29@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270704T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935ea758d190639b6083
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:2a55dfddbaab167b409a12ab5cf96295abfad7a2@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270705T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935eb758d190639b608c
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:d096316167a2d0e5592dedede2d9131ed9a10485@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270706T080000Z
+SUMMARY:Mühlenmuseumsführung
+LOCATION:Talstr. 10\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7bf2bc8a5946a358186
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:0a6233497940c00c798ea4b2b461e0b3ef9cac5f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270706T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935ec758d190639b60a2
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:321358a61172beffe32fdbf9fcc0a4db6122a429@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270707T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935ed758d190639b60b1
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:6a26f9deccc2709743eff3f64e2215971ec2e484@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270708T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935ee758d190639b60b9
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:ef552c04ca55c30e05c58ce572f6fc8c8d832612@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270709T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935ef758d190639b60c1
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:53542158dc795a8ecb2d38bd94296c3d842bb6c5@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270709T180000Z
+SUMMARY:Biertasting "Belgische Biere"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c65057563c2c0b61989
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:c78dba105674ca709f719de47b6f9ffc7bf6712b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270710T080000Z
+SUMMARY:Märchenwanderung
+LOCATION:Hollenberg\, Pegnitz
+URL:https://www.fraenkische-schweiz.com/detail/id=6aac71765469cfab6c79fd7
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:c1a296a1aa0c464b844a0b665323eebe476fbf1a@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270710T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935f1758d190639b60d1
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:4946ff035dd2b40274ec641e1f38ca14084d4592@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270710T080000Z
+SUMMARY:Schatzsuche in der Unterwelt
+LOCATION:Felsenkellerstrasse 20\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7bf3bc8a5946a358188
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:79c053b7815167d0e7a299e54a15a70e7070b0aa@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270710T120000Z
+SUMMARY:Luchsfütterung Wildpark Hundshaupten
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935f2758d190639b60e0
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:1854aabefb7e334f788a61fd61618a3de851ff09@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270710T160000Z
+SUMMARY:Bayreuther Stadtrundgang mit dem Bierkutscher
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6aac64a25469cfab6c73268
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:166f51f19d7e571b15bb85e5562bd0c31c168991@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270711T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935f3758d190639b60ef
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:e352d26fb1a1fa7e1a6574b9e15a72bae684d71e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270711T080000Z
+SUMMARY:Wald- und Wiesenfest in Unterailsfeld
+LOCATION:Unterailsfeld\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed1959dbeff1f3fd90066
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:e7bc6f0d2de381c70573aa8d428e50cc882e6e84@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270711T110000Z
+SUMMARY:Museumstag
+LOCATION:Bergbaumuseum Maffeischächte\, Auerbach
+URL:https://museumsatlas.com/de/deutschland/museum/bergbaumuseum-maffeisc
+ haechte/
+END:VEVENT
+BEGIN:VEVENT
+UID:c3115b44c2eab9c2fbe7aab60ca7458779f387c6@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270712T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935f4758d190639b60f8
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:55ae8c2ff6d3d84b9bedfbf79e581d23889c2c4e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270713T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935f5758d190639b6100
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:ce9f52cdc7c7708d4ccfb0a8a48c026b13c23eac@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270713T120000Z
+SUMMARY:Seniorennachmittag im Pfarrheim Waischenfeld
+LOCATION:Bichof-Nausea-Platz 1\, Waischenfeld
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129fc03106b42c37993aa
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:1c785c092085ae2039c52169ec71499dd0e729bd@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270714T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935f6758d190639b6108
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:5ee78e1a55f64ac451036e7c829190a7de945ab5@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270715T080000Z
+SUMMARY:Auf Felsen und Wasser gebaut
+LOCATION:Felsenkellerstr. 20\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b08ebdd3106b42c376f48c
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:5ae1d8959871a065331a50107378c3c7f8a40a31@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270715T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935f7758d190639b6110
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:6c47be9c4f919add23ade887292d372996f8884d@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270716T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935f8758d190639b6120
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:07ab01dbccc496995dbb78abaaeaed48c4d14ca6@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270717T070000Z
+SUMMARY:Brautag - Wir brauen ein IPA
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ae52273cf36a14ff372052
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:06655fbeb83e881e67d515d603d147998013ec86@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270717T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935f9758d190639b6128
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:39f759f53eca2067667092a0c35a8fb42840fee6@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270717T120000Z
+SUMMARY:Luchsfütterung Wildpark Hundshaupten
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935fa758d190639b6136
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:b854319d7515137df4dd78e84779f8f65b2b819c@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270718T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935fb758d190639b613f
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:fdeafb07d20e30808e91ac98944ebb7b638b04b1@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270719T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935fc758d190639b615f
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:7e868fcb4810351c198e5a0706ade5894a5c9770@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270720T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935fd758d190639b6167
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:0f4d6aad9be6730becdfaa899038b26b0d05efe9@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270720T150000Z
+SUMMARY:Stockbrotbacken am Lagerfeuer
+LOCATION:Talstr. 10\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7bf3bc8a5946a35818b
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:eadd0642fdbff6fa9ec433158ed06d38fc650f9f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270721T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935fe758d190639b616f
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:c8824a20e5bc9b5b5d33c6ea9987fccea6eb270f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270722T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1935ff758d190639b6177
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:d4231dc394fdb5e4334978ec9e13addf44a42b05@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270723T080000Z
+SUMMARY:Freitagsstrawanzen
+LOCATION:Felsenkellerstr. 20\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aefbc7d11fcb7261b57fb6
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:785eb9d558772dcc03e8d888c255d1dd8614ff8a@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270723T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193600758d190639b617f
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:eb5318880735b741f00a0b2b0f20c4c452c51051@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270723T180000Z
+SUMMARY:Biertasting "Die Bierreise - Vom Ale bis zum Zwick‘l"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c6b057563c2c0b61db8
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:d428a506065f6f3ef1b28d087fb90c09ac793800@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270724T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193603758d190639b6187
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:5b3d442a678e02fba0a0822d8a27588079345072@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270724T080000Z
+SUMMARY:Sagenwanderung
+LOCATION:Hollenberg\, Pegnitz
+URL:https://www.fraenkische-schweiz.com/detail/id=6aac71775469cfab6c79fde
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:61f108648de296a7918dd83fca269697f33f6233@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270724T120000Z
+SUMMARY:Luchsfütterung Wildpark Hundshaupten
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193603758d190639b6195
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:7e121f3a4d8f7ca06bff254dee24bfdd208e7719@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270724T150000Z
+SUMMARY:ProBier-Tour
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1dd2da85147addcf3c56c
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:bce7f4097d49e5abe8fa7379c804aeab019ce697@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270724T160000Z
+SUMMARY:Bayreuther Stadtrundgang mit dem Bierkutscher
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6aac64a35469cfab6c73276
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:471940dc545d17aae15316bcb275cc6f125da1b3@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270725T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193604758d190639b619e
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:bd64d00c89cc2d8e95db4dd1ca697e238b36d370@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270726T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193605758d190639b61a6
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:bd606726d913a26885d813b1c3b0d5e84716854e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270727T080000Z
+SUMMARY:Mühlenmuseumsführung
+LOCATION:Talstr. 10\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7bf4bc8a5946a35818e
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:014f085d35b1d0fb9cbbb811a56331874d20c4b4@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270727T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193606758d190639b61ae
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:a97826e96a6262a4a1fd5e2a34df09df7b19f449@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270728T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193607758d190639b61b6
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:09d8ba82ddca860e97385325546c65fe39bd81cc@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270729T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193608758d190639b61be
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:79e7ba50ecd0229cda0cf901eac5dc5ed54e901f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270730T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193609758d190639b61c6
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:ff5bad90b7136ee7ce69e69ca95b80ff6460437f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270731T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19360a758d190639b61ce
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:c81e7da89cd44513115962126c5eeb81eddb29a6@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270731T080000Z
+SUMMARY:Schatzsuche in der Unterwelt
+LOCATION:Felsenkellerstrasse 20\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7bf5bc8a5946a358190
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:ae59e36d343136a7969c98a8c13b11f6d5249e6a@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270731T120000Z
+SUMMARY:Luchsfütterung Wildpark Hundshaupten
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19360b758d190639b61d6
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:0028092daaa0bad8052ff381075fedef94058000@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270731T160000Z
+SUMMARY:Kulmfest in Leutzdorf
+LOCATION:Leutzdorf\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed195bdbeff1f3fd9006d
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:8888fc0ba043a60f7331dee85b2d2b13011e4a10@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270801T070000Z
+SUMMARY:Brunnenfest in Kleingesee
+LOCATION:Kleingesee\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed195fdbeff1f3fd9007f
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:0c594dfaf67f1ba045aa89e3a8bf522ede5a4046@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270801T080000Z
+SUMMARY:Kulmfest in Leutzdorf
+LOCATION:Leutzdorf\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed195fdbeff1f3fd90081
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:bf16c8b39dd1dd8ec94bb02ae08730ae023a7215@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270801T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19360c758d190639b61de
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:8de5b382e75717cccabd441f18d5e71753346fbe@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270801T150000Z
+SUMMARY:LIEBESBIER meets Huebnotix
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6a331d9c4f596ccc47c451a
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:e3c67aa22188c6d8b613b55c69374697638cf3ae@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270802T070000Z
+SUMMARY:Zeugnis-Tage im Wildpark Hundshaupten
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129fd33106b42c379945a
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:4f7f9e366b9fea36e0269db74fe0466ce0493da3@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270802T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19360d758d190639b61ec
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cc8fd06c84c2333d73de117331e4055759f9f2ae@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270803T070000Z
+SUMMARY:Zeugnis-Tage im Wildpark Hundshaupten
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129fd73106b42c3799478
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:ea5fc62e71e03a2abbcddd886d781252f8fa1dfc@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270803T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19360e758d190639b61f4
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:517452cc79341869d01bd3e534e5714d250a75c1@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270804T070000Z
+SUMMARY:Zeugnis-Tage im Wildpark Hundshaupten
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129fdc3106b42c379949d
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:6dc5a360f57892d2249ce11a7483f42a05ad361e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270804T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193610758d190639b6204
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:e4151554873c2f8080505c42516caf75b1aa5489@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270805T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193611758d190639b620c
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:79dadc41a078976605b0e03d8d2a8bf00947795c@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270806T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193612758d190639b6214
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:2bdd4b821ccaa10d7f90a97e0b35e526281c5637@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270807T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193613758d190639b621c
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:a5ce530c72b1577a29f5391cb4f72b9234206b7f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270807T120000Z
+SUMMARY:Luchsfütterung Wildpark Hundshaupten
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193614758d190639b6224
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:0ac1eccaa7db34eadf8061925b8e25ef554e6bae@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270807T163000Z
+SUMMARY:Stöckelackerfest in Morschreuth
+LOCATION:Morschreuth-Kirchenstraße\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed195fdbeff1f3fd90082
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:e2554d12a60c3aa993b2a54a06d0f860b58d954e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270808T073000Z
+SUMMARY:Stöckelackerfes in Morschreuth
+LOCATION:Morschreuth-Kirchenstraße\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed1960dbeff1f3fd90084
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:7cfdcab98b96cf76ae911c70ce2cd75b696ed6bd@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270808T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193615758d190639b622d
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:7876e198e6bd2b882f01c26dee9075e7efdecf6e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270809T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193617758d190639b623d
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:d7d0fff4259b7a508730779896ab72d745f309f6@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270810T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193618758d190639b6245
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:6819dcd6a227db01fef0d97ae74e8311db9da9c5@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270811T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193619758d190639b624d
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:188ea1285c42c1252dff35371b61654097f06508@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270811T080000Z
+SUMMARY:Schatzsuche in der Unterwelt
+LOCATION:Felsenkellerstrasse 20\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7bf6bc8a5946a358193
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:f10454c8bb3ab0bc378b6c3b36e36a698f548b20@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270812T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19361a758d190639b6255
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:b6a658ba5ca0a12450db9dc1265d4ce47219fb5b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270813T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19361c758d190639b6265
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:0d32f7abaaccc203d971a496b7e40b40eda865a7@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270814T080000Z
+SUMMARY:Märchenwanderung
+LOCATION:Hollenberg\, Pegnitz
+URL:https://www.fraenkische-schweiz.com/detail/id=6aac71795469cfab6c79fe6
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:435e686ae32e05f9e1d4be2b6896154579ad63c0@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270814T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19361d758d190639b626d
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:5cf41cfae1f058ba880180f7271a421a83dda25f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270814T120000Z
+SUMMARY:Luchsfütterung Wildpark Hundshaupten
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19361e758d190639b628a
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:d14e1ddc17663f73f5cce303988cf5a6b8da55c8@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270814T150000Z
+SUMMARY:Bürgerfest in Gößweinstein
+LOCATION:Balthasar-Neumann-Straße\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed1960dbeff1f3fd90087
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:77a24c70886495c3381370f2af21a6c95b3a8407@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270814T150000Z
+SUMMARY:ProBier-Tour
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1dd2db85147addcf3c575
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:4fce5034915f4b0e374c5e51e1f722cfa1e7fa79@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270815T080000Z
+SUMMARY:Bürgerfest in Gößweinstein
+LOCATION:Balthasar-Neumann-Straße\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed1961dbeff1f3fd9008b
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:38fbf124db556b7b9071e8c7dce666547a914d66@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270815T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19361f758d190639b6298
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:239a5df5910675f29b5ac224b791aad565b428b1@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270816T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193620758d190639b62a0
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:8bb2e4d7b619a3396347012c75afad1222503615@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270817T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193621758d190639b62b6
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:9f5ecbfd234bf6ae06a7b67447db246cadea1fcb@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270817T150000Z
+SUMMARY:Stockbrotbacken am Lagerfeuer
+LOCATION:Talstr. 10\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7bf6bc8a5946a358197
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:fe3fbc5013d8a69b611e6f1e70f819320b911013@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270818T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193622758d190639b62be
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:ee19c31a57d68ab03ed6b0bbbe32d3004c70a1ed@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270819T080000Z
+SUMMARY:Auf Felsen und Wasser gebaut
+LOCATION:Felsenkellerstr. 20\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b08ebe93106b42c376f520
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:3dfc2d0b97efc1ebed059aacf4541333e89f43b0@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270819T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193623758d190639b62c6
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:ab1cb6131d7fc34830d4d46c6c3ad079eaa0d20f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270820T080000Z
+SUMMARY:Freitagsstrawanzen
+LOCATION:Felsenkellerstr. 20\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aefbc8811fcb7261b57fe4
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:d9e00a237e411d60b951e691ef4e4d29154c52ab@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270820T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193624758d190639b62ce
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:ab5705a9f6f419bcdae2deb5cb0d55bc0f46d1ee@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270821T070000Z
+SUMMARY:Brautag - Wir brauen ein Pale Ale
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ae52275cf36a14ff372067
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:00f72434cb12ec7fe8edd3f471a082a483db27ce@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270821T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193625758d190639b62d6
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:956b6bb817335319bdcb7388ce41a233cca89c4b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270821T080000Z
+SUMMARY:Schatzsuche in der Unterwelt
+LOCATION:Felsenkellerstrasse 20\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7bf7bc8a5946a35819a
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:9472c76c90580731dbafe6886d8486a10775d9e3@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270821T120000Z
+SUMMARY:Luchsfütterung Wildpark Hundshaupten
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193626758d190639b62de
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:8146a8d8b6697492d7f6fc2521e0b500e74530da@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270822T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193627758d190639b62e6
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:78f1d1e58af7739faf17f40972055e868fac0b02@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270823T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193628758d190639b62ee
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:5174291f51a507f042c7b366239975c21280df8d@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270824T080000Z
+SUMMARY:Mühlenmuseumsführung
+LOCATION:Talstr. 10\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7bf8bc8a5946a35819c
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:93b60caad94ddb9dbb91746ab98ff030ea349d31@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270824T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193629758d190639b62f6
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:e81b941b4a5d370c87d65d1dd239877f4bea0e0e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270825T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19362a758d190639b62ff
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:ea1a1db80feb5e0ff06692fc4042888003a7af05@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270826T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19362b758d190639b630d
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:fa7759becd50258211c40d277cfb97f16182cc70@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270827T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19362c758d190639b6315
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:74c5056939097f079843e2b183d953b83676ee23@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270828T080000Z
+SUMMARY:Märchenwanderung
+LOCATION:Hollenberg\, Pegnitz
+URL:https://www.fraenkische-schweiz.com/detail/id=6aac717a5469cfab6c79feb
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:d634d69352d699b0ba52b851947154ec4fad4f8c@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270828T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19362d758d190639b6323
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:14fdbc4ca85412ea660dd5e535c207f9f29c4dfc@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270828T120000Z
+SUMMARY:Luchsfütterung Wildpark Hundshaupten
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19362e758d190639b633a
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:40532ebffb4eab8033043c4601eed743ca239dae@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270829T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19362f758d190639b6349
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:dafdb4524c883f80ff12b5c3ebd53eddf9ad738f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270830T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193630758d190639b635e
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:0ee6d97abb879736f373917944ad770cb0094e2d@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270831T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193631758d190639b6366
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:651212fe703cd990b45beaf63c0412e889ce45b9@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270901T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193632758d190639b637c
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:8b4e04183290faabe1f3d3f556100ad382b7f90c@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270902T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193633758d190639b6384
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:c4555cc7c99a8ea0c74a113a38770ecc800b7789@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270903T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193634758d190639b638c
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:6b4b85ba64a7604604f2194a5adb22033eec872d@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270904T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193635758d190639b639b
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:d694e664c7910e3397d4b657c4f08482771fa2a3@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270904T120000Z
+SUMMARY:Luchsfütterung Wildpark Hundshaupten
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193636758d190639b63e0
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:3a8a9c177b2342ff240167764797db5952cf1ac3@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270905T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193637758d190639b63e8
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:83908539533c0e6a0de03b40a565c3b4686c2181@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270906T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193638758d190639b63f7
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:b223ddfdec0ce11533e8d387672eac5ce0d04488@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270907T080000Z
+SUMMARY:Mühlenmuseumsführung
+LOCATION:Talstr. 10\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7bf9bc8a5946a3581a1
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:279ee546314c6e894480f9b3e1eee9ba54b99a25@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270907T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193639758d190639b63ff
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:4dedbdd3f258e3ba29a41599ae9a5c404f5fb8db@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270908T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19363a758d190639b6407
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:38659228b0dd0a4403f13d4e518194d542ff5fd9@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270909T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19363b758d190639b640f
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:3d8a4ed2feb659406a2cf5eb874975a461f60b46@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270910T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19363c758d190639b6417
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:069e8f3e2528588774ac868551949dcbb2256db7@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270910T180000Z
+SUMMARY:Biertasting "Vom Pils bis zum Bock"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c6b457563c2c0b61ddd
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:96bbb2075e4c19acd4b37c84ac4ba315f2579d80@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270910T180000Z
+SUMMARY:Sportlerkerwa in Wichsenstein
+LOCATION:Wichsenstein 51\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed1969dbeff1f3fd900af
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:d138760284a5e969d0af7bb6c0624c3fe943bbab@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270911T080000Z
+SUMMARY:Märchenwanderung
+LOCATION:Hollenberg\, Pegnitz
+URL:https://www.fraenkische-schweiz.com/detail/id=6aac717b5469cfab6c79ff1
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:1451da996450f387e7e1b4689079df9c2fe31117@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270911T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19363d758d190639b641f
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:aebcd9f22f02e205eb9e55b5a08bdc979833e8be@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270911T120000Z
+SUMMARY:Luchsfütterung Wildpark Hundshaupten
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19363e758d190639b6435
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:06ae13219139e4dad1b48cde57c88c4fb8bc7429@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270911T150000Z
+SUMMARY:ProBier-Tour
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1dd2dc85147addcf3c57e
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:a84b89f9abc4728dadd14c621214ad25aa97d31f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270911T180000Z
+SUMMARY:Sportlerkerwa in Wichsenstein
+LOCATION:Wichsenstein 51\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed196adbeff1f3fd900b1
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:8eb8dc7ae6cff143e6218fff9013526ac341de04@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270912T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19363f758d190639b6444
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:0a1f88caceef1b85c03045474da9fd9a71b2b91f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270912T110000Z
+SUMMARY:Sportlerkerwa in Wichsenstein
+LOCATION:Wichsenstein 51\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed196adbeff1f3fd900b3
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:9cf097e70d77765b32eb2bafb87b92a9b9da27b4@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270913T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193640758d190639b644c
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:410572d7aa42cc5195b461100d89de14b44c02c4@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270914T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193641758d190639b6454
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:ede91e6488b8721941ab7ace1a5e6eb1d8cc2ff3@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270915T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193642758d190639b645c
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:23b51f257a6ae78e906bc8a01093ad0b08822daa@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270916T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193643758d190639b6464
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:507e75c444ce7a866a91fd671ab2ea2a8db1350c@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270916T153000Z
+SUMMARY:Kerwa in Unterailsfeld
+LOCATION:Unterailsfeld\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed196adbeff1f3fd900b5
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:3844af69cb4a90d73d05031e1f33d6dc0a39fbc3@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270917T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193644758d190639b646c
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:420b4ec6a432a5923284a2eed246df788766ae21@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270917T093000Z
+SUMMARY:Kerwa in Unterailsfeld
+LOCATION:Unterailsfeld\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed196bdbeff1f3fd900b6
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:ab5cd12e64420163de956172ca4de81cbff3da98@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270917T180000Z
+SUMMARY:Biertasting "Bier & Käse"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c6aa57563c2c0b61d7a
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:8c5437d75f8deb70b1f51968923725bb556be9bb@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270918T070000Z
+SUMMARY:Brautag - Wir brauen ein IPA
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ae52273cf36a14ff372059
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:a3cbdecd213b9ec16ecfefa35ab1e6260e24078d@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270918T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193645758d190639b6482
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:138854156f0c446ba8ae97d4ebb9f3024b09495a@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270918T120000Z
+SUMMARY:Luchsfütterung Wildpark Hundshaupten
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193646758d190639b648a
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:5e768fa5930e0762dfdabf84fea583ee09d56d45@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270918T180000Z
+SUMMARY:Biertasting "Die Bierreise - Vom Ale bis zum Zwick‘l"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c6b157563c2c0b61dc4
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:04fa8256607e407b89a03200154188c0fc58070d@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270919T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193647758d190639b6492
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:f00878e4358a1a88bdca628445baee483dd74661@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270920T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193648758d190639b64ae
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:dabdd4e03db2980267e1e3eca30fb054d4cd6608@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270921T080000Z
+SUMMARY:Mühlenmuseumsführung
+LOCATION:Talstr. 10\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7bfabc8a5946a3581a4
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:2dabe84d0bc85b273cec4dd3e13971c97e9c6b72@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270921T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193649758d190639b64df
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:86b1dc811535e9eea1a2e6574d81c95d4647c032@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270922T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19364a758d190639b64e7
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:c948ac08024c65aadb53318be2c78892f09f660e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270923T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19364b758d190639b6504
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:c946404a0e1719104f64587401cf262ec291d450@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270923
+SUMMARY:Vorträge und Austausch beim Seniorenbeirat
+LOCATION:Bürgerzentrum\, Pegnitz
+URL:https://www.pegnitz.de/rathaus-und-politik/politik-gremien/seniorenbe
+ irat.html
+END:VEVENT
+BEGIN:VEVENT
+UID:6c33dbccbfbb79cd9908fb4c4dee1496283f9006@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270924T080000Z
+SUMMARY:Freitagsstrawanzen
+LOCATION:Felsenkellerstr. 20\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aefbc9011fcb7261b58008
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:f0760c900a22a5c8f6db4ba0d0d46952f997408b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270924T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19364c758d190639b653b
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:e663f99c9a66caf149d7358b5e535ad0dd2c5927@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270924T180000Z
+SUMMARY:Biertasting "Belgische Biere"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c65157563c2c0b61996
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:8cedf43aac6016aad3cf11e5dd4617f05aba79ce@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270925T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19364f758d190639b6560
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:e82cb774f366db88c73ec503be4d6894ba954d87@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270925T080000Z
+SUMMARY:Sagenwanderung
+LOCATION:Hollenberg\, Pegnitz
+URL:https://www.fraenkische-schweiz.com/detail/id=6aac717d5469cfab6c79ff8
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:d4a4ae5c11e6be8272081bc6e14fdf35f8892900@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270925T123000Z
+SUMMARY:Bierseminar mit professioneller Sensorikverkostung
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c65a57563c2c0b61a00
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:57132944253674075bacf41b54d6723c9cfcdfd6@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270925T160000Z
+SUMMARY:Bayreuther Stadtrundgang mit dem Bierkutscher
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6aac64a55469cfab6c73280
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:8c0c7b3c96e028009ce93b6d1903c781ace6fb6f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270926T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193650758d190639b6568
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:9add9c97651d2dad8dd4d9b4e5d1d032e7839d3a@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270926T110000Z
+SUMMARY:Museumstag
+LOCATION:Bergbaumuseum Maffeischächte\, Auerbach
+URL:https://museumsatlas.com/de/deutschland/museum/bergbaumuseum-maffeisc
+ haechte/
+END:VEVENT
+BEGIN:VEVENT
+UID:95bb6eb539b34da562fb209202cf1d6c03527f87@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270927T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193651758d190639b6570
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:ee8c55722fb0e77b8a6b752e6db5d90e18b205cf@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270928T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193652758d190639b6578
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:6deab038c2ac02b8487920062b73166441465433@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270929T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193653758d190639b6580
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:06cb88df304e391f827434c28625b31aea714dc0@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270930T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193654758d190639b6588
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:11a6a77a9d7a3a667740e7ad30fe387a67c1cac3@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271001T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193655758d190639b6590
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:25d565027915bb2c649acfc3b2558a945c63dba7@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271001T150000Z
+SUMMARY:Kerwa in Morschreuth
+LOCATION:Kirchenstraße 3\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed196bdbeff1f3fd900b8
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:3f32a2e4fdcf025b8a08c30d84ba5d673b417f14@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271001T180000Z
+SUMMARY:Biertasting "Craftbier kennenlernen"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c66557563c2c0b61a76
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:09ce1c50e46e272f5c50fda64876141a9c14c236@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271002T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193656758d190639b6598
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:a115029f60ed61793a8b0f6a86c2090016c69842@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271002T150000Z
+SUMMARY:Kerwa in Morschreuth
+LOCATION:Kirchenstraße 3\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed196cdbeff1f3fd900ba
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:a4f10c45779e9d0f1f4687cd782b7859968321ba@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271003T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193657758d190639b65a7
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:73f2bc58bbb44827cefe14c279c30bfbaea2b958@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271003T090000Z
+SUMMARY:Kerwa in Morschreuth
+LOCATION:Kirchenstraße 3\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed196cdbeff1f3fd900bb
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:c9d38b5157e132d97771644f1b8097485ae0c424@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271004T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193658758d190639b65af
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:9e1ee99a37947cdac8c0971c3261afec85f801cb@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271004T150000Z
+SUMMARY:Kerwa in Morschreuth
+LOCATION:Kirchenstraße 3\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed196cdbeff1f3fd900bd
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:82429a13dd81ea189823a6c7f918e2aa62ee94c1@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271005T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193659758d190639b65b7
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:16d7e57a314186f4d157526e90903b4d75f42e8e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271006T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19365b758d190639b65c7
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:2a7fda84a1d1fcb97bbcf7479039c78ca977b797@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271007T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19365c758d190639b65cf
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:2f452d2c3053bd1414a4328068a97e6887c41a9c@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271008T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19365d758d190639b65d7
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:29955e8e73a417ef058f46e319c5ed9504fbf50c@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271009T080000Z
+SUMMARY:Märchenwanderung
+LOCATION:Hollenberg\, Pegnitz
+URL:https://www.fraenkische-schweiz.com/detail/id=6aac717e5469cfab6c7a000
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:5b5a5c679cf07d88347bd9b7712e51b36fe42d7a@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271009T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b19365f758d190639b65ee
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:8538fe2797a749a01cb62d6ef80db8ff83332d50@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271009T120000Z
+SUMMARY:Genuss Labor | Pasta
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6a85cf0e0d2183888d52a2a
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:97cb32bbd93ccfe6a627d5e87c9843d07ae0da3c@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271009T140000Z
+SUMMARY:Biertasting "Bier & Schokolade"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c66b57563c2c0b61abd
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:c1ea6812ada7ab096133e2ee71330d75ef8c4280@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271010T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193660758d190639b6604
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:79f686f4165bb16b07c844cfef360e3cb73238c2@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271011T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193661758d190639b660c
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:d38ea5bb3fa97e21df75b57e60ae38a07cd07566@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271012T080000Z
+SUMMARY:Mühlenmuseumsführung
+LOCATION:Talstr. 10\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7bfabc8a5946a3581a8
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:f7a7e959a38e726b4fee132df885a12fcb99a020@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271012T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193662758d190639b6614
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:fdae098378dc084ade71a1edb6b24d51c64bb403@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271012T120000Z
+SUMMARY:Seniorennachmittag im Pfarrheim Waischenfeld
+LOCATION:Bichof-Nausea-Platz 1\, Waischenfeld
+URL:https://www.fraenkische-schweiz.com/detail/id=6b12a0153106b42c37996b2
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:1532d9c041aed910db8807d57dd603fc3d0f8da7@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271013T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193663758d190639b6625
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:f61809b56c7ed013af825d2af65ef29ea1ebbcea@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271014T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193664758d190639b662d
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:4c406498a77e9574dc7d1eade3222261a7da4e43@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271015T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193665758d190639b6642
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:7728adc18fad8bf5e2f720ffd0cbdaeb924eead9@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271015T180000Z
+SUMMARY:Biertasting "Vom Pils bis zum Bock"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c6b557563c2c0b61de7
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:50fb84e9a4cdc73a2215c8dee7677de33b210d99@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271016T070000Z
+SUMMARY:Brautag - Wir brauen einen hellen Bock
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ae52276cf36a14ff372076
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:a900086c739d3008a8c4f58e2e554a322976e9e3@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271016T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193667758d190639b66ac
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:2b9e025d6477d570e0b2602f34a2111f47ea8a67@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271016T080000Z
+SUMMARY:Sagenwanderung
+LOCATION:Hollenberg\, Pegnitz
+URL:https://www.fraenkische-schweiz.com/detail/id=6aac717f5469cfab6c7a007
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:a76d19e2beeb8aa106f3c58a2e3b547d7ac577cc@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271016T160000Z
+SUMMARY:Bayreuther Stadtrundgang mit dem Bierkutscher
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6aac64a65469cfab6c73288
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:c454bc3ded322c385b5c97f0fe0c67f3a53641fb@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271017T080000Z
+SUMMARY:Ohne Mampf kein Kampf
+LOCATION:Am Museum 5\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b193668758d190639b66b4
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:b0642440387d14419d6bfd9855698a0aac8cbab6@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271022T080000Z
+SUMMARY:Freitagsstrawanzen
+LOCATION:Felsenkellerstr. 20\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aefbc9411fcb7261b58018
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:c6cfbfe82222196c164e3ba1b69490109572d70e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271022T180000Z
+SUMMARY:Biertasting "Neue Bierspezialitäten aus Deutschand"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c6bb57563c2c0b61e2b
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:927b8ff8b14f1b3888836ec574b0a37f89cdbcdf@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271023T123000Z
+SUMMARY:Bierseminar mit professioneller Sensorikverkostung
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c65c57563c2c0b61a10
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:d4cb271753b09d04ec25ac7901799d639902297e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271023T150000Z
+SUMMARY:ProBier-Tour
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1dd2dd85147addcf3c589
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:461f227b77b397bd628b29976cf7b26a58d00fc7@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271029T180000Z
+SUMMARY:Biertasting "Die Bierreise - Vom Ale bis zum Zwick‘l"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c6b257563c2c0b61dd0
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:4bba097160ee370f5fbb84e4269d4d0e1cce71ff@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271105T190000Z
+SUMMARY:Biertasting "Bier & Käse"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c6ac57563c2c0b61d8a
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:394a3eb6f956bc1e230845465c11e822ffb688e4@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271106T160000Z
+SUMMARY:ProBier-Tour
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1dd2dd85147addcf3c591
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:1784a3d33db0c7f2a0aa95891893855432e817a3@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271109T130000Z
+SUMMARY:Seniorennachmittag im Pfarrheim Waischenfeld
+LOCATION:Bichof-Nausea-Platz 1\, Waischenfeld
+URL:https://www.fraenkische-schweiz.com/detail/id=6b12a0253106b42c37997c6
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:0ce60aeb5cbb4b03552d01c57f8bb9f4e6c686ce@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271112T190000Z
+SUMMARY:Biertasting "Fränkische Bockbiere"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c6b657563c2c0b61df3
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:ae34f37e994709eb910b6cfb3c03e4f6c2a32748@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271113T080000Z
+SUMMARY:Brautag - Wir brauen ein Festbier
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ae5227acf36a14ff37209c
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:20fc7e7ecec45b27cb9bfe64ee8963705110ed24@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271120T133000Z
+SUMMARY:Bierseminar mit professioneller Sensorikverkostung
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c65d57563c2c0b61a1e
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:1f64cb0bdb8ce8fad596c2d68ed71bbdf4956cde@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271126T160000Z
+SUMMARY:Fackelwanderung durchs romantische Egloffstein
+LOCATION:Talstr. 10\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7bfbbc8a5946a3581a9
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:4d9b65fcca2dda78e58567d607204fbc584a1249@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271126T190000Z
+SUMMARY:Biertasting "Winterbiere"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c6b957563c2c0b61e0d
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:159c11b62ef658dedb47e71442ea0de4c5b9eb7d@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271127T150000Z
+SUMMARY:Biertasting "Craftbier kennenlernen"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c66757563c2c0b61a89
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:bd27b773c2f2e613203c9ef74f753ec9acc396f8@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271203T190000Z
+SUMMARY:Biertasting "Xmas Special"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c6bd57563c2c0b61e38
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:e54888ae6329dd31e4efefcba9589e77fd39c7b6@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271204T160000Z
+SUMMARY:ProBier-Tour
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1dd2de85147addcf3c59b
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:25b3540fdd30b8e1dbe21c58e179ce8a404a4092@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271206T160000Z
+SUMMARY:Niklauswanderung in Kleingesee
+LOCATION:Kleingesee\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed1971dbeff1f3fd900d3
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:bbeffabf19b1a98db9913305bf5ca6e202365d3a@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271210T190000Z
+SUMMARY:Biertasting "Bier & Schokolade"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c66d57563c2c0b61acf
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:b6e1060e62f566a43283b62daf679bb4a7ffc01c@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271210T190000Z
+SUMMARY:Raphael Breuer - Verstehen Sie Sprach?
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6b2da5a3510d3549cb962c5
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:338433eab608f9e92d656899072d05a3323daf6d@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271211T150000Z
+SUMMARY:Biertasting "Winterbiere"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c6ba57563c2c0b61e1f
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:417ce4f23061561b836c32ed68917cc3d8dc56ae@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271214T130000Z
+SUMMARY:Seniorennachmittag im Pfarrheim Waischenfeld
+LOCATION:Bichof-Nausea-Platz 1\, Waischenfeld
+URL:https://www.fraenkische-schweiz.com/detail/id=6b12a03d3106b42c3799a5f
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:9f0f4ae68c0e27ccb1abe7dc6e382f295f2419c2@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271218T080000Z
+SUMMARY:Brautag - Wir brauen einen hellen Bock
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ae52277cf36a14ff372087
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:f880f60c0951f2d608d759515cd55a02dc63c401@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271218T190000Z
+SUMMARY:Biertasting "Xmas Special"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac6c6be57563c2c0b61e46
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:0001b1a4c0e4a0a17f403eda360ca4f5f356e859@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271221T090000Z
+SUMMARY:Mühlenmuseumsführung
+LOCATION:Talstr. 10\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7bfbbc8a5946a3581ab
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:85b20f13fa546658122760223c07487f4b300e1b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271229T160000Z
+SUMMARY:Fackelwanderung durchs romantische Egloffstein
+LOCATION:Talstr. 10\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7bfcbc8a5946a3581ad
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:1f99c27c7e3ca37f584f363ae97d3365e9c0fb8b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20280114T160000Z
+SUMMARY:Fackelwanderung durchs romantische Egloffstein
+LOCATION:Talstr. 10\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7bfcbc8a5946a3581ae
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:0995e0e80f4143766430bf20e3db6ba95652a103@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20280129T190000Z
+SUMMARY:Bora „Auf nach Bora Bora - All Inclusive“
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1c80835a9579a5706f4cc
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:9e8deebaf0716f59eaa2d3c928c97e33b74fc720@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20280304T190000Z
+SUMMARY:Tom & Basti "zeitlang"
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6aed0f637790081b3ee4fc4
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:7f39dae860bb7823e82a3117d35dc34910619cf4@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20280325T190000Z
+SUMMARY:Falk - unmöglich!
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6ac4b7de236b7913061ca45
+ 3
+END:VEVENT
+END:VCALENDAR

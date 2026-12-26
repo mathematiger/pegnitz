@@ -1,0 +1,756 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pegnitz-was-los//DE
+X-WR-CALNAME:Pegnitz: Workshops und Kurse
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:81aef36827fa12b68734d24e5a8888c24b8cb7b8@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270107T180000Z
+SUMMARY:Lebensfreude durch Tanz
+LOCATION:VHS\, Gymnastikraum 110\, Sulzbach-Rosenberg
+URL:https://www.vhs-as.de/kurse/gesundheit/kurs/Lebensfreude-durch-Tanz/W
+ 30127S
+END:VEVENT
+BEGIN:VEVENT
+UID:5ef5a1a16e793d6f7d3b5b04916569c8ab568834@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270108T173000Z
+SUMMARY:Hühnerhaltung Teil 1
+LOCATION:VHS\, Seminarraum 111\, Sulzbach-Rosenberg
+URL:https://www.vhs-as.de/kurse/politik-gesellschaft-umwelt/kurs/Huehnerh
+ altung-Teil-1/W10470S
+END:VEVENT
+BEGIN:VEVENT
+UID:e9af52e7c36bf6d43fac972b5bf8a548749000d6@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270110T130000Z
+SUMMARY:Führung durch die Abteikirche St. Johannes
+LOCATION:Ort siehe Link\, Pegnitz
+URL:https://www.vhs-pegnitz.de/programm/gesellschaft/kurs/Fuehrung-durch-
+ die-Abteikirche-St-Johannes/271-PE0011
+END:VEVENT
+BEGIN:VEVENT
+UID:8637fcb4cc455cfd99b5aeaf261962459fba646a@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270111T123000Z
+SUMMARY:Unterstützung bei der Handybedienung
+LOCATION:Franz-Dörrzapf-Straße 10\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6ada959d7f6f99dbedc7993
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:7368ce52daab85141f9f93c06d67426cc4899737@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270112T160000Z
+SUMMARY:Französisch Konversation mit sehr guten Vorkenntnissen
+LOCATION:Edelsfeld\, Evangelisches Gemeindehaus\, Sigraser Str. 1\, Sulzb
+ ach-Rosenberg
+URL:https://www.vhs-as.de/kurse/sprachen/kurs/Franzoesisch-Konversation-m
+ it-sehr-guten-Vorkenntnissen/W40804ED
+END:VEVENT
+BEGIN:VEVENT
+UID:6deb95724e5ef6a03c49fb9f008786e912a8bda4@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270112T161500Z
+SUMMARY:Basiskurs Jin Shin Jyutsu
+LOCATION:VHS\, Gymnastikraum 110\, Sulzbach-Rosenberg
+URL:https://www.vhs-as.de/kurse/gesundheit/kurs/Basiskurs-Jin-Shin-Jyutsu
+ /W30117S
+END:VEVENT
+BEGIN:VEVENT
+UID:4c5c2c037b196eb1b92729865a99a2994ea98b92@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270112T170000Z
+SUMMARY:Deine Wut - Meine Wut
+LOCATION:Kirchplatz 3\, Gräfenberg
+URL:https://www.fraenkische-schweiz.com/detail/id=6b0a3d253106b42c37cc562
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:0c997798cc1e4bcd1ddba2a1f6995929c2983f41@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270112T180000Z
+SUMMARY:KLANG-Meditation-Konzert
+LOCATION:VHS\, Gymnastikraum E12\, Sulzbach-Rosenberg
+URL:https://www.vhs-as.de/kurse/gesundheit/kurs/KLANG-Meditation-Konzert/
+ W30123S
+END:VEVENT
+BEGIN:VEVENT
+UID:c8c57fead6182284f8b59b521da1f771d2b28531@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270113T150000Z
+SUMMARY:Töpfern ohne Scheibe - Blütenrispen und Chilischoten
+LOCATION:VHS\, Kreativraum K03\, Sulzbach-Rosenberg
+URL:https://www.vhs-as.de/kurse/kultur-gestalten/kurs/Toepfern-ohne-Schei
+ be-Bluetenrispen-und-Chilischoten/W20801S
+END:VEVENT
+BEGIN:VEVENT
+UID:4b53eecd74b9bbf3c1a856c869fb3a927e567a1e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270113T173000Z
+SUMMARY:Basenfasten nach der Original Wacker® Methode
+LOCATION:Königstein\, Stadelreihe\, Oberer Markt 26\, Königstein
+URL:https://www.vhs-as.de/kurse/gesundheit/kurs/Basenfasten-nach-der-Orig
+ inal-Wacker-Methode/W30524KO
+END:VEVENT
+BEGIN:VEVENT
+UID:760c65ec24cb5351e3ff0e8eea1c9076ac7c7cc5@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270115T173000Z
+SUMMARY:Hühnerhaltung Teil 2
+LOCATION:VHS\, Seminarraum 111\, Sulzbach-Rosenberg
+URL:https://www.vhs-as.de/kurse/politik-gesellschaft-umwelt/kurs/Huehnerh
+ altung-Teil-2/W10471S
+END:VEVENT
+BEGIN:VEVENT
+UID:1d1a61fabb74066f4431eb3e1d8eeebde2921672@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270116T090000Z
+SUMMARY:Winterwanderung zum Teufelsattel bei Vilseck
+LOCATION:Vilseck\, Parkplatz zwischen Unter- und Oberweißenbach\, Vilsec
+ k
+URL:https://www.vhs-as.de/kurse/politik-gesellschaft-umwelt/kurs/Winterwa
+ nderung-zum-Teufelsattel-bei-Vilseck/W10926V
+END:VEVENT
+BEGIN:VEVENT
+UID:abb29be9338be159845df429d0f6fd7ffd9792f4@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270120T160000Z
+SUMMARY:Gemeinsam durch den Alltag
+LOCATION:VHS\, Vortragssaal 2. Stock\, Sulzbach-Rosenberg
+URL:https://www.vhs-as.de/kurse/gesundheit/kurs/Gemeinsam-durch-den-Allta
+ g/W30610S
+END:VEVENT
+BEGIN:VEVENT
+UID:2e00400aaf737ad2950b36650dec5e4336381503@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270121T183000Z
+SUMMARY:Die Tragödie von Gaiganz
+LOCATION:Burg Feuerstein\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6a76687b59c45ce3261e13f
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:c8a68f00096f6bdff89b3ed2abff2732bce4b344@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270121T170000Z
+SUMMARY:Nähen für Anfänger und Nähbegeisterte
+LOCATION:VHS\, Kreativraum K03\, Sulzbach-Rosenberg
+URL:https://www.vhs-as.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:a2834b2b7847ff060b0ed4d148062948fbe8cf3f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270122T100000Z
+SUMMARY:1+1=3
+LOCATION:Burg Feuerstein\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6b0a3d393106b42c37cc5f5
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:d466ef60d554fa8b20ebdeb1675ea9a9d748191f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270122T170000Z
+SUMMARY:Tortenkunst
+LOCATION:Su.-Ro.\, Walter-Höllerer-Realschule\, Erlheimer Weg 10\, Schul
+ küche\, Sulzbach-Rosenberg
+URL:https://www.vhs-as.de/kurse/gesundheit/kurs/Tortenkunst/W30519S
+END:VEVENT
+BEGIN:VEVENT
+UID:b4505cdabacd39ff84efff467a91d1eaa1c3a469@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270122T173000Z
+SUMMARY:Hühnerhaltung Teil 3
+LOCATION:VHS\, Seminarraum K01\, Sulzbach-Rosenberg
+URL:https://www.vhs-as.de/kurse/politik-gesellschaft-umwelt/kurs/Huehnerh
+ altung-Teil-3/W10472S
+END:VEVENT
+BEGIN:VEVENT
+UID:31f1fb8abae2b0b01f7602ed33b8e2981ae5c399@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270125T123000Z
+SUMMARY:Unterstützung bei der Handybedienung
+LOCATION:Franz-Dörrzapf-Straße 10\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6ada959e7f6f99dbedc7996
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:5fe558598a3e02b8b7e01b00331022bd33942b5f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270126T140000Z
+SUMMARY:Individuelle Energie/Fördermittelberatung
+LOCATION:Kirchenplatz 2\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6aa1e5227686b8f6895882e
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:4c66da9c46e5040f6660824030be18c5f04677dc@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270127T180000Z
+SUMMARY:Musikalische Gewalt in den nationalsozialistischen Konzentrations
+ lagern
+LOCATION:Su.-Ro.\, Synagoge\, Synagogenstr. 9\, Sulzbach-Rosenberg
+URL:https://www.vhs-as.de/kurse/politik-gesellschaft-umwelt/kurs/Musikali
+ sche-Gewalt-in-den-nationalsozialistischen-Konzentrationslagern/W10808S
+END:VEVENT
+BEGIN:VEVENT
+UID:ffc35f79ca6bd8c79d07b80f472f51f0e3f84e82@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270129T170000Z
+SUMMARY:Hobby-Goldschmieden für Erwachsene
+LOCATION:Ebermannsdorf\, Im alten Rathaus\, Sulzbach-Rosenberg
+URL:https://www.vhs-as.de/kurse/kultur-gestalten/kurs/Hobby-Goldschmieden
+ -fuer-Erwachsene/W21008EB
+END:VEVENT
+BEGIN:VEVENT
+UID:93767bf77e382b480fed7d7b6c3b16ac00b737ef@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270130T140000Z
+SUMMARY:Erdenzeit Frauenkraft und Naturhandwerk
+LOCATION:Arnleithen 1\, Pottenstein
+URL:https://www.fraenkische-schweiz.com/detail/id=69ab6b9cc4eae8575255edb
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:1209fee07ff5f3dca909d008a5ff7f50d95f031e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270201T123000Z
+SUMMARY:Unterstützung bei der Handybedienung
+LOCATION:Franz-Dörrzapf-Straße 10\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6ada959e7f6f99dbedc7998
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:7320f966977ada36455ff2890b13defc6985d0b5@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270204T170000Z
+SUMMARY:Workshop Poatenbündl
+LOCATION:Kirchplatz 12\, Thurnau
+URL:https://www.fraenkische-schweiz.com/detail/id=6b0ffae23106b42c374bc03
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:62a01f0895b5c2acee047656923645f3fc02185b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270215T123000Z
+SUMMARY:Unterstützung bei der Handybedienung
+LOCATION:Franz-Dörrzapf-Straße 10\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6ada959e7f6f99dbedc799a
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:da66a2866c3bd4d0f30e890d672e4cfa1d05b253@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270218T183000Z
+SUMMARY:Der Sündenfall und andere biblische Katastrophen-
+LOCATION:Burg Feuerstein\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6aefbc6411fcb7261b57f51
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:d34071135c7b36dc5b9ae648ad8fb9070e480b90@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270225T183000Z
+SUMMARY:Italiens steinernes Herz
+LOCATION:Burg Feuerstein\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6aefbc6411fcb7261b57f53
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:33ff063032d3ce6293e357100ccaf69b46d3783b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270228T130000Z
+SUMMARY:Artenkennerkurs Gehölze
+LOCATION:Wanderparkplatz\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b068cd63106b42c37b41b4
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:787f407b97028a780b38457b4752de5596f7d553@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270301T123000Z
+SUMMARY:Unterstützung bei der Handybedienung
+LOCATION:Franz-Dörrzapf-Straße 10\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6ada959f7f6f99dbedc799b
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:68558809250af76a3bdf7b91c54f6d6030f56801@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270303T170000Z
+SUMMARY:Kunstgeschichte 1
+LOCATION:VHS\, Seminarraum 111\, Sulzbach-Rosenberg
+URL:https://www.vhs-as.de/kurse/politik-gesellschaft-umwelt/kurs/Kunstges
+ chichte-1/Z20602S
+END:VEVENT
+BEGIN:VEVENT
+UID:fc6ba0985c1b30ee4efe3da77b34f7ef880543e4@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270303T173000Z
+SUMMARY:Asiatische Küche
+LOCATION:Illschwang\, Grund- und Mittelschule\, Schulküche\, Schulplatz 
+ 1\, Sulzbach-Rosenberg
+URL:https://www.vhs-as.de/kurse/gesundheit/kurs/Asiatische-Kueche/Z30508I
+END:VEVENT
+BEGIN:VEVENT
+UID:39737b302b0139acfc5a4db84277b4f012a2985f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270311T183000Z
+SUMMARY:Im Land der Stille -
+LOCATION:Burg Feuerstein\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6aefbc6711fcb7261b57f5d
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:2308f8c89e70e1aa320a8149eb865c4195fb06a8@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270312T180000Z
+SUMMARY:Ein jüdischer Artusritter namens Widuwilt
+LOCATION:Marktplatz 1\, Gräfenberg
+URL:https://www.fraenkische-schweiz.com/detail/id=6b13ef563106b42c37bf4be
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:38d9d1a3e026aac704a29085950b61e5b38745ae@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270313T090000Z
+SUMMARY:Einsteiger Fliegenfischen Kurs
+LOCATION:Kreuzung B 470\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6ae53038d7829d37cc40331
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:34847d36e163276d3ae16256486f5aa94ae50043@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270313T100000Z
+SUMMARY:Tag der offenen Töpferei
+LOCATION:Ortskern\, Thurnau
+URL:https://www.fraenkische-schweiz.com/detail/id=6ae3dea65670561d2a45fb0
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:fe6b6c67f67578cf800d4691b10c721b8bdf3721@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270314T090000Z
+SUMMARY:Einsteiger Fliegenfischen Kurs
+LOCATION:Kreuzung B 470\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6ae5303ad7829d37cc40338
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:b281f93b0d56a20d79f6ffc8db6e51a0c6c38b37@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270314T100000Z
+SUMMARY:Tag der offenen Töpferei
+LOCATION:Ortskern\, Thurnau
+URL:https://www.fraenkische-schweiz.com/detail/id=6ae3dea65670561d2a45fb2
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:26625326027efc45d5018ea56585feac5aa3dd48@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270315T123000Z
+SUMMARY:Unterstützung bei der Handybedienung
+LOCATION:Franz-Dörrzapf-Straße 10\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6ada959f7f6f99dbedc799d
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:d6242d0aade1a2b9d7b32549ca4783886307392f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270317T170000Z
+SUMMARY:Kunstgeschichte 2
+LOCATION:VHS\, Seminarraum 111\, Sulzbach-Rosenberg
+URL:https://www.vhs-as.de/kurse/politik-gesellschaft-umwelt/kurs/Kunstges
+ chichte-2/Z20603S
+END:VEVENT
+BEGIN:VEVENT
+UID:03d97d2b2cc4c459293ebdb126c1cd100aaa6771@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270321T060000Z
+SUMMARY:Fahrt zur Manga Comic Con
+LOCATION:VHS\, Obere Gartenstr. 3\, Parkplatz\, Sulzbach-Rosenberg
+URL:https://www.vhs-as.de/kurse/politik-gesellschaft-umwelt/kurs/Fahrt-zu
+ r-Manga-Comic-Con/Z10901S
+END:VEVENT
+BEGIN:VEVENT
+UID:d8ecae7a7581ce812b554ad5224488bdd9ddfd0f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270405T113000Z
+SUMMARY:Unterstützung bei der Handybedienung
+LOCATION:Franz-Dörrzapf-Straße 10\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6ada959f7f6f99dbedc799f
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:de79c7678b728a0ade02517499d3048b3970fa97@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270409T140000Z
+SUMMARY:Heizkeller-Spaziergang:Besichtigung v Wärmepumpen
+LOCATION:Franz-Dörrzapf-Straße 10\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6b2a327c261848d7b37675f
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:386c269eef075de64814973ff860e4bc55f75f8b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270415T173000Z
+SUMMARY:Mein\, dein\, unser Ebs =
+LOCATION:Burg Feuerstein\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129f643106b42c3798f59
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:d2ab56c5fe3ebc3dc47ccaf0dc6714467810b31e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270418T120000Z
+SUMMARY:Artenkennerkurs Wald entdecken
+LOCATION:Wanderparkplatz\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b068ce63106b42c37b420a
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:536761f00a1df8e99e70b6ac8bbcea8b2469c27d@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270419T113000Z
+SUMMARY:Unterstützung bei der Handybedienung
+LOCATION:Franz-Dörrzapf-Straße 10\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6ada959f7f6f99dbedc79a0
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:ec511470171b6a91e964d4b232161e134016617e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270422T173000Z
+SUMMARY:Franken und seine Freilichtmuseen
+LOCATION:Burg Feuerstein\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6aefbc6f11fcb7261b57f7e
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:30a4266c4d605a3412f04140c9812bf616fffe7f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270424T080000Z
+SUMMARY:Einsteiger Fliegenfischen Kurs
+LOCATION:Kreuzung B 470\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6ae5303fd7829d37cc4034f
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:f4487bbbce4eb79a5c13c0dd5c0a263c1d77270f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270425T080000Z
+SUMMARY:Einsteiger Fliegenfischen Kurs
+LOCATION:Kreuzung B 470\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6ae5303fd7829d37cc40350
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:c6aabf536eb815a7581bfd3fcf4d9ae96bb1bafe@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270426T120000Z
+SUMMARY:Artenkennerkurs Morcheln
+LOCATION:Ebermannstadt\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6b068cec3106b42c37b4227
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:c5698ce51a45efe292211c3f61c3a9c9e4e495bc@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270503T113000Z
+SUMMARY:Unterstützung bei der Handybedienung
+LOCATION:Franz-Dörrzapf-Straße 10\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6ada959f7f6f99dbedc79a2
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:a05ff1f4ddd0c0b8b7b223465a72f45c99117006@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270508T080000Z
+SUMMARY:Eintauchen in die Unterwelt
+LOCATION:Felsenkellerstrasse 20\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7becbc8a5946a35816d
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:53855e22e3f5917b9696c3a92221b620e2bce604@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270510T113000Z
+SUMMARY:Unterstützung bei der Handybedienung
+LOCATION:Franz-Dörrzapf-Straße 10\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6ada95a07f6f99dbedc79a4
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:822a223e8a52de12cc75b0de0f369281218b7f54@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270519T080000Z
+SUMMARY:Eintauchen in die Unterwelt
+LOCATION:Felsenkellerstrasse 20\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7beebc8a5946a358175
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:905a4e2c2427c1497604a38af013c2f9e5f1b5ad@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270522T080000Z
+SUMMARY:Eintauchen in die Unterwelt
+LOCATION:Felsenkellerstrasse 20\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7befbc8a5946a358177
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:8925ac0ebef12d5adc1fee9581885cc7769d9084@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270523T120000Z
+SUMMARY:Spaceshuttle\, Katzenstreu und die Tasse im Schrank
+LOCATION:Hutschdorf\, Thurnau
+URL:https://www.fraenkische-schweiz.com/detail/id=6add3930a84abafbd214c5b
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:95b9fdbe746e9fab462c4454b642c621c2d293bd@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270525T080000Z
+SUMMARY:Wollwerkstatt
+LOCATION:Hundshaupten 62\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129f8e3106b42c379910b
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:50f132789b882a5db51c11bdb746417fcc91636d@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270529T080000Z
+SUMMARY:Eintauchen in die Unterwelt
+LOCATION:Felsenkellerstrasse 20\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7bf0bc8a5946a35817c
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:bf6f3a81d496a54230fc730198c6e7abd68230a8@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270531T113000Z
+SUMMARY:Unterstützung bei der Handybedienung
+LOCATION:Franz-Dörrzapf-Straße 10\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6ada95a07f6f99dbedc79a5
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:34f12226ab0a4a2dc73690779e770db469df3df9@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270606T130000Z
+SUMMARY:Lasst euch nicht lumpen\, hoch die Humpen
+LOCATION:Berndorf\, Thurnau
+URL:https://www.fraenkische-schweiz.com/detail/id=6add3931a84abafbd214c60
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:4dc99b3c72dc37e85fddff4f58e562745b7b7f08@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270612T080000Z
+SUMMARY:Eintauchen in die Unterwelt
+LOCATION:Felsenkellerstrasse 20\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7bf1bc8a5946a35817f
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:931481136b4f9413e744cad57e931d48cdf01410@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270614T113000Z
+SUMMARY:Unterstützung bei der Handybedienung
+LOCATION:Franz-Dörrzapf-Straße 10\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6ada95a07f6f99dbedc79a7
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:dca343ae555514fa9a3284b2cc5133ccb8d08bc6@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270619T080000Z
+SUMMARY:Eintauchen in die Unterwelt
+LOCATION:Felsenkellerstrasse 20\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7bf1bc8a5946a358181
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:7d6479f44659d70b18acd4b09d9dbbb5c2c29253@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270628T113000Z
+SUMMARY:Unterstützung bei der Handybedienung
+LOCATION:Franz-Dörrzapf-Straße 10\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6ada95a07f6f99dbedc79a9
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:5dc8368b1c0626a8f41d5134e7dba60b61f3ca1c@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270703T080000Z
+SUMMARY:Einsteiger Fliegenfischen Kurs
+LOCATION:Kreuzung B 470\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6ae53044d7829d37cc40365
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:7702872bb9fbc554216106f3d27d58a10b7a2eda@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270703T080000Z
+SUMMARY:Eintauchen in die Unterwelt
+LOCATION:Felsenkellerstrasse 20\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7bf2bc8a5946a358184
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:0516ab0e51ba354829666f4112378c8c3ec8f9c6@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270704T080000Z
+SUMMARY:Einsteiger Fliegenfischen Kurs
+LOCATION:Kreuzung B 470\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6ae53045d7829d37cc40369
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:293693a8c1f5a3cfd1dc3d5943a11fca472ea9e9@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270712T113000Z
+SUMMARY:Unterstützung bei der Handybedienung
+LOCATION:Franz-Dörrzapf-Straße 10\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6ada95a17f6f99dbedc79aa
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:67153376932033b59cd28a429673c0f60b14421b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270717T080000Z
+SUMMARY:Eintauchen in die Unterwelt
+LOCATION:Felsenkellerstrasse 20\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7bf3bc8a5946a358189
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:af0953b2807a75dfaf239b6996a3bf4bda2519ce@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270720T153000Z
+SUMMARY:Flechtkurs im Töpfermuseum
+LOCATION:Kirchplatz 12\, Thurnau
+URL:https://www.fraenkische-schweiz.com/detail/id=6b114f013106b42c3771451
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:83100e6cc985127691607f376da752bef8211447@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270723T090000Z
+SUMMARY:1+1=3
+LOCATION:Burg Feuerstein\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6b0a3dca3106b42c37cccd3
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:875088cb48b5f0cc6012ee79d1ad0ffda6c274ba@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270724T080000Z
+SUMMARY:Eintauchen in die Unterwelt
+LOCATION:Felsenkellerstrasse 20\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7bf4bc8a5946a35818d
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:7184988be327b5495dd90a80c2d98d7d4bd1e77e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270724T080000Z
+SUMMARY:Trüffelkurs für Hunde und Hundebesitzer
+LOCATION:Egloffstein\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b13ef6c3106b42c37bf580
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:5b364c4cbf4f16e91d5bc0122ea81520872d4229@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270726T113000Z
+SUMMARY:Unterstützung bei der Handybedienung
+LOCATION:Franz-Dörrzapf-Straße 10\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6ada95a17f6f99dbedc79ac
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:c420e59970dc48480434c72ea79e65b83668ee2e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270804T080000Z
+SUMMARY:Eintauchen in die Unterwelt
+LOCATION:Felsenkellerstrasse 20\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7bf5bc8a5946a358192
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:b77ea2d86eff26df1c8077bd0f2c45fa786ade3a@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270814T080000Z
+SUMMARY:Eintauchen in die Unterwelt
+LOCATION:Felsenkellerstrasse 20\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7bf6bc8a5946a358195
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:ea55fa0b8f1c2bf2c3144716f8998ff97a90e752@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270818T080000Z
+SUMMARY:Eintauchen in die Unterwelt
+LOCATION:Felsenkellerstrasse 20\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7bf7bc8a5946a358198
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:a4498c6c4b2a5360bf7cabbd5bbeb826dd7ef5eb@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270828T080000Z
+SUMMARY:Eintauchen in die Unterwelt
+LOCATION:Felsenkellerstrasse 20\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7bf8bc8a5946a35819e
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:d094bdf1b1317d537e46a3b57b52cde74b8fad8d@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270904T080000Z
+SUMMARY:Eintauchen in die Unterwelt
+LOCATION:Felsenkellerstrasse 20\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7bf8bc8a5946a35819f
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:b29fb04e7fa4f0a6188ffb12f4969a68813cef4b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270911T080000Z
+SUMMARY:Eintauchen in die Unterwelt
+LOCATION:Felsenkellerstrasse 20\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7bf9bc8a5946a3581a3
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:2fbb9b3507f294dd531d387fcbc65021367a52de@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270925T080000Z
+SUMMARY:Eintauchen in die Unterwelt
+LOCATION:Felsenkellerstrasse 20\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6a8b7bfabc8a5946a3581a6
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:f4d44ff93ba12c797184863f2afd43bc4cbacdbf@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271016T080000Z
+SUMMARY:Einsteiger Fliegenfischen Kurs
+LOCATION:Kreuzung B 470\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6ae53054d7829d37cc403af
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:ef80754f66fb237bf6a2d177a6e25802a6dfe5a5@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271017T080000Z
+SUMMARY:Einsteiger Fliegenfischen Kurs
+LOCATION:Kreuzung B 470\, Ebermannstadt
+URL:https://www.fraenkische-schweiz.com/detail/id=6ae53055d7829d37cc403b0
+ b
+END:VEVENT
+END:VCALENDAR

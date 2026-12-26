@@ -1,0 +1,534 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pegnitz-was-los//DE
+X-WR-CALNAME:Pegnitz: Sport und Bad
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:9c33c7abdf0ecc4c4100d22c8c433544c02db320@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270103T154500Z
+SUMMARY:Rauhnachtwanderung
+LOCATION:Bischof-Nausea-Platz\, Waischenfeld
+URL:https://www.fraenkische-schweiz.com/detail/id=6b08ebae3106b42c376f28c
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:62c8ab07c0dd7510826fa8a4f6a3b886ae5410c3@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270109T090000Z
+SUMMARY:1. Gräfenberg Darts Open - Open Doppel Samstag
+LOCATION:Am Sportplatz 1\, Gräfenberg
+URL:https://www.fraenkische-schweiz.com/detail/id=6b13ef253106b42c37bf2fe
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:0ee966c4616bdf98a75d95c74438d6fe813e6896@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270110T090000Z
+SUMMARY:1. Gräfenberg Darts Open - Einzel Sonntag
+LOCATION:Am Sportplatz 1\, Gräfenberg
+URL:https://www.fraenkische-schweiz.com/detail/id=6b13ef263106b42c37bf306
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:2f9910aaa1131f56dc6493395bb02275306e9d60@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270111T170000Z
+SUMMARY:Ladies Beauty Time & Damensauna
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.cabriosol-pegnitz.de/angebote/veranstaltungen/ladiesbeaut
+ ytime-damensauna-jan27/
+END:VEVENT
+BEGIN:VEVENT
+UID:1265e35dec42e980d491be8d5e7a60fc0ff225f9@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270112T163000Z
+SUMMARY:Yoga - Somatic Yoga
+LOCATION:Bürgerzentrum\, VHS-Vortragssaal\, Pegnitz
+URL:https://www.vhs-pegnitz.de/programm/gesundheit/kurs/Yoga-Somatic-Yoga
+ /271-PE1074
+END:VEVENT
+BEGIN:VEVENT
+UID:c2a22c95a199f1b1f0cf9a6bcaf0c162e6bcd5b4@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270113T060000Z
+SUMMARY:Schwimmen für Frühaufsteher
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.cabriosol-pegnitz.de/angebote/veranstaltungen/schwimmenfu
+ erfruehaufsteher-2027-01-13/
+END:VEVENT
+BEGIN:VEVENT
+UID:f14fa9b1b545d475391445ba68d41af8b7d130f2@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270114T151500Z
+SUMMARY:Aqua-Aktiv-Tag
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.cabriosol-pegnitz.de/angebote/veranstaltungen/jan27-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:5a983dba8a8841b5b849475209e9676e72275a50@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270115T080000Z
+SUMMARY:Yoga I Riegelstein
+LOCATION:Kindergarten Riegelstein\, Betzenstein
+URL:https://www.betzenstein.de/veranstaltungen/yoga-i-riegelstein/
+END:VEVENT
+BEGIN:VEVENT
+UID:284c01d7ed02a0ce2c953cdab9e4ec20de7a9cf5@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270115T101500Z
+SUMMARY:Yoga -Yoga für den Rücken\, Körper und Geist
+LOCATION:Bürgerzentrum\, vhs-Studio\, Pegnitz
+URL:https://www.vhs-pegnitz.de/programm/gesundheit/kurs/Yoga--Yoga-fuer-d
+ en-Ruecken-Koerper-und-Geist/271-PE1154
+END:VEVENT
+BEGIN:VEVENT
+UID:ab79c691117961d9100f5cd0d6eff719c5d47e4b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270118T180000Z
+SUMMARY:Erlebnistanz\, die etwas andere Art zu tanzen!
+LOCATION:Aula der Robert-Kragler-Grundschule Creußen\, Creußen
+URL:https://www.stadt-creussen.de/creussen-erleben/was-ist-los-in-creusse
+ n/veranstaltungen/veranstaltung/erlebnistanzdie-etwas-andere-art-zu-tanze
+ n-3
+END:VEVENT
+BEGIN:VEVENT
+UID:4dc02780bdf1da55055059a18257ba12028d5ae4@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270119T120000Z
+SUMMARY:Textilsauna
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.cabriosol-pegnitz.de/angebote/veranstaltungen/jan27/
+END:VEVENT
+BEGIN:VEVENT
+UID:9740ba6d80455267196c4bd04b00a71c125353e4@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270120T060000Z
+SUMMARY:Schwimmen für Frühaufsteher
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.cabriosol-pegnitz.de/angebote/veranstaltungen/schwimmenfu
+ erfruehaufsteher-2027-01-20/
+END:VEVENT
+BEGIN:VEVENT
+UID:a9974253f5076d872c919b05bb68ed648eaf301c@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270121T163000Z
+SUMMARY:Wassergymnastik
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.cabriosol-pegnitz.de/angebote/veranstaltungen/wassergymna
+ stik-2-2027-01-21/
+END:VEVENT
+BEGIN:VEVENT
+UID:b06bc8b694c97b2dc65dba033c9a390d1b6cdd8c@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270121T170000Z
+SUMMARY:Pilates
+LOCATION:Vilseck\, Schönlind\, Gemeinschaftshaus\, Seestr. 1\, Vilseck
+URL:https://www.vhs-as.de/kurse/gesundheit/kurs/Pilates/W30216V
+END:VEVENT
+BEGIN:VEVENT
+UID:85fe1e929577417ed1ed3568448176f95d0029d5@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270130T090000Z
+SUMMARY:Lange Saunanacht
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.pegnitz.de/aktuelles/veranstaltungskalender/2027/langesau
+ nanacht.html
+END:VEVENT
+BEGIN:VEVENT
+UID:804b04bbabdb8d321b8a22908e33e9e63768ba2b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270204T151500Z
+SUMMARY:Aqua-Aktiv-Tag
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.fraenkische-schweiz.com/detail/id=6b1bd85b758d1906391878e
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:364f1b37c3b6d72f6b8222d87ee2ac1c8c22956e@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270216T120000Z
+SUMMARY:Textilsauna
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.cabriosol-pegnitz.de/angebote/veranstaltungen/textilsauna
+ -3/
+END:VEVENT
+BEGIN:VEVENT
+UID:dd0d1f5f1963ec6b6435780402e21fc5860ba5f9@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270217T060000Z
+SUMMARY:Schwimmen für Frühaufsteher
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.cabriosol-pegnitz.de/angebote/veranstaltungen/schwimmenfu
+ erfruehaufsteher-2027-02-17/
+END:VEVENT
+BEGIN:VEVENT
+UID:0c0eabe392a05243bdd4c4a9e6100335b437bf3b@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270218T163000Z
+SUMMARY:Wassergymnastik
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.cabriosol-pegnitz.de/angebote/veranstaltungen/wassergymna
+ stik-2-2027-02-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:91a371e9091ace7c6556b43ea2cff975d3c767da@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270224T060000Z
+SUMMARY:Schwimmen für Frühaufsteher
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.cabriosol-pegnitz.de/angebote/veranstaltungen/schwimmenfu
+ erfruehaufsteher-2027-02-24/
+END:VEVENT
+BEGIN:VEVENT
+UID:8a55451a0bf25515e55e31d7a6af41b3e1ccbc3a@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270225T163000Z
+SUMMARY:Wassergymnastik
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.cabriosol-pegnitz.de/angebote/veranstaltungen/wassergymna
+ stik-2-2027-02-25/
+END:VEVENT
+BEGIN:VEVENT
+UID:cb80976a2fe2b49c36c27c5c4eae3647b235bad3@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270227T090000Z
+SUMMARY:Lange Saunanacht
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.cabriosol-pegnitz.de/angebote/veranstaltungen/feb27-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:959bfb640148a53ebf54dba164e66bfda33e1149@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270301T170000Z
+SUMMARY:Ladies Beauty Time & Damensauna
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.cabriosol-pegnitz.de/angebote/veranstaltungen/ladiesbeaut
+ ytime-damensauna-maerz27/
+END:VEVENT
+BEGIN:VEVENT
+UID:7255f7435e574c1820237e0da855496b94940953@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270303T060000Z
+SUMMARY:Schwimmen für Frühaufsteher
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.cabriosol-pegnitz.de/angebote/veranstaltungen/schwimmenfu
+ erfruehaufsteher-2027-03-03/
+END:VEVENT
+BEGIN:VEVENT
+UID:e7b6cec708002b0cb481640bec6e98e82f602c1d@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270304T151500Z
+SUMMARY:Aqua-Aktiv-Tag
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.cabriosol-pegnitz.de/angebote/veranstaltungen/maerz27-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:64333faff7717e5be95c2af469f133677d8be7e3@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270309T120000Z
+SUMMARY:Textilsauna
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.cabriosol-pegnitz.de/angebote/veranstaltungen/maerz27/
+END:VEVENT
+BEGIN:VEVENT
+UID:e6953df4ba4106734f859114f933a4379a73e466@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270310T060000Z
+SUMMARY:Schwimmen für Frühaufsteher
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.cabriosol-pegnitz.de/angebote/veranstaltungen/schwimmenfu
+ erfruehaufsteher-2027-03-10/
+END:VEVENT
+BEGIN:VEVENT
+UID:90eff292177d5697feca9540ed62b0f3727b6139@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270311T163000Z
+SUMMARY:Wassergymnastik
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.cabriosol-pegnitz.de/angebote/veranstaltungen/wassergymna
+ stik-2-2027-03-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:aa0e92c98370f0af24aa12fb463aa6177bc3af3f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270317T060000Z
+SUMMARY:Schwimmen für Frühaufsteher
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.cabriosol-pegnitz.de/angebote/veranstaltungen/schwimmenfu
+ erfruehaufsteher-2027-03-17/
+END:VEVENT
+BEGIN:VEVENT
+UID:70b3b07cfb11adc39cb70331e190a53977bfe1fe@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270318T163000Z
+SUMMARY:Wassergymnastik
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.cabriosol-pegnitz.de/angebote/veranstaltungen/wassergymna
+ stik-2-2027-03-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:9565ed274b0a77cde0b82dc727dd302359b8a902@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270320T090000Z
+SUMMARY:Lange Saunanacht
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.cabriosol-pegnitz.de/angebote/veranstaltungen/maerz27-4/
+END:VEVENT
+BEGIN:VEVENT
+UID:641801994049e2ab78bc609c6761b1d183c8714f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270328T130000Z
+SUMMARY:Osterschießen
+LOCATION:Schlossberg\, Waischenfeld
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129f343106b42c3798db4
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:c5cda4c1d3edb705b299bec86ccd1c2edb63aaab@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270405T160000Z
+SUMMARY:Ladies Beauty Time & Damensauna
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.cabriosol-pegnitz.de/angebote/veranstaltungen/ladiesbeaut
+ ytime-damensauna-apr27/
+END:VEVENT
+BEGIN:VEVENT
+UID:70e2acc24887bd8cf235b540a5254d8609172169@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270407T050000Z
+SUMMARY:Schwimmen für Frühaufsteher
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.cabriosol-pegnitz.de/angebote/veranstaltungen/schwimmenfu
+ erfruehaufsteher-2027-04-07/
+END:VEVENT
+BEGIN:VEVENT
+UID:16ad4718be9de6fc4e6802b3af8e6a8896ea21e5@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270408T141500Z
+SUMMARY:Aqua-Aktiv-Tag
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.cabriosol-pegnitz.de/angebote/veranstaltungen/apr27-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:5949930800173865ccf2d3f1f2a01b309558b1f7@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270413T110000Z
+SUMMARY:Textilsauna
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.cabriosol-pegnitz.de/angebote/veranstaltungen/apr27/
+END:VEVENT
+BEGIN:VEVENT
+UID:134dc015db650ef3c52d93acb7ebb8d4fcd1e621@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270414T050000Z
+SUMMARY:Schwimmen für Frühaufsteher
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.cabriosol-pegnitz.de/angebote/veranstaltungen/schwimmenfu
+ erfruehaufsteher-2027-04-14/
+END:VEVENT
+BEGIN:VEVENT
+UID:4216723e4c693df2bcc0d9411435d21570f6aad5@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270415T153000Z
+SUMMARY:Wassergymnastik
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.cabriosol-pegnitz.de/angebote/veranstaltungen/wassergymna
+ stik-2-2027-04-15/
+END:VEVENT
+BEGIN:VEVENT
+UID:5d9b54d759ee0f7b3f31c2be9e38be96a5c38299@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270417T070000Z
+SUMMARY:Relegationsturnier - TTC Creußen e.V.
+LOCATION:Dreifachturnhalle Creußen\, Creußen
+URL:https://www.stadt-creussen.de/creussen-erleben/was-ist-los-in-creusse
+ n/veranstaltungen/veranstaltung/relegationsturniert-ttc-creussen-ev
+END:VEVENT
+BEGIN:VEVENT
+UID:cf41f735f0791ff286037a3d8156c66d568cc5f8@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270419T080000Z
+SUMMARY:Geführte E-Bike Tour
+LOCATION:Talstr. 10\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b08ebb23106b42c376f2b1
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:38eba4848fbee540defea172ad9ba7a2ce084f5f@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270421T050000Z
+SUMMARY:Schwimmen für Frühaufsteher
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.cabriosol-pegnitz.de/angebote/veranstaltungen/schwimmenfu
+ erfruehaufsteher-2027-04-21/
+END:VEVENT
+BEGIN:VEVENT
+UID:7e432e2e0989f0f67b676a7883a07a63059b444c@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270422T153000Z
+SUMMARY:Wassergymnastik
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.cabriosol-pegnitz.de/angebote/veranstaltungen/wassergymna
+ stik-2-2027-04-22/
+END:VEVENT
+BEGIN:VEVENT
+UID:e032353f2a0f79bc0e62ce3869e7caa19ba2f5a6@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270424T080000Z
+SUMMARY:Lange Saunanacht
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.cabriosol-pegnitz.de/angebote/veranstaltungen/apr27-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:4f8ee3050a0ead869282d3f706acc22d98382443@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270428T050000Z
+SUMMARY:Schwimmen für Frühaufsteher
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.cabriosol-pegnitz.de/angebote/veranstaltungen/schwimmenfu
+ erfruehaufsteher-2027-04-28/
+END:VEVENT
+BEGIN:VEVENT
+UID:2fb5ef5cd9eb8ddde38273874aa45ffcc879d7bf@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270429T153000Z
+SUMMARY:Wassergymnastik
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.cabriosol-pegnitz.de/angebote/veranstaltungen/wassergymna
+ stik-2-2027-04-29/
+END:VEVENT
+BEGIN:VEVENT
+UID:7f3bfdaf95b60dc89ceabd53bdce868125e64b78@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270503T160000Z
+SUMMARY:Ladies Beauty Time & Damensauna
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.cabriosol-pegnitz.de/angebote/veranstaltungen/ladiesbeaut
+ ytime-damensauna-mai27/
+END:VEVENT
+BEGIN:VEVENT
+UID:f18c6c188665dbb0864ef4f59944b4fcbf6325b7@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270505T050000Z
+SUMMARY:Schwimmen für Frühaufsteher
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.cabriosol-pegnitz.de/angebote/veranstaltungen/schwimmenfu
+ erfruehaufsteher-2027-05-05/
+END:VEVENT
+BEGIN:VEVENT
+UID:e184553ca3da4b796aa371109f92ceae84154cb9@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270510T080000Z
+SUMMARY:Geführte E-Bike Tour
+LOCATION:Talstr. 10\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b08ebbf3106b42c376f320
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:d77f5a0ef37f558a3f1e876a54f94ce2851aa4f2@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270511T110000Z
+SUMMARY:Textilsauna
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.cabriosol-pegnitz.de/angebote/veranstaltungen/mai27/
+END:VEVENT
+BEGIN:VEVENT
+UID:c108f1cf19b5d2a6bc81a6657128822335083d09@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270512T050000Z
+SUMMARY:Schwimmen für Frühaufsteher
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.cabriosol-pegnitz.de/angebote/veranstaltungen/schwimmenfu
+ erfruehaufsteher-2027-05-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:21d39ae61540de6232780e5754beaad31cf755d7@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270513T141500Z
+SUMMARY:Aqua-Aktiv-Tag
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.cabriosol-pegnitz.de/angebote/veranstaltungen/mai27-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:045ebe202df98eace0156126e00a5140aabd1249@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270514T110000Z
+SUMMARY:Lange Saunanacht
+LOCATION:CabrioSol\, Pegnitz
+URL:https://www.cabriosol-pegnitz.de/angebote/veranstaltungen/mai27-4/
+END:VEVENT
+BEGIN:VEVENT
+UID:54e5efd65e5cedc83834f3bf96cf9a410eaa4d8d@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270607T080000Z
+SUMMARY:Geführte E-Bike Tour
+LOCATION:Talstr. 10\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b08ebcd3106b42c376f386
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:7565311c22ff46db902a17cb4fdc1bea84aba170@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270712T080000Z
+SUMMARY:Geführte E-Bike Tour
+LOCATION:Talstr. 10\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b08ebd53106b42c376f3f6
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:72580b6dc52c9b5cb80019d7d8f0d66b78090f0d@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270716
+SUMMARY:Sportwochenende in Gößweinstein
+LOCATION:Viktor-von-Scheffel-Str.\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b05ba163106b42c37a30a3
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:997b514346c2f5789e4f4995fcdd25f3b2a62e25@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART;VALUE=DATE:20270717
+SUMMARY:Sportwochenende in Gößweinstein
+LOCATION:Viktor-von-Scheffel-Str.\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b05ba173106b42c37a30ab
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:57b045afbc28192f5f487df41ae956c1d979b586@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270816T080000Z
+SUMMARY:Geführte E-Bike Tour
+LOCATION:Talstr. 10\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b08ebe23106b42c376f4e5
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:0ff58c65b066b5f337dcd73f731e1b75d72211d5@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20270913T080000Z
+SUMMARY:Geführte E-Bike Tour
+LOCATION:Talstr. 10\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b08ebee3106b42c376f54c
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:f9ede8cfa3aaa5d5077fec694f377bd88136d014@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20271009T160000Z
+SUMMARY:Country- und Line-Dance-Abend mit Live-Musik
+LOCATION:Viktor-von-Scheffel-Str. 45\, Gößweinstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b08ebf53106b42c376f587
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:034f55c8f22ab6d859448420f299dab053573c86@pegnitz-was-los
+DTSTAMP:20261226T034656Z
+DTSTART:20280520T081700Z
+SUMMARY:Fest der Begegnung
+LOCATION:Mehrzweckhalle Creußen\, Creußen
+URL:https://www.stadt-creussen.de/creussen-erleben/was-ist-los-in-creusse
+ n/veranstaltungen/veranstaltung/fest-der-begegnung
+END:VEVENT
+END:VCALENDAR
