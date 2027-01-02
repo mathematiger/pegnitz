@@ -1,0 +1,1012 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pegnitz-was-los//DE
+X-WR-CALNAME:Pegnitz: Bühne und Kino
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:5f5021ffdb6348eacc9aecbb44bf498a9b74f8ea@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20261225T190000Z
+SUMMARY:A Musical Christmas
+LOCATION:Friedrichsforum\, Bayreuth
+URL:https://www.eventfinder.de/veranstaltung/3125531/a-musical-christmas-
+ in-bayreuth-am-2026-12-25-um-20-00-uhr/
+END:VEVENT
+BEGIN:VEVENT
+UID:8c975bffe975c3d1ca18717272b596b8770e4d3a@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20261225T190000Z
+SUMMARY:Wie verhext (FSK 6)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:faa0b2b5db5322c658f295fdd1f7f4cc165bda58@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20261226T190000Z
+SUMMARY:Wie verhext (FSK 6)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:9908ed6e47e60961bb804c71af772f9b29f262c7@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20261227T140000Z
+SUMMARY:Wie verhext (FSK 6)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:15117447ae089602eb50108e4e0a9125268a950e@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20261228T163000Z
+SUMMARY:Wie verhext (FSK 6)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:e53af06e46d568355b0c93fea25841ca0f7f76e6@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20261228T180000Z
+SUMMARY:Gruseldinner auf Burg Rabenstein: Dr. Jekyll Mr. Hyde
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=69208cc8181c38c241259bd
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:bb6d16710eca3ad3a5cd6bb4ba6fb13ba36ed280@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20261229T163000Z
+SUMMARY:Wie verhext (FSK 6)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:3e51ccaf60fa5cce7680ff5106707d4dc47e9e06@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20261230T163000Z
+SUMMARY:Wie verhext (FSK 6)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:26210df78e0875eb55ca361e9d3f61ffd9e4f801@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270101T190000Z
+SUMMARY:Kochschule Schwarz (FSK 12)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:674779e97d530750181c5676821a4cd807f0e61b@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270102T140000Z
+SUMMARY:Asterix und das Königreich Nubien (FSK 0)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:e60078f545c11592ea1ff0439a0e53cd0a2cd6f2@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270102T180000Z
+SUMMARY:Gruseldinner auf Burg Rabenstein: Dracula
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=69208cc8181c38c241259be
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:ac43462bd820dbce17667d90c5a2fb8032a4040f@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270102T190000Z
+SUMMARY:Kochschule Schwarz (FSK 12)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:eed0e84da99c0cea3ebb3e42dee79bfb1027ef72@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270103T140000Z
+SUMMARY:Asterix und das Königreich Nubien (FSK 0)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:f44055ff6a9d7e0d4d5e42b174fe6a79c1ab334c@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270103T190000Z
+SUMMARY:Der Festländer (FSK 12)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:7a74b9e29229a420a1db33e961f2f7fa320e6ff6@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270104T190000Z
+SUMMARY:Der Festländer (FSK 12)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:5a14d241237bbc52e82c061ba47961a3d48b946f@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270105T180000Z
+SUMMARY:Dinner meets Magic auf Burg Rabenstein: Phänomene
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af3b0e7296cbb9a39bdb01
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:68d6aea5a42debed41f25556433a7b051009894c@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270105T190000Z
+SUMMARY:Der Festländer (FSK 12)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:9c5c8032c38e356420a0fb873d248dda32f49614@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270106T170000Z
+SUMMARY:Es fährt kein Zug nach Irgendwo
+LOCATION:Badstr. 166\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129db93106b42c3797a4e
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:a790cd21672ecab20bd2a398ac084f731f364ffa@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270107T190000Z
+SUMMARY:Dune: Part Three (FSK 12)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:91433dfbac2a9369eeb0cb6c6146432580abe946@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270108T180000Z
+SUMMARY:Murder Mystery Dinner auf Burg Rabenstein: Murder for Fun
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af5026f6c17c7394bf6ab7
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:01605ebec5e9a692657f580d32804f6471d73f29@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270108T190000Z
+SUMMARY:Dune: Part Three (FSK 12)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:997aafe8a2373309cebd7d12100ea55c71b0017b@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270109T180000Z
+SUMMARY:Es fährt kein Zug nach Irgendwo
+LOCATION:Badstr. 166\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129dc63106b42c3797b5d
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:7ee0e82dd0b40d3ac93c3db03dc5645b20208644@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270109T190000Z
+SUMMARY:Dune: Part Three (FSK 12)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:9964506833c83c2c4aee9ba5cbadbf139973b0d6@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270110T150000Z
+SUMMARY:Es fährt kein Zug nach Irgendwo
+LOCATION:Badstr. 166\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129dcb3106b42c3797bb2
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:90767d7f2f31d8e2bc5aa4fb6278871e32641442@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270110T190000Z
+SUMMARY:Dune: Part Three (FSK 12)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:75d7a5fe94e4f02c05f5df657692e1f4e7d924a9@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270111T190000Z
+SUMMARY:Dune: Part Three (FSK 12)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:d66e6edd9ec44a25664aa14eb87f7bb03ee805d5@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270112T190000Z
+SUMMARY:Dune: Part Three (FSK 12)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:bf10403d5165c76150b9108134107983a751663c@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270113T190000Z
+SUMMARY:Dune: Part Three (FSK 12)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:1ea8ea39f2974d36b20031070d0dfa9784cbc4d6@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270114T190000Z
+SUMMARY:Jumanji: Open World (FSK 12)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:b4485e03c0c398992dc3028ce258c2131ac50a7f@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270115T180000Z
+SUMMARY:Es fährt kein Zug nach Irgendwo
+LOCATION:Badstr. 166\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129de23106b42c3797d1c
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:e3deec365249877d3a97b45d646494d6705c14f0@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270115T190000Z
+SUMMARY:Jumanji: Open World (FSK 12)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:deb7893d8dda635d32e9e3d8ba15a5bed6a38cc1@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270115T190000Z
+SUMMARY:Mamaladnamala: Die Impro-Show
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.das-zentrum.de/veranstaltung/mamaladnamala-die-impro-show
+ -5/
+END:VEVENT
+BEGIN:VEVENT
+UID:d1b4cee65a7de7e1b1f5d973e2579158d4b12bc0@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270116T133000Z
+SUMMARY:Disney Junior Mitmach-Kino (FSK 0)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:be603b498837fd0c22de451cf6c66aae5c3e6fda@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270116T180000Z
+SUMMARY:Es fährt kein Zug nach Irgendwo
+LOCATION:Badstr. 166\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129def3106b42c3797d75
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:cf091ce5d297e651845f19a21379b018e73e7b53@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270116T190000Z
+SUMMARY:Jumanji: Open World (FSK 12)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:e34d6efc3e980770c8eef6730ab74d017ff8b805@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270117T133000Z
+SUMMARY:Disney Junior Mitmach-Kino (FSK 0)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:78ef1a174f2bef6a8387554fad33ab0f65972952@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270117T150000Z
+SUMMARY:Es fährt kein Zug nach Irgendwo
+LOCATION:Badstr. 166\, Egloffstein
+URL:https://www.fraenkische-schweiz.com/detail/id=6b129dfb3106b42c3797e0a
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:e7b83b546e4a70609e222daa076773f0574a7d7e@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270117T190000Z
+SUMMARY:Jumanji: Open World (FSK 12)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:f4ea294abf4110ad8db2f47bfaecc6ebad5e58fd@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270118T190000Z
+SUMMARY:Jumanji: Open World (FSK 12)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:bf3471d36eed2ee99076ee190a5ea520b09d020b@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270119T190000Z
+SUMMARY:Jumanji: Open World (FSK 12)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:fe9f9b5bf391ebfd88c1f9e1e7215c39a272a6b8@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270120T190000Z
+SUMMARY:Jumanji: Open World (FSK 12)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:7f6c1242f910922912367f0c2d5375be07c5446c@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270121T190000Z
+SUMMARY:Avengers: Doomsday (FSK 12)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:c4422bed4f5dbc6ac28e245d7df8e4063dd945c5@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270122T180000Z
+SUMMARY:Dinner meets Magic auf Burg Rabenstein: Phänomene
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af3b0ec296cbb9a39bdb14
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:fa84c9f5af4b3bf8752073c92524939a0ee56e3a@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270122T190000Z
+SUMMARY:Avengers: Doomsday (FSK 12)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:28d8dd7535bc3516d65b32a9ee11f35486b1a92d@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270122T190000Z
+SUMMARY:Comedyflash Bayreuth
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6af3a5469c676a404ea68a7
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:0a8c0448768786837c925f0abffed7f62ae12a16@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270123T140000Z
+SUMMARY:Angry Birds 3 - Der Film (FSK 6)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:6eaf45c8984b9f5eed392cc104285a9122d229d6@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270123T190000Z
+SUMMARY:Avengers: Doomsday (FSK 12)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:00a7354a7724ce86ec5323fab7ba84b8b0ab99c5@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270124T140000Z
+SUMMARY:Angry Birds 3 - Der Film (FSK 6)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:8f4fa9a3e99be32f77c7c4f40f87708482a6c0d0@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270124T190000Z
+SUMMARY:Avengers: Doomsday (FSK 12)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:46065670f72edf73e9b8355a5347717696c68b27@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270125T190000Z
+SUMMARY:Avengers: Doomsday (FSK 12)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:2ffbf7a5f809fa45f55fdfc2603eea1030fc6177@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270126T190000Z
+SUMMARY:Avengers: Doomsday (FSK 12)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:2bd2e39cfcf0d0ead9e7f45305a5472d2f52d3b3@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270127T190000Z
+SUMMARY:Avengers: Doomsday (FSK 12)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:003e6faaf876a24dc4f779783550b6ff71f66040@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270127T190000Z
+SUMMARY:Arnd Zeigler: Immer Glück ist Können!
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.das-zentrum.de/veranstaltung/arnd-zeigler-immer-glueck-is
+ t-koennen/
+END:VEVENT
+BEGIN:VEVENT
+UID:a425a95bd378edc8fe4e7b6aa9264d82116695bb@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270129T180000Z
+SUMMARY:Murder Mystery Dinner Burg Rabenstein: Kripo TV
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af502786c17c7394bf6adb
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:d88ab0950da04b759bf3f71fa02cff12a8c65623@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270129T183000Z
+SUMMARY:Monika Gruber: Es huift ja nix
+LOCATION:Oberfrankenhalle\, Bayreuth
+URL:https://www.eventfinder.de/pegnitz/comedy-kabarett/
+END:VEVENT
+BEGIN:VEVENT
+UID:f2a79b28e22b2abde41b72b2808a0502197a66ba@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270130T140000Z
+SUMMARY:Das NEINhorn (FSK 0)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:c20dfe316d4445a912f5e45ad3bdb7c3ef6463c9@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270130T180000Z
+SUMMARY:Gruseldinner auf Burg Rabenstein: Jack the Ripper
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=69208cc8181c38c241259be
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:7bb7e4040e9756108898207d7f9bc739d4e1eeb2@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270131T140000Z
+SUMMARY:Das NEINhorn (FSK 0)
+LOCATION:Regina-Filmtheater\, Pegnitz
+URL:https://www.regina-filmtheater.com/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+UID:78ed8cac38f6381765e10ce89a9bf67030678b0b@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270203T190000Z
+SUMMARY:Maxi Gstettenbauer: Komplett absurd
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.das-zentrum.de/veranstaltung/maxi-gstettenbauer-komplett-
+ absurd/
+END:VEVENT
+BEGIN:VEVENT
+UID:47e8a77fa977c6a27779ba24cb97948557f842c6@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270205T190000Z
+SUMMARY:Science Busters: Weltuntergang für Fortgeschrittene
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.motion-kommunikation.de/event/science-busters-weltunterga
+ ng-fuer-fortgeschrittene/
+END:VEVENT
+BEGIN:VEVENT
+UID:1fe37f88ee2316b9d9ae3820fa61c8c8f8b6ceb6@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270212T180000Z
+SUMMARY:Gruseldinner auf Burg Rabenstein: Die Mumie
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=69208cc8181c38c241259be
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:9c12c30158e423dad1630fb814344658297f36de@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270218T190000Z
+SUMMARY:GTD Comedy Slam
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.das-zentrum.de/veranstaltung/gtd-comedy-slam-der-groesste
+ -comedy-slam-deutschlands-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:bbdc40866c10ac4c74d52788fe7d34e0777408fa@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270219T180000Z
+SUMMARY:Murder Mystery Dinner auf Burg Rabenstein: Da Vinci Tod
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af5027c6c17c7394bf6aee
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:14a2f5c69ddb4d557d0d834dc963cae1471d1254@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270219T190000Z
+SUMMARY:Comedyflash Bayreuth
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6af3a5469c676a404ea68b0
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:58d929a333fb386966e4e5c1d0fa6a526bf46839@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270219T190000Z
+SUMMARY:Mamaladnamala: Die Impro-Show
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.das-zentrum.de/veranstaltung/mamaladnamala-die-impro-show
+ -6/
+END:VEVENT
+BEGIN:VEVENT
+UID:bffce370b6afa633e1777e4851e061d3e57cf105@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270220T140000Z
+SUMMARY:Peter und der Wolf - Märchen-Puppenspiel mit Musik
+LOCATION:Ecke Hubertusstraße/Lärchenstraße\, Gräfenberg
+URL:https://www.fraenkische-schweiz.com/detail/id=6b114e813106b42c3771028
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:ac2c12e32376027dd2a88f67ab14dcb02418244c@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270220T190000Z
+SUMMARY:Michl Müller: Limbo of Life
+LOCATION:Christian-Sammet-Halle\, Pegnitz
+URL:https://www.regioactive.de/comedy/michl-mueller-limbo-of-life-pegnitz
+ -christian-sammet-halle-2027-02-20-tickets-JNDBZMhqHF
+END:VEVENT
+BEGIN:VEVENT
+UID:675f3c03252d9c7b17aa42209af84c0bbec963c6@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270225T183000Z
+SUMMARY:Er war 16 und ich 31: Was heißt eigentlich „Hossa!“?
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.das-zentrum.de/veranstaltung/er-war-16-und-ich-31-schlage
+ rsaenger-fussballnationalmannschaft/
+END:VEVENT
+BEGIN:VEVENT
+UID:4ce20b24fb767df9ea59114f6b8ab9b719ce4864@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270226T180000Z
+SUMMARY:Dinner meets Magic auf Burg Rabenstein: Phänomene
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af3b0f5296cbb9a39bdb38
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:5f449a9d1734778fad92cf2497da1c3f41dc8fe1@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270227T180000Z
+SUMMARY:Gruseldinner auf Burg Rabenstein: Dracula
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=69208cc8181c38c241259be
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:dd8eef23bc42eabecb1a4b717d493991370c4649@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270227T190000Z
+SUMMARY:Ralph Ruthe: Shit Happens!
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.motion-kommunikation.de/event/ralph-ruthe-shit-happens-di
+ e-neue-show/
+END:VEVENT
+BEGIN:VEVENT
+UID:31409e13a0eb264ce54cfd200983b39684bf448c@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270302T190000Z
+SUMMARY:Biyon Kattilathu: Eine Reise zum Glück
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.das-zentrum.de/veranstaltung/biyon-kattilathu-eine-reise-
+ zum-glueck/
+END:VEVENT
+BEGIN:VEVENT
+UID:7938dfc44c863b8903fd0ad472c003e4f8f37ff8@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270305T180000Z
+SUMMARY:Gruseldinner auf Burg Rabenstein: Dracula
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=69208cc8181c38c241259be
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:65e9864628c101a3daaf984f4f2d7757984ca167@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270305T190000Z
+SUMMARY:Duo Stiehler / Lucacio
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.das-zentrum.de/veranstaltung/duo-stiehler-lucacio-bayreut
+ h/
+END:VEVENT
+BEGIN:VEVENT
+UID:6a642363b6153993f7d7360671425181d07930a5@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270306T180000Z
+SUMMARY:Dinner meets Magic auf Burg Rabenstein: Phänomene
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af3b0f8296cbb9a39bdb44
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:1a2dc081ec06aabc96d461dac552a9aa88c84727@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270306T190000Z
+SUMMARY:Martin Frank: Grüße aus Allegro Süd
+LOCATION:Helmut-Ott-Halle\, Auerbach
+URL:https://okticket.de/tickets-martin-frank-gruesse-aus-allegro-sued-aue
+ rbach-i-d-opf-helmut-ott-halle-e60939
+END:VEVENT
+BEGIN:VEVENT
+UID:fcff6102ceacf96ca8392afc1eff3e71f52fe72c@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270319T180000Z
+SUMMARY:Gruseldinner auf Burg Rabenstein: Die Mumie
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=69208cc8181c38c241259be
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:a80c6a178c8b29d5922057c3ec47ec4975f30ac1@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270319T190000Z
+SUMMARY:Comedyflash Bayreuth
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6af3a5489c676a404ea68c8
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:f3059338e0a2b2dc56c8906747b2a5fec1dac437@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART;VALUE=DATE:20270319
+SUMMARY:Mamaladnamala: Die Impro-Show
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.das-zentrum.de/veranstaltung/mamaladnamala-die-impro-show
+ -4/
+END:VEVENT
+BEGIN:VEVENT
+UID:b906cfbdb4f53a59a8084d10ed5cf505a8e4c98c@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270402T170000Z
+SUMMARY:Gruseldinner auf Burg Rabenstein: Jack the Ripper
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=69208cc8181c38c241259be
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:55078c4e417d8fbc18d575b5ed71a7c01a3ab552@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270403T170000Z
+SUMMARY:Murder Mystery Dinner Burg Rabenstein: Kripo TV
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af5028a6c17c7394bf6b2a
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:e56653393df9845d26eab48cc53d5ce26d0168df@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART;VALUE=DATE:20270409
+SUMMARY:Caveman: Du sammeln\, ich jagen!
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.das-zentrum.de/veranstaltung/caveman-du-sammeln-ich-jagen
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:bdbe3429a28415838afb1dd1337bd684a6f8b0d7@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART;VALUE=DATE:20270410
+SUMMARY:Cavewoman
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.das-zentrum.de/veranstaltung/cavewoman-du-sammeln-ich-jag
+ en/
+END:VEVENT
+BEGIN:VEVENT
+UID:af51ecc1637f94ecf0142309b950a7a966766c5b@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART;VALUE=DATE:20270416
+SUMMARY:Stephan Zinner: Großstadtblues
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.das-zentrum.de/veranstaltung/stephan-zinner-grossstadtblu
+ es/
+END:VEVENT
+BEGIN:VEVENT
+UID:9898eb2bfde32739c3faafc23b6b41afa83a1a59@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART;VALUE=DATE:20270416
+SUMMARY:Mamaladnamala: Die Impro-Show
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.das-zentrum.de/veranstaltung/mamaladnamala-die-impro-show
+ -7/
+END:VEVENT
+BEGIN:VEVENT
+UID:ba30bcb3f809cc748c2cd417519126ff85d9fe6e@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270417T170000Z
+SUMMARY:Dinner meets Magic auf Burg Rabenstein: Phänomene
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af5028c6c17c7394bf6b34
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:dc64379d4396659b967ec28e701374872fa7e56a@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART;VALUE=DATE:20270422
+SUMMARY:Constanze Lindner: Kiosk
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.das-zentrum.de/veranstaltung/constanze-lindner-kiosk/
+END:VEVENT
+BEGIN:VEVENT
+UID:cd60c3fba25c79412f68aca894a5a2ed751dce2a@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270423T170000Z
+SUMMARY:Gruseldinner auf Burg Rabenstein: Jack the Ripper
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=69208cc8181c38c241259be
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:8424cc1d655e5439c2280f21dfda4ee6d6660a84@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART;VALUE=DATE:20270425
+SUMMARY:Wolfgang Krebs: Bayern liebt Dich!
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.das-zentrum.de/veranstaltung/wolfgang-krebs-bayern-liebt-
+ dich/
+END:VEVENT
+BEGIN:VEVENT
+UID:c5638dd7dad61b90abb115a5b37f65613a2fe297@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART;VALUE=DATE:20270429
+SUMMARY:Seraphina Kalze: Jetzt fetzt!
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.das-zentrum.de/veranstaltung/seraphina-kalze-jetzt-fetzt/
+END:VEVENT
+BEGIN:VEVENT
+UID:70e456f7bd9180d3809d330679e43ccfefc71700@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270430T180000Z
+SUMMARY:Titanic Boygroup: 300 Jahre Krawall für Deutschland
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.motion-kommunikation.de/event/titanic-boygroup-300-jahre-
+ krawall-fuer-deutschland/
+END:VEVENT
+BEGIN:VEVENT
+UID:f8658ab520b269ef7a2e07efc4089a15b08727ca@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART;VALUE=DATE:20270508
+SUMMARY:Joe Di Nardo: Don’t Tatschi Sonst Klatschi
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.das-zentrum.de/veranstaltung/joe-di-nardo-dont-tatschi-so
+ nst-klatschi/
+END:VEVENT
+BEGIN:VEVENT
+UID:c96b53d714ff8ac24a52963b62ff30491e12ddd8@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART;VALUE=DATE:20270521
+SUMMARY:Mamaladnamala: Die Impro-Show
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.das-zentrum.de/veranstaltung/mamaladnamala-die-impro-show
+ -8/
+END:VEVENT
+BEGIN:VEVENT
+UID:c50bfb5eb89ed2e85fc3672deab6d50889525c5b@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270529T181500Z
+SUMMARY:Hexenjagd in Pottenstein
+LOCATION:Ort siehe Link\, Pottenstein
+URL:https://www.eventfinder.de/theater-kultur-betzenstein.php
+END:VEVENT
+BEGIN:VEVENT
+UID:a10a8d6b2ae7789517b6466320143968e551b0ad@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART;VALUE=DATE:20270920
+SUMMARY:Sebastian Klussmann: Gefragt\, gesagt
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.das-zentrum.de/veranstaltung/sebastian-klussmann-gefragt-
+ gesagt/
+END:VEVENT
+BEGIN:VEVENT
+UID:f1a54cc1f16fa8646225b4790c3c37c9c49bfcd3@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20270924T180000Z
+SUMMARY:Comedyflash Bayreuth
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6af3a5479c676a404ea68bc
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:cb0b57a2ef98fe0221e99133dee2572a4ccdcbfb@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20271002T170000Z
+SUMMARY:Dinner meets Magic auf Burg Rabenstein: Phänomene
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af502ae6c17c7394bf6bc4
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:0fbbe1c06db16476d9cbdf94fdb3ce8f93fa35bd@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART;VALUE=DATE:20271012
+SUMMARY:Ingrid Kühne: Ja\, aber ohne mich!
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.das-zentrum.de/veranstaltung/ingrid-kuehne-ja-aber-ohne-m
+ ich/
+END:VEVENT
+BEGIN:VEVENT
+UID:0919c484195d008d07016a344f9ab287bc902dc1@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART;VALUE=DATE:20271013
+SUMMARY:NightWash
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.das-zentrum.de/veranstaltung/nightwash-comedy-at-its-best
+ -2/
+END:VEVENT
+BEGIN:VEVENT
+UID:fb6475b039f98cecfa60031bc5b99be553d013fc@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART;VALUE=DATE:20271015
+SUMMARY:Jerry Vsan: Vom Bordstein zur Bühnenkante
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.das-zentrum.de/veranstaltung/jerry-vsan-vom-bordstein-zur
+ -buehnenkante/
+END:VEVENT
+BEGIN:VEVENT
+UID:6a605f8883984bcd82129eec7c341bfc27accca3@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20271022T170000Z
+SUMMARY:Dinner meets Magic auf Burg Rabenstein: Phänomene
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af502b16c17c7394bf6bd2
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:e665fba4b09a3edc1a2ded51d6a9de5aaa1a021d@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20271023T170000Z
+SUMMARY:Murder Mystery Dinner Burg Rabenstein: Kripo TV
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af502b16c17c7394bf6bd3
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:da5ce92b3c8e9bdcb20a2630893293c826b2fcdf@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20271029T180000Z
+SUMMARY:Comedyflash Bayreuth
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6af3a5499c676a404ea68d5
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:e6ee6c17a25649ad1e352bd34a8d14d86c6977f2@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20271105T180000Z
+SUMMARY:Dinner meets Magic auf Burg Rabenstein: Phänomene
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af502b26c17c7394bf6bd7
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:a76de4e4a1924aba632e8dc5e5edc794ce366c71@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART;VALUE=DATE:20271106
+SUMMARY:Ana Lucía: Gewinner
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.das-zentrum.de/veranstaltung/ana-lucia-gewinner/
+END:VEVENT
+BEGIN:VEVENT
+UID:6d3f70b26e6fafad3c6423d6c723547988c73e49@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART;VALUE=DATE:20271112
+SUMMARY:Schlongonges: Venushügel
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.das-zentrum.de/veranstaltung/schlongonges-venushuegel/
+END:VEVENT
+BEGIN:VEVENT
+UID:eb83aa74a5dc34e5961b6a0143aae25e2583be6e@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20271113T190000Z
+SUMMARY:Sebastian Reich 2027
+LOCATION:Christian-Sammet-Halle\, Pegnitz
+URL:https://ticketerlebnis.de/shop/comedy/sebastian-reich-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:b4b0066bab0a1e121baac958e970e514e70777da@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20271120T180000Z
+SUMMARY:Murder Mystery Dinner auf Burg Rabenstein: Da Vinci Tod
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af502b36c17c7394bf6bda
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:24ac6f3c3ea7a4dcc92fca8a723f862cea1ff6f8@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20271126T190000Z
+SUMMARY:Comedyflash Bayreuth
+LOCATION:Maisel & Friends\, Bayreuth
+URL:https://www.fraenkische-schweiz.com/detail/id=6af3a54a9c676a404ea68e1
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:ea8f3b21666aca33295a0cca6aeeb6ac63c01afd@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART;VALUE=DATE:20271204
+SUMMARY:Simon Stäblein: Absolute Frechheit
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.das-zentrum.de/veranstaltung/simon-staeblein-absolte-frec
+ hheit/
+END:VEVENT
+BEGIN:VEVENT
+UID:5c00b83bf095a92d4eca3b1037b554c2af534309@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20271210T180000Z
+SUMMARY:Dinner meets Magic auf Burg Rabenstein: Phänomene
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af502b76c17c7394bf6bea
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:3b0ffc5bb1f3e72e456de40f34d6a76ef965a471@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20271217T180000Z
+SUMMARY:Murder Mystery Dinner auf Burg Rabenstein: Murder for Fun
+LOCATION:Burg Rabenstein\, Ahorntal
+URL:https://www.fraenkische-schweiz.com/detail/id=6af502b86c17c7394bf6bef
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:32eeb57e9385285d55db43ebad509bec8c32add8@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART;VALUE=DATE:20271028
+SUMMARY:Eva Karl Faltermeier: Oben ohne
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.das-zentrum.de/veranstaltung/eva-karl-faltermeier-oben-oh
+ ne/
+END:VEVENT
+BEGIN:VEVENT
+UID:c00e9a70e865472a50ee8eb37f305a20a9f7fe89@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART;VALUE=DATE:20271111
+SUMMARY:Suchtpotenzial: (S)Hitstorm
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.das-zentrum.de/veranstaltung/suchtpotenzial-shitstorm/
+END:VEVENT
+BEGIN:VEVENT
+UID:0e1b9ef22aed770921dc432da3d7e1a8c285869e@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART;VALUE=DATE:20271202
+SUMMARY:Julia Brandner: Calm Your Tits!
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.das-zentrum.de/veranstaltung/julia-brandner-calm-your-tit
+ s/
+END:VEVENT
+BEGIN:VEVENT
+UID:2d9acaa8bb54a839db6acee4f0085f21bcd2e787@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART;VALUE=DATE:20271209
+SUMMARY:Carmela De Feo: groß! blond! erfolgreich!
+LOCATION:Das Zentrum\, Bayreuth
+URL:https://www.das-zentrum.de/veranstaltung/carmela-de-feo-gross-blond-e
+ rfolgreich/
+END:VEVENT
+BEGIN:VEVENT
+UID:ed6e78e12571dd570470b5e09a9218b37b48d307@pegnitz-was-los
+DTSTAMP:20270102T082231Z
+DTSTART:20280108T190000Z
+SUMMARY:Martin Frank: Grüße aus Allegro Süd
+LOCATION:Helmut-Ott-Halle\, Auerbach
+URL:https://okticket.de/tickets-martin-frank-gruesse-aus-allegro-sued-aue
+ rbach-i-d-opf-helmut-ott-halle-e60939
+END:VEVENT
+END:VCALENDAR
